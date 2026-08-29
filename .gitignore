@@ -1,0 +1,65 @@
+# Local agent and project instructions
+/AGENTS.md
+/IGNORE.md
+/IGNORE.MD
+/dev-instructions/
+/MAIN DESIGN DETAILS.md
+/MAIN DESIGN DETAILS.MD
+/FILTRO IMAGENS VERTICAIS.MD
+/LOGO.MD
+/PROMPT DE PERMISSION.MD
+/QUALITY FOR IMAGES.MD
+/ZZZ REGRAS IGNORADAS.MD
+/ETAPA *.MD
+/0temp.md
+
+# Local notes and working material
+*.txt
+/exemplo-*
+/0BACKUP*
+/0BK*
+/*BACKUP*
+
+# This project ships HTML, CSS, and JavaScript only
+*.php
+
+# Dependencies, tests, reports, and caches
+/node_modules/
+/.playwright-mcp/
+/test-results/
+/playwright-report/
+/coverage/
+/.cache/
+/.parcel-cache/
+/.sass-cache/
+
+# Local configuration and sensitive data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Temporary files, logs, databases, and archives
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.idea/
+/.vscode/
