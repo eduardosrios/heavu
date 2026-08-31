@@ -6480,7 +6480,7 @@ input,
 select,
 textarea { font-family: var(--heavu-body); }
 
-.reference-controls { position: absolute; top: 50%; right: 10px; z-index: 9999999; display: grid; grid-template-columns: repeat(2, 60px); gap: 10px; transform: translateY(-50%); }
+body .reference-controls { position: absolute; top: 50%; right: 10px; z-index: 9999999; display: grid; grid-template-columns: repeat(2, 60px) !important; gap: 10px; transform: translateY(-50%); }
 .reference-controls__link,
 .reference-controls__number,
 .reference-controls__multi { display: grid; width: 60px; height: 60px; min-height: 60px; box-sizing: border-box; place-items: center; border: 4px solid #fff; border-radius: 50%; background: #000; color: #fff !important; font-family: var(--heavu-display); font-size: 20px; font-weight: 800; line-height: 1; opacity: .7; text-align: center; text-decoration: none !important; transition: opacity .18s ease, background-color .18s ease, color .18s ease; }
@@ -6513,7 +6513,7 @@ textarea { font-family: var(--heavu-body); }
 .fixed-sitebar .hero-reference__brand { color: #fff; text-decoration: none; }
 
 @media (max-width: 800px) {
-  .reference-controls { right: 8px; grid-template-columns: repeat(2, 52px); gap: 7px; }
+  body .reference-controls { right: 8px; grid-template-columns: repeat(2, 52px) !important; gap: 7px; }
   .reference-controls__link,
   .reference-controls__number,
   .reference-controls__multi { width: 52px; height: 52px; min-height: 52px; border-width: 3px; font-size: 17px; }
