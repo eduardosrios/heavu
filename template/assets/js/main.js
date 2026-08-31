@@ -355,7 +355,98 @@
     });
   }
 
+  function initStageFiveMotion() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+
+    const targets = Array.from(document.querySelectorAll("main > section, .footer-section, .footer-section-2"));
+    if (!("IntersectionObserver" in window)) {
+      targets.forEach(function (target) {
+        target.classList.add("stage-five-reveal", "is-revealed");
+      });
+      return;
+    }
+
+    const revealObserver = new IntersectionObserver(function (entries, observer) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) {
+          return;
+        }
+
+        entry.target.classList.add("is-revealed");
+        observer.unobserve(entry.target);
+      });
+    }, { rootMargin: "0px 0px -10%", threshold: 0.03 });
+
+    targets.forEach(function (target) {
+      target.classList.add("stage-five-reveal");
+      revealObserver.observe(target);
+    });
+  }
+
+  function animateCounter(element) {
+    const match = element.textContent.trim().match(/^(\d+)([+%])$/);
+    if (!match || element.dataset.counterReady === "true") {
+      return;
+    }
+
+    const total = Number(match[1]);
+    const suffix = match[2];
+    const duration = 750;
+    const start = performance.now();
+    element.dataset.counterReady = "true";
+
+    function tick(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      element.textContent = Math.round(total * eased) + suffix;
+      if (progress < 1) {
+        window.requestAnimationFrame(tick);
+      }
+    }
+
+    window.requestAnimationFrame(tick);
+  }
+
+  function initStageFiveCounters() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+
+    const counters = Array.from(document.querySelectorAll(".hero-section-2__metric strong, .body-section-1__stats strong")).filter(function (element) {
+      return /^\d+[+%]$/.test(element.textContent.trim());
+    });
+    if (!("IntersectionObserver" in window)) {
+      counters.forEach(animateCounter);
+      return;
+    }
+
+    const counterObserver = new IntersectionObserver(function (entries, observer) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    counters.forEach(function (counter) {
+      counterObserver.observe(counter);
+    });
+  }
+
+  $(document).on("keydown", function (event) {
+    if (event.key !== "Escape") {
+      return;
+    }
+
+    $(".hero-reference__menu-item").removeClass("is-open").find(".hero-reference__submenu-toggle").attr("aria-expanded", "false").find("i").attr("class", "fa-solid fa-chevron-down");
+  });
+
   addReferenceControls();
   $(".footer-section-2__brand i").replaceWith('<img src="assets/images/heavu-factory-symbol.png" alt="">');
   addFixedTopbar();
+  initStageFiveMotion();
+  initStageFiveCounters();
 })(jQuery);

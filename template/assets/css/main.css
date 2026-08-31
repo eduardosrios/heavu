@@ -6558,6 +6558,11 @@ input[type="submit"],
 input[type="button"] { min-height: 48px !important; }
 .footer-section-2__status { margin: 12px 0 0; color: #f05b26; font-weight: 700; line-height: 1.4; }
 
+@media (prefers-reduced-motion: no-preference) {
+  .stage-five-reveal { opacity: 0; transform: translateY(22px); transition: opacity .5s ease-out, transform .5s ease-out; }
+  .stage-five-reveal.is-revealed { opacity: 1; transform: translateY(0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
