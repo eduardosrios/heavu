@@ -180,66 +180,45 @@
   });
 
   const referenceBaseUrl = "http://localhost/templates/industrial/";
-  const bodyReferenceExtensions = [
-    "jpg", "webp", "jpg", "png", "webp", "jpg", "jpg", "webp", "jpg", "png", "webp", "jpg",
-    "jpg", "png", "jpg", "png", "png", "webp", "png", "webp", "png", "jpg", "webp", "png",
-    "png", "webp", "jpg", "jpg", "webp", "png", "png", "webp", "jpg", "png", "webp", "jpg",
-    "png", "webp", "jpg", "png", "webp", "jpg", "png", "webp", "jpg", "png", "webp", "jpg",
-    "png", "webp", "png", "png", "png", "png", "jpg", "webp", "jpg", "png", "webp", "png",
-    "jpg", "webp", "jpg", "png", "webp", "jpg", "jpg", "webp", "jpg", "png", "webp", "jpg"
-  ];
-  const laterReferenceCuts = {
-    122: 51,
-    123: 52,
-    124: 53,
-    125: 54,
-    126: 55,
-    127: 56,
-    128: 57,
-    129: 58,
-    130: 59,
-    131: 60,
-    132: 61,
-    133: 62,
-    134: 64,
-    135: 65
-  };
   let referenceMultiCopy = false;
   let referenceSelections = [];
 
   function referenceUrl(path) {
-    return referenceBaseUrl + path.split("\\").map(encodeURIComponent).join("/");
+    return referenceBaseUrl + path.replace(/\\/g, "/").split("/").map(encodeURIComponent).join("/");
   }
 
-  function getBodyReference(number) {
-    if (number <= 72) {
-      const extension = bodyReferenceExtensions[number - 1];
-      return {
-        cropped: referenceUrl("referencias\\references-used\\body-content\\section " + number + "\\cutted-section\\section." + extension),
-        original: referenceUrl("referencias\\references-used\\body-content\\section " + number + "\\original\\source." + extension)
-      };
+  function getReference(id) {
+    const reference = window.heavuReferenceMap[id];
+    if (!reference) {
+      throw new Error("Missing reference mapping for section " + id + ".");
     }
-
-    const cutNumber = laterReferenceCuts[number] || number - 72;
-    const cropped = referenceUrl("referencias\\references-used\\body-content\\section " + number + "\\cutted-section\\cutted-" + String(cutNumber).padStart(2, "0") + ".jpg");
-    return { cropped: cropped, original: null };
+    return {
+      cropped: referenceUrl(reference.cropped),
+      original: reference.original ? referenceUrl(reference.original) : null
+    };
   }
 
   function copyReferenceValue(value) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(value).catch(function () {});
-      return;
+      return navigator.clipboard.writeText(value);
     }
 
-    const textarea = document.createElement("textarea");
-    textarea.value = value;
-    textarea.setAttribute("readonly", "");
-    textarea.style.position = "fixed";
-    textarea.style.opacity = "0";
-    document.body.appendChild(textarea);
-    textarea.select();
-    document.execCommand("copy");
-    textarea.remove();
+    return new Promise(function (resolve, reject) {
+      const textarea = document.createElement("textarea");
+      textarea.value = value;
+      textarea.setAttribute("readonly", "");
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      const copied = document.execCommand("copy");
+      textarea.remove();
+      if (copied) {
+        resolve();
+      } else {
+        reject(new Error("Section number could not be copied."));
+      }
+    });
   }
 
   function showReferenceCheck($button) {
@@ -276,24 +255,10 @@
   }
 
   function addReferenceControls() {
-    $("main > section.body-section").each(function (index) {
-      const number = index + 1;
-      $(this).append(createReferenceControls(number, getBodyReference(number)));
+    $("main > section[data-reference-id], body > footer[data-reference-id]").each(function () {
+      const id = $(this).attr("data-reference-id");
+      $(this).append(createReferenceControls(id, getReference(id)));
     });
-
-    const heroReference = {
-      cropped: referenceUrl("referencias\\references-used\\hero\\cutted-section\\cutted-01.jpg"),
-      original: null
-    };
-    const footerReference = {
-      cropped: referenceUrl("referencias\\references-used\\footer\\cutted-section\\cutted-01.jpg"),
-      original: null
-    };
-
-    $("#hero-reference").append(createReferenceControls(136, heroReference));
-    $("#hero-option-2").append(createReferenceControls(137, heroReference));
-    $(".footer-section").append(createReferenceControls(138, footerReference));
-    $(".footer-section-2").append(createReferenceControls(139, footerReference));
   }
 
   $(document).on("click", ".reference-controls__number", function () {
@@ -304,8 +269,9 @@
       referenceSelections.push(number);
     }
 
-    copyReferenceValue(referenceMultiCopy ? referenceSelections.join(",") : number);
-    showReferenceCheck($button);
+    copyReferenceValue(referenceMultiCopy ? referenceSelections.join(",") : number)
+      .then(function () { showReferenceCheck($button); })
+      .catch(function () { $button.attr("aria-label", "Copy failed. Try section " + number + " again."); });
   });
 
   $(document).on("click", ".reference-controls__multi", function () {
