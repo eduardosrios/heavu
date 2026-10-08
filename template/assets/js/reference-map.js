@@ -541,6 +541,142 @@ window.heavuReferenceMap = Object.freeze({
     "cropped": "referencias/references-used/body-content/section 135/cutted-section/cutted-65.jpg",
     "original": null
   },
+  "136": {
+    "cropped": "referencias/references-used/body-content/section 136/cutted-section/ccutted-02.jpg",
+    "original": null
+  },
+  "137": {
+    "cropped": "referencias/references-used/body-content/section 137/cutted-section/ccutted-03.jpg",
+    "original": null
+  },
+  "138": {
+    "cropped": "referencias/references-used/body-content/section 138/cutted-section/ccutted-07.jpg",
+    "original": null
+  },
+  "139": {
+    "cropped": "referencias/references-used/body-content/section 139/cutted-section/ccutted-08.jpg",
+    "original": null
+  },
+  "140": {
+    "cropped": "referencias/references-used/body-content/section 140/cutted-section/ccutted-13.jpg",
+    "original": null
+  },
+  "141": {
+    "cropped": "referencias/references-used/body-content/section 141/cutted-section/ccutted-20.jpg",
+    "original": null
+  },
+  "142": {
+    "cropped": "referencias/references-used/body-content/section 142/cutted-section/ccutted-26.jpg",
+    "original": null
+  },
+  "143": {
+    "cropped": "referencias/references-used/body-content/section 143/cutted-section/ccutted-29.jpg",
+    "original": null
+  },
+  "144": {
+    "cropped": "referencias/references-used/body-content/section 144/cutted-section/ccutted-36.jpg",
+    "original": null
+  },
+  "145": {
+    "cropped": "referencias/references-used/body-content/section 145/cutted-section/ccutted-38.jpg",
+    "original": null
+  },
+  "146": {
+    "cropped": "referencias/references-used/body-content/section 146/cutted-section/ccutted-40.jpg",
+    "original": null
+  },
+  "147": {
+    "cropped": "referencias/references-used/body-content/section 147/cutted-section/ccutted-41.jpg",
+    "original": null
+  },
+  "148": {
+    "cropped": "referencias/references-used/body-content/section 148/cutted-section/cutted-01.jpg",
+    "original": null
+  },
+  "149": {
+    "cropped": "referencias/references-used/body-content/section 149/cutted-section/cutted-06.jpg",
+    "original": null
+  },
+  "150": {
+    "cropped": "referencias/references-used/body-content/section 150/cutted-section/cutted-10.jpg",
+    "original": null
+  },
+  "151": {
+    "cropped": "referencias/references-used/body-content/section 151/cutted-section/cutted-12.jpg",
+    "original": null
+  },
+  "152": {
+    "cropped": "referencias/references-used/body-content/section 152/cutted-section/cutted-28.jpg",
+    "original": null
+  },
+  "153": {
+    "cropped": "referencias/references-used/body-content/section 153/cutted-section/cutted-32.jpg",
+    "original": null
+  },
+  "154": {
+    "cropped": "referencias/references-used/body-content/section 154/cutted-section/cutted-33.jpg",
+    "original": null
+  },
+  "155": {
+    "cropped": "referencias/references-used/body-content/section 155/cutted-section/cutted-34.jpg",
+    "original": null
+  },
+  "156": {
+    "cropped": "referencias/references-used/body-content/section 156/cutted-section/cutted-35.jpg",
+    "original": null
+  },
+  "157": {
+    "cropped": "referencias/references-used/body-content/section 157/cutted-section/cutted-40.jpg",
+    "original": null
+  },
+  "158": {
+    "cropped": "referencias/references-used/body-content/section 158/cutted-section/cutted-41.jpg",
+    "original": null
+  },
+  "159": {
+    "cropped": "referencias/references-used/body-content/section 159/cutted-section/cutted-43.jpg",
+    "original": null
+  },
+  "160": {
+    "cropped": "referencias/references-used/body-content/section 160/cutted-section/cutted-46.jpg",
+    "original": null
+  },
+  "161": {
+    "cropped": "referencias/references-used/body-content/section 161/cutted-section/cutted-49.jpg",
+    "original": null
+  },
+  "162": {
+    "cropped": "referencias/references-used/body-content/section 162/cutted-section/cutted-50.jpg",
+    "original": null
+  },
+  "163": {
+    "cropped": "referencias/references-used/body-content/section 163/cutted-section/cutted-52.jpg",
+    "original": null
+  },
+  "164": {
+    "cropped": "referencias/references-used/body-content/section 164/cutted-section/cutted-63.jpg",
+    "original": null
+  },
+  "165": {
+    "cropped": "referencias/references-used/body-content/section 165/cutted-section/cutted-64.jpg",
+    "original": null
+  },
+  "166": {
+    "cropped": "referencias/references-used/body-content/section 166/cutted-section/cutted-69.jpg",
+    "original": null
+  },
+  "167": {
+    "cropped": "referencias/references-used/body-content/section 167/cutted-section/cutted-98.jpg",
+    "original": null
+  },
+  "168": {
+    "cropped": "referencias/references-used/body-content/section 168/cutted-section/cutted-131.jpg",
+    "original": null
+  },
+  "169": {
+    "cropped": "referencias/references-used/body-content/section 169/cutted-section/cutted-136.jpg",
+    "original": null
+  },
   "H1": {
     "cropped": "referencias/references-used/hero/cutted-section/cutted-01.jpg",
     "original": null
