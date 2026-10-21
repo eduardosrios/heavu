@@ -28,6 +28,7 @@
 /.playwright-mcp/
 /test-results/
 /playwright-report/
+/design-qa.md
 /coverage/
 /.cache/
 /.parcel-cache/
