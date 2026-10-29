@@ -33,7 +33,7 @@
   .body-section-1__globe i { font-size: calc(1040 * var(--reference-unit)); }
   .body-section-1__globe { margin-top: calc(50 * var(--reference-unit)); }
 
-  body .body-section-2 { --reference-unit: calc(100vw / 2400); }
+  body .body-section-2 { --reference-unit: calc(var(--section-width) / 2400); }
   body .body-section-2 :is(h2, h3, p, a, span, button) { font-size: 16px !important; }
   body .body-section-2 .accordion-body { font-size: max(16px, calc(24 * var(--reference-unit))) !important; }
   .body-section-2__inner { width: calc(1715 * var(--reference-unit)); max-width: none; min-height: calc(1312 * var(--reference-unit)); padding: calc(280 * var(--reference-unit)) 0 0; grid-template-columns: calc(670 * var(--reference-unit)) minmax(0, 1fr); gap: calc(195 * var(--reference-unit)); }
@@ -126,10 +126,10 @@
   .body-section-8__watermark { top: calc(70 * var(--reference-unit)); right: calc(120 * var(--reference-unit)); font-size: calc(1080 * var(--reference-unit)); }
 
   body .body-section-9 { --reference-unit: calc(100vw / 2880); min-height: calc(2270 * var(--reference-unit)); padding: 0 calc(80 * var(--reference-unit)) calc(280 * var(--reference-unit)); }
-  body .body-section-9 > h2 { position: relative; top: -8px; font-family: Arial, sans-serif !important; font-size: max(16px, calc(630 * var(--reference-unit))) !important; font-weight: 400; line-height: .81; letter-spacing: -.075em; }
-  body .body-section-9 > h2 span { font-family: inherit !important; font-size: inherit !important; transform: none; padding: 0; }
-  body .body-section-9 > h2 .body-section-9__title-line { letter-spacing: -.015em; }
-  body .body-section-9 > h2 > span:not(.body-section-9__title-line) { width: calc(462 * var(--reference-unit)); margin-left: calc(38 * var(--reference-unit)); transform: translateY(calc(-60 * var(--reference-unit))) scaleX(.8); transform-origin: left center; }
+  body .body-section-9 > .section-container > .section-row > .section-column > .section-content > h2 { position: relative; top: -8px; font-family: Arial, sans-serif !important; font-size: max(16px, calc(630 * var(--reference-unit))) !important; font-weight: 400; line-height: .81; letter-spacing: -.075em; }
+  body .body-section-9 > .section-container > .section-row > .section-column > .section-content > h2 span { font-family: inherit !important; font-size: inherit !important; transform: none; padding: 0; }
+  body .body-section-9 > .section-container > .section-row > .section-column > .section-content > h2 .body-section-9__title-line { letter-spacing: -.015em; }
+  body .body-section-9 > .section-container > .section-row > .section-column > .section-content > h2 > span:not(.body-section-9__title-line) { width: calc(462 * var(--reference-unit)); margin-left: calc(38 * var(--reference-unit)); transform: translateY(calc(-60 * var(--reference-unit))) scaleX(.8); transform-origin: left center; }
   .body-section-9__lower { grid-template-columns: calc(980 * var(--reference-unit)) 1fr; gap: calc(180 * var(--reference-unit)); margin-top: calc(126 * var(--reference-unit)); }
   body .body-section-9__visual p { font-family: Arial, sans-serif !important; font-size: max(16px, calc(30 * var(--reference-unit))) !important; font-weight: 400; margin-bottom: calc(196 * var(--reference-unit)); }
   .body-section-9__visual img { height: calc(580 * var(--reference-unit)); }
@@ -188,7 +188,7 @@
   .body-section-13__status:empty { display: none; }
 
   body .body-section-14 { --reference-unit: calc(100vw / 1600); padding: calc(170 * var(--reference-unit)) calc(26 * var(--reference-unit)) 0; }
-  body .body-section-14 > h2 { margin-bottom: calc(54 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(64 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.1; letter-spacing: -.04em; }
+  body .body-section-14 > .section-container > .section-row > .section-column > .section-content > h2 { margin-bottom: calc(54 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(64 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.1; letter-spacing: -.04em; }
   .body-section-14__grid { max-width: none; gap: calc(28 * var(--reference-unit)); }
   .body-section-14__grid > a { grid-template-columns: 1fr calc(345 * var(--reference-unit)); gap: calc(30 * var(--reference-unit)); min-height: calc(414 * var(--reference-unit)); padding: calc(40 * var(--reference-unit)); border-radius: calc(40 * var(--reference-unit)); }
   body .body-section-14__grid strong { font-family: Arial, sans-serif !important; font-size: max(16px, calc(28 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.2; }
@@ -249,7 +249,8 @@
   .body-section-17__certifications span > i { grid-column: 1; grid-row: 1 / span 2; align-self: center; }
   .body-section-17__certifications i { font-size: max(16px, calc(28 * var(--reference-unit))); }
 
-  body .body-section-18 { --reference-unit: calc(100vw / 1366); padding: calc(30 * var(--reference-unit)) calc(48 * var(--reference-unit)) 0; }
+  body .body-section-18 { --reference-unit: calc(var(--section-width) / 1366); }
+body .body-section-18 > .section-container > .section-row > .section-column > .section-content { padding: calc(30 * var(--reference-unit)) calc(48 * var(--reference-unit)) 0; }
   .body-section-18__feature { max-width: none; grid-template-columns: calc(228 * var(--reference-unit)) calc(407 * var(--reference-unit)) minmax(0, 1fr); grid-template-rows: calc(184 * var(--reference-unit)) calc(482 * var(--reference-unit)); margin-bottom: calc(48 * var(--reference-unit)); }
   body .body-section-18__feature > h2 { padding: calc(36 * var(--reference-unit)) calc(32 * var(--reference-unit)); font-family: "Arial Narrow", Arial, sans-serif !important; font-size: max(16px, calc(60 * var(--reference-unit))) !important; font-weight: 700; line-height: .95; letter-spacing: 0; }
   .body-section-18__tabs { grid-template-rows: repeat(7, minmax(0, 1fr)); }
@@ -283,13 +284,14 @@
   .body-section-20:has(.body-section-20__activate:not(.is-active)) .body-section-20__status { display: none; }
   body .body-section-20__status { font-size: 16px !important; }
 
-  body .body-section-21 { --reference-unit: calc(100vw / 862); grid-template-columns: calc(200 * var(--reference-unit)) minmax(0, 1fr); gap: calc(20 * var(--reference-unit)); min-height: calc(295 * var(--reference-unit)); padding: calc(15 * var(--reference-unit)) calc(44 * var(--reference-unit)) calc(6 * var(--reference-unit)) calc(30 * var(--reference-unit)); }
-  .body-section-21 > header { align-self: start; padding-top: calc(30 * var(--reference-unit)); }
-  body .body-section-21 > header > p { margin-bottom: calc(10 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(8 * var(--reference-unit))) !important; line-height: 1.2; }
-  body .body-section-21 > header h2 { margin-bottom: calc(20 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(18 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.4; letter-spacing: -.035em; text-transform: capitalize; }
-  body .body-section-21 > header > span { max-width: calc(180 * var(--reference-unit)); margin-bottom: calc(22 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(8 * var(--reference-unit))) !important; line-height: 1.35; }
-  body .body-section-21 > header > a { gap: calc(8 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(8 * var(--reference-unit))) !important; }
-  .body-section-21 > header > a i { width: calc(16 * var(--reference-unit)); height: calc(16 * var(--reference-unit)); }
+  body .body-section-21 { --reference-unit: calc(var(--section-width) / 862); }
+body .body-section-21 > .section-container > .section-row > .section-column > .section-content { grid-template-columns: calc(200 * var(--reference-unit)) minmax(0, 1fr); gap: calc(20 * var(--reference-unit)); min-height: calc(295 * var(--reference-unit)); padding: calc(15 * var(--reference-unit)) calc(44 * var(--reference-unit)) calc(6 * var(--reference-unit)) calc(30 * var(--reference-unit)); }
+  .body-section-21 > .section-container > .section-row > .section-column > .section-content > header { align-self: start; padding-top: calc(30 * var(--reference-unit)); }
+  body .body-section-21 > .section-container > .section-row > .section-column > .section-content > header > p { margin-bottom: calc(10 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(8 * var(--reference-unit))) !important; line-height: 1.2; }
+  body .body-section-21 > .section-container > .section-row > .section-column > .section-content > header h2 { margin-bottom: calc(20 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(18 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.4; letter-spacing: -.035em; text-transform: capitalize; }
+  body .body-section-21 > .section-container > .section-row > .section-column > .section-content > header > span { max-width: calc(180 * var(--reference-unit)); margin-bottom: calc(22 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(8 * var(--reference-unit))) !important; line-height: 1.35; }
+  body .body-section-21 > .section-container > .section-row > .section-column > .section-content > header > a { gap: calc(8 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(8 * var(--reference-unit))) !important; }
+  .body-section-21 > .section-container > .section-row > .section-column > .section-content > header > a i { width: calc(16 * var(--reference-unit)); height: calc(16 * var(--reference-unit)); }
   .body-section-21__grid { gap: calc(8 * var(--reference-unit)); grid-template-rows: repeat(2, minmax(calc(132 * var(--reference-unit)), auto)); }
   .body-section-21__grid > a { min-width: 0; min-height: 0; padding: calc(10 * var(--reference-unit)); border-radius: calc(6 * var(--reference-unit)); }
   .body-section-21__grid > a > i { margin-bottom: calc(12 * var(--reference-unit)); font-size: calc(20 * var(--reference-unit)); }
@@ -332,11 +334,11 @@
   .body-section-23 :is(.body-section-23__card > em, .body-section-23__all) > i::before { display: inline-block; transform: rotate(-45deg); content: "\f061"; }
 
   body .body-section-24 { --reference-unit: calc(100vw / 1000); padding-inline: calc(50 * var(--reference-unit)); }
-  .body-section-24 > div:not(.reference-controls) { justify-content: flex-start; min-height: calc(750 * var(--reference-unit)); padding: calc(100 * var(--reference-unit)) calc(40 * var(--reference-unit)) calc(110 * var(--reference-unit)); }
+  .body-section-24 > .section-container > .section-row > .section-column > .section-content > div:not(.reference-controls) { justify-content: flex-start; min-height: calc(750 * var(--reference-unit)); padding: calc(100 * var(--reference-unit)) calc(40 * var(--reference-unit)) calc(110 * var(--reference-unit)); }
   .body-section-24 > .reference-controls { min-height: 0; padding: 0; }
   body .body-section-24 h2 { margin-bottom: calc(58 * var(--reference-unit)); font-family: "Times New Roman", serif !important; font-size: max(16px, calc(80 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.2; letter-spacing: -.02em; }
   body .body-section-24 p { max-width: calc(780 * var(--reference-unit)); margin-bottom: calc(64 * var(--reference-unit)); font-family: "Heavu Reference Light", Arial, sans-serif !important; font-size: max(16px, calc(36 * var(--reference-unit))) !important; font-weight: 300; line-height: 1.4; }
-  body .body-section-24 > div:not(.reference-controls) > a { justify-content: center; min-width: calc(245 * var(--reference-unit)); min-height: calc(76 * var(--reference-unit)); padding-inline: calc(30 * var(--reference-unit)); font-family: "Times New Roman", serif !important; font-size: max(16px, calc(32 * var(--reference-unit))) !important; line-height: 1.2; letter-spacing: 0; }
+  body .body-section-24 > .section-container > .section-row > .section-column > .section-content > div:not(.reference-controls) > a { justify-content: center; min-width: calc(245 * var(--reference-unit)); min-height: calc(76 * var(--reference-unit)); padding-inline: calc(30 * var(--reference-unit)); font-family: "Times New Roman", serif !important; font-size: max(16px, calc(32 * var(--reference-unit))) !important; line-height: 1.2; letter-spacing: 0; }
 
   body .body-section-25 { --reference-unit: calc(100vw / 5760); min-height: calc(2681 * var(--reference-unit)); padding: 0 calc(240 * var(--reference-unit)) calc(40 * var(--reference-unit)); }
   body .body-section-25 h2 { max-width: none; margin: 0 0 calc(200 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(300 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.1; letter-spacing: -.04em; }
@@ -351,12 +353,13 @@
   .body-section-25__grid a::before { inset: calc(40 * var(--reference-unit)); width: auto; height: auto; border-width: 2px; mask: linear-gradient(#000 0 0) top left / calc(120 * var(--reference-unit)) calc(120 * var(--reference-unit)) no-repeat, linear-gradient(#000 0 0) top right / calc(120 * var(--reference-unit)) calc(120 * var(--reference-unit)) no-repeat, linear-gradient(#000 0 0) bottom left / calc(120 * var(--reference-unit)) calc(120 * var(--reference-unit)) no-repeat, linear-gradient(#000 0 0) bottom right / calc(120 * var(--reference-unit)) calc(120 * var(--reference-unit)) no-repeat; }
   .body-section-25__grid a::after { display: none; }
 
-  body .body-section-26 { --reference-unit: calc(100vw / 2400); min-height: calc(1501 * var(--reference-unit)); padding: calc(130 * var(--reference-unit)) calc(155 * var(--reference-unit)) 0; }
+  body .body-section-26 { --reference-unit: calc(var(--section-width) / 2400); }
+body .body-section-26 > .section-container > .section-row > .section-column > .section-content { min-height: calc(1501 * var(--reference-unit)); padding: calc(130 * var(--reference-unit)) calc(155 * var(--reference-unit)) 0; }
   body .body-section-26__eyebrow { position: absolute; top: calc(130 * var(--reference-unit)); left: calc(165 * var(--reference-unit)); gap: calc(12 * var(--reference-unit)); margin: 0; font-family: Consolas, "Courier New", monospace !important; font-size: max(16px, calc(18 * var(--reference-unit))) !important; line-height: 1.4; }
   .body-section-26__eyebrow span { width: calc(16 * var(--reference-unit)); height: calc(16 * var(--reference-unit)); }
-  body .body-section-26 > h2 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(84 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.22; letter-spacing: -.06em; }
-  body .body-section-26 > h2 span { font-family: inherit !important; font-size: inherit !important; }
-  .body-section-26 > h2 .body-section-26__opening { display: block; margin-left: calc(790 * var(--reference-unit)); color: inherit; text-align-last: justify; }
+  body .body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(84 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.22; letter-spacing: -.06em; }
+  body .body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 span { font-family: inherit !important; font-size: inherit !important; }
+  .body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 .body-section-26__opening { display: block; margin-left: calc(790 * var(--reference-unit)); color: inherit; text-align-last: justify; }
   .body-section-26__robot { right: calc(360 * var(--reference-unit)); bottom: calc(-80 * var(--reference-unit)); font-size: calc(900 * var(--reference-unit)); line-height: 1; }
   .body-section-26 article { left: calc(335 * var(--reference-unit)); bottom: calc(90 * var(--reference-unit)); width: calc(610 * var(--reference-unit)); min-height: calc(340 * var(--reference-unit)); padding: calc(36 * var(--reference-unit)); }
   body .body-section-26 article small { margin-bottom: calc(110 * var(--reference-unit)); font-family: Consolas, "Courier New", monospace !important; font-size: max(16px, calc(22 * var(--reference-unit))) !important; line-height: 1.2; }
@@ -387,7 +390,7 @@
   .body-section-27__thumbs button > i { width: calc(120 * var(--reference-unit)); height: calc(120 * var(--reference-unit)); margin-bottom: calc(14 * var(--reference-unit)); font-size: calc(50 * var(--reference-unit)); }
 
   body .body-section-28 { --reference-unit: calc(100vw / 1920); min-height: calc(850 * var(--reference-unit)); padding: calc(80 * var(--reference-unit)) calc(300 * var(--reference-unit)) calc(75 * var(--reference-unit)); }
-  body .body-section-28 > h2 { margin-bottom: calc(60 * var(--reference-unit)); padding-left: calc(12 * var(--reference-unit)); border-left-width: calc(7 * var(--reference-unit)); font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(34 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.2; text-transform: capitalize; }
+  body .body-section-28 > .section-container > .section-row > .section-column > .section-content > h2 { margin-bottom: calc(60 * var(--reference-unit)); padding-left: calc(12 * var(--reference-unit)); border-left-width: calc(7 * var(--reference-unit)); font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(34 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.2; text-transform: capitalize; }
   .body-section-28__grid { max-width: none; gap: calc(30 * var(--reference-unit)); }
   .body-section-28__grid article { width: calc((100% - 90 * var(--reference-unit)) / 4); min-height: calc(282 * var(--reference-unit)); padding: calc(26 * var(--reference-unit)); border-radius: calc(8 * var(--reference-unit)); }
   .body-section-28__grid article > i { margin-bottom: calc(20 * var(--reference-unit)); font-size: calc(44 * var(--reference-unit)); }
@@ -396,13 +399,14 @@
   .body-section-28__grid article:nth-child(2) h3 { max-width: calc(220 * var(--reference-unit)); }
   body .body-section-28__grid p { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(18 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.3; }
 
-  body .body-section-29 { --reference-unit: calc(100vw / 2400); padding: calc(385 * var(--reference-unit)) calc(120 * var(--reference-unit)) 0; }
-  .body-section-29 > header, .body-section-29__products { max-width: none; margin-inline: calc(60 * var(--reference-unit)); }
-  .body-section-29 > header { margin-bottom: calc(64 * var(--reference-unit)); }
-  body .body-section-29 > header h2 { margin-bottom: calc(50 * var(--reference-unit)); font-family: "Heavu Reference Technical", Arial, sans-serif !important; font-size: max(16px, calc(80 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.1; letter-spacing: -.05em; text-transform: capitalize; }
-  body .body-section-29 > header > p { max-width: calc(960 * var(--reference-unit)); font-family: Consolas, "Courier New", monospace !important; font-size: max(16px, calc(24 * var(--reference-unit))) !important; line-height: 1.65; }
-  .body-section-29 > header > div { gap: calc(4 * var(--reference-unit)); }
-  .body-section-29 > header button { width: calc(72 * var(--reference-unit)); height: calc(72 * var(--reference-unit)); min-height: max(40px, calc(72 * var(--reference-unit))) !important; }
+  body .body-section-29 { --reference-unit: calc(var(--section-width) / 2400); }
+body .body-section-29 > .section-container > .section-row > .section-column > .section-content { padding: calc(385 * var(--reference-unit)) calc(120 * var(--reference-unit)) 0; }
+  .body-section-29 > .section-container > .section-row > .section-column > .section-content > header, .body-section-29__products { max-width: none; margin-inline: calc(60 * var(--reference-unit)); }
+  .body-section-29 > .section-container > .section-row > .section-column > .section-content > header { margin-bottom: calc(64 * var(--reference-unit)); }
+  body .body-section-29 > .section-container > .section-row > .section-column > .section-content > header h2 { margin-bottom: calc(50 * var(--reference-unit)); font-family: "Heavu Reference Technical", Arial, sans-serif !important; font-size: max(16px, calc(80 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.1; letter-spacing: -.05em; text-transform: capitalize; }
+  body .body-section-29 > .section-container > .section-row > .section-column > .section-content > header > p { max-width: calc(960 * var(--reference-unit)); font-family: Consolas, "Courier New", monospace !important; font-size: max(16px, calc(24 * var(--reference-unit))) !important; line-height: 1.65; }
+  .body-section-29 > .section-container > .section-row > .section-column > .section-content > header > div { gap: calc(4 * var(--reference-unit)); }
+  .body-section-29 > .section-container > .section-row > .section-column > .section-content > header button { width: calc(72 * var(--reference-unit)); height: calc(72 * var(--reference-unit)); min-height: max(40px, calc(72 * var(--reference-unit))) !important; }
   .body-section-29__prev { clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%, 0 80%); }
   .body-section-29__next { clip-path: polygon(0 0, 80% 0, 100% 20%, 100% 100%, 0 100%); }
   .body-section-29__products { gap: calc(30 * var(--reference-unit)); margin-bottom: calc(60 * var(--reference-unit)); }
@@ -414,9 +418,9 @@
   body .body-section-29__products h3 { margin-top: calc(28 * var(--reference-unit)); margin-bottom: calc(20 * var(--reference-unit)); font-weight: 700; }
   .body-section-29__products article > p { margin-right: calc(110 * var(--reference-unit)); margin-bottom: calc(26 * var(--reference-unit)); }
   .body-section-29__products article > button { right: calc(24 * var(--reference-unit)); bottom: calc(28 * var(--reference-unit)); width: max(40px, calc(72 * var(--reference-unit))); height: max(40px, calc(72 * var(--reference-unit))); min-height: max(40px, calc(72 * var(--reference-unit))) !important; }
-  .body-section-29 > footer { max-width: none; min-height: calc(310 * var(--reference-unit)); padding: calc(48 * var(--reference-unit)); border-width: calc(12 * var(--reference-unit)); }
-  body .body-section-29 > footer strong { margin-bottom: calc(40 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(40 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.2; }
-  body .body-section-29 > footer p { max-width: calc(900 * var(--reference-unit)); font-family: Consolas, "Courier New", monospace !important; font-size: max(16px, calc(24 * var(--reference-unit))) !important; line-height: 1.6; }
+  .body-section-29 > .section-container > .section-row > .section-column > .section-content > footer { max-width: none; min-height: calc(310 * var(--reference-unit)); padding: calc(48 * var(--reference-unit)); border-width: calc(12 * var(--reference-unit)); }
+  body .body-section-29 > .section-container > .section-row > .section-column > .section-content > footer strong { margin-bottom: calc(40 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(40 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.2; }
+  body .body-section-29 > .section-container > .section-row > .section-column > .section-content > footer p { max-width: calc(900 * var(--reference-unit)); font-family: Consolas, "Courier New", monospace !important; font-size: max(16px, calc(24 * var(--reference-unit))) !important; line-height: 1.6; }
 
   body .body-section-30 { --reference-unit: calc(100vw / 1583); padding: calc(24 * var(--reference-unit)) calc(210 * var(--reference-unit)) calc(80 * var(--reference-unit)); }
   .body-section-30__inner { max-width: none; }
@@ -474,12 +478,12 @@
   body .body-section-33__cert a { font-size: max(16px, calc(8 * var(--reference-unit))) !important; letter-spacing: 0; }
 
   body .body-section-34 { --reference-unit: calc(100vw / 1440); padding: calc(192 * var(--reference-unit)) calc(80 * var(--reference-unit)) calc(100 * var(--reference-unit)); }
-  .body-section-34 > header, .body-section-34__grid { max-width: none; }
-  .body-section-34 > header { gap: calc(30 * var(--reference-unit)); margin-bottom: calc(74 * var(--reference-unit)); }
+  .body-section-34 > .section-container > .section-row > .section-column > .section-content > header, .body-section-34__grid { max-width: none; }
+  .body-section-34 > .section-container > .section-row > .section-column > .section-content > header { gap: calc(30 * var(--reference-unit)); margin-bottom: calc(74 * var(--reference-unit)); }
   body .body-section-34 h2 { font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(52 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.2; letter-spacing: -.025em; }
-  body .body-section-34 > header > a { gap: calc(12 * var(--reference-unit)); font-family: "Heavu Reference Light", Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--reference-unit))) !important; line-height: 1.4; white-space: nowrap; }
-  .body-section-34 > header > a i { width: calc(30 * var(--reference-unit)); height: calc(30 * var(--reference-unit)); font-size: max(16px, calc(16 * var(--reference-unit))); transform: rotate(-45deg); }
-  .body-section-34 > header > a i::before { content: "\f061"; }
+  body .body-section-34 > .section-container > .section-row > .section-column > .section-content > header > a { gap: calc(12 * var(--reference-unit)); font-family: "Heavu Reference Light", Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--reference-unit))) !important; line-height: 1.4; white-space: nowrap; }
+  .body-section-34 > .section-container > .section-row > .section-column > .section-content > header > a i { width: calc(30 * var(--reference-unit)); height: calc(30 * var(--reference-unit)); font-size: max(16px, calc(16 * var(--reference-unit))); transform: rotate(-45deg); }
+  .body-section-34 > .section-container > .section-row > .section-column > .section-content > header > a i::before { content: "\f061"; }
   .body-section-34__grid { gap: calc(62 * var(--reference-unit)); }
   .body-section-34__grid article > img { height: calc(220 * var(--reference-unit)); }
   body .body-section-34__meta { min-height: calc(43 * var(--reference-unit)); padding-inline: calc(14 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(16 * var(--reference-unit))) !important; }
@@ -605,7 +609,7 @@
   body .body-section-45 { --reference-unit: calc(100vw / 2239); height: calc(1610 * var(--reference-unit)); }
   body .body-section-45 h2 { top: calc(24 * var(--reference-unit)); width: 100%; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(146 * var(--reference-unit))) !important; font-weight: 300; line-height: .98; letter-spacing: -.075em; }
   body .body-section-45 h2 sup { top: .05em; font-family: Arial, sans-serif !important; font-size: .55em !important; line-height: 1; letter-spacing: 0; }
-  .body-section-45 > img { bottom: calc(130 * var(--reference-unit)); width: calc(600 * var(--reference-unit)); height: calc(1060 * var(--reference-unit)); }
+  .body-section-45 > .section-container > .section-row > .section-column > .section-content > img { bottom: calc(130 * var(--reference-unit)); width: calc(600 * var(--reference-unit)); height: calc(1060 * var(--reference-unit)); }
 
   body .body-section-46 { --reference-unit: calc(100vw / 1920); min-height: calc(636 * var(--reference-unit)); }
   .body-section-46__inner { width: calc(960 * var(--reference-unit)); padding-top: calc(138 * var(--reference-unit)); padding-bottom: calc(100 * var(--reference-unit)); }
@@ -667,7 +671,8 @@
   body .body-section-50 { --reference-unit: calc(100vw / 1440); min-height: calc(390 * var(--reference-unit)); }
   body .body-section-50 h2 { padding: calc(83 * var(--reference-unit)) calc(24 * var(--reference-unit)) 0; font-family: "Heavu Reference Light", Arial, sans-serif !important; font-size: max(16px, calc(56 * var(--reference-unit))) !important; font-weight: 300; letter-spacing: -.055em; line-height: 1; }
 
-  body .body-section-51 { --reference-unit: calc(100vw / 960); padding-top: calc(44 * var(--reference-unit)); }
+  body .body-section-51 { --reference-unit: calc(var(--section-width) / 960); }
+body .body-section-51 > .section-container > .section-row > .section-column > .section-content { padding-top: calc(44 * var(--reference-unit)); }
   .body-section-51__controls { top: calc(4 * var(--reference-unit)); }
   .body-section-51__controls button { width: calc(33 * var(--reference-unit)); height: calc(30 * var(--reference-unit)); min-height: 44px; }
   .body-section-51__cards { gap: calc(10 * var(--reference-unit)); }
@@ -679,7 +684,7 @@
   .body-section-51 article a i { margin-left: calc(5 * var(--reference-unit)); }
 
   body .body-section-52 { --reference-unit: calc(100vw / 1920); min-height: calc(700 * var(--reference-unit)); padding: calc(72 * var(--reference-unit)) 0 calc(100 * var(--reference-unit)); }
-  body .body-section-52 > h2 { margin-bottom: calc(58 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(56 * var(--reference-unit))) !important; font-weight: 400; letter-spacing: -.045em; line-height: 1.2; }
+  body .body-section-52 > .section-container > .section-row > .section-column > .section-content > h2 { margin-bottom: calc(58 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(56 * var(--reference-unit))) !important; font-weight: 400; letter-spacing: -.045em; line-height: 1.2; }
   .body-section-52__cards { width: calc(1340 * var(--reference-unit)); gap: calc(30 * var(--reference-unit)); }
   .body-section-52 article { min-height: calc(405 * var(--reference-unit)); padding: calc(32 * var(--reference-unit)) calc(32 * var(--reference-unit)) calc(35 * var(--reference-unit)); }
   .body-section-52 article > i { height: calc(130 * var(--reference-unit)); font-size: calc(130 * var(--reference-unit)); line-height: 1; }
@@ -687,7 +692,8 @@
   body .body-section-52 h3 { margin-bottom: calc(12 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(26 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.2; letter-spacing: -.025em; }
   body .body-section-52 article p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(16 * var(--reference-unit))) !important; line-height: 1.75; }
 
-  body .body-section-53 { --reference-unit: calc(100vw / 2160); width: calc(1820 * var(--reference-unit)); min-height: calc(600 * var(--reference-unit)); margin-inline: auto; padding-bottom: calc(138 * var(--reference-unit)); }
+  body .body-section-53 { --reference-unit: calc(var(--section-width) / 2160); }
+body .body-section-53 > .section-container > .section-row > .section-column > .section-content { width: calc(1820 * var(--reference-unit)); min-height: calc(600 * var(--reference-unit)); margin-inline: auto; padding-bottom: calc(138 * var(--reference-unit)); }
   .body-section-53__cards { width: calc(1365 * var(--reference-unit)); gap: calc(30 * var(--reference-unit)); }
   .body-section-53 article { min-height: calc(465 * var(--reference-unit)); padding: calc(28 * var(--reference-unit)) calc(46 * var(--reference-unit)) 0; }
   body .body-section-53 h2 { margin-bottom: calc(17 * var(--reference-unit)); padding-bottom: calc(17 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(30 * var(--reference-unit))) !important; font-weight: 500; letter-spacing: -.04em; line-height: 1.25; }
@@ -770,7 +776,7 @@
   body .body-section-58 h2 { margin-bottom: calc(5 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-variation-settings: "wdth" 75; font-size: max(16px, calc(30 * var(--reference-unit))) !important; font-weight: 400; letter-spacing: .14em; line-height: 1.12; }
   body .body-section-58 h3 { margin-bottom: calc(21 * var(--reference-unit)); font-family: "Heavu Reference Condensed", "Arial Narrow", sans-serif !important; font-size: max(16px, calc(19 * var(--reference-unit))) !important; font-weight: 400; letter-spacing: .1em; line-height: 1.2; }
   body .body-section-58 p { width: 119.05%; max-width: none; min-height: calc(150 * var(--reference-unit)); transform: scaleX(.84); transform-origin: left top; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-variation-settings: "wdth" 75; font-size: max(16px, calc(20 * var(--reference-unit))) !important; font-weight: 300; letter-spacing: .08em; line-height: 1.3; }
-  body .body-section-58 > div > a { margin-top: calc(50 * var(--reference-unit)); padding: calc(13 * var(--reference-unit)) calc(27 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--reference-unit))) !important; letter-spacing: .17em; line-height: 1.2; }
+  body .body-section-58 > .section-container > .section-row > .section-column > .section-content > div > a { margin-top: calc(50 * var(--reference-unit)); padding: calc(13 * var(--reference-unit)) calc(27 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--reference-unit))) !important; letter-spacing: .17em; line-height: 1.2; }
 
   body .body-section-59 { --reference-unit: calc(100vw / 1512); padding: calc(22 * var(--reference-unit)) 0 calc(85 * var(--reference-unit)); }
   .body-section-59__grid { width: calc(1320 * var(--reference-unit)); gap: calc(62 * var(--reference-unit)) calc(60 * var(--reference-unit)); }
@@ -809,7 +815,7 @@
 
   body .body-section-61 { --reference-unit: calc(100vw / 2880); min-height: calc(1450 * var(--reference-unit)); padding: calc(72 * var(--reference-unit)) calc(90 * var(--reference-unit)) calc(100 * var(--reference-unit)); }
   body .body-section-61__hub { margin: 0 0 calc(12 * var(--reference-unit)); padding-bottom: calc(4 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--reference-unit))) !important; line-height: 1; }
-  body .body-section-61 > h2 { font-family: Manrope, Arial, sans-serif !important; font-size: max(16px, calc(92 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.1; letter-spacing: -.01em; text-transform: none; }
+  body .body-section-61 > .section-container > .section-row > .section-column > .section-content > h2 { font-family: Manrope, Arial, sans-serif !important; font-size: max(16px, calc(92 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.1; letter-spacing: -.01em; text-transform: none; }
   .body-section-61__content { grid-template-columns: 48% 52%; min-height: calc(830 * var(--reference-unit)); margin-top: calc(80 * var(--reference-unit)); }
   .body-section-61__content > div:first-child { padding-top: calc(12 * var(--reference-unit)); }
   body .body-section-61__content b { display: block; font-family: Arial, sans-serif !important; font-size: max(16px, calc(192 * var(--reference-unit))) !important; font-weight: 700; line-height: .9375; -webkit-text-stroke: 1px currentColor; -webkit-text-fill-color: transparent; }
@@ -819,7 +825,8 @@
   .body-section-61 ol { gap: calc(100 * var(--reference-unit)); }
   body .body-section-61 li { padding-bottom: calc(24 * var(--reference-unit)); border-bottom-width: calc(8 * var(--reference-unit)); border-radius: 0 0 calc(4 * var(--reference-unit)) calc(4 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(32 * var(--reference-unit))) !important; font-weight: 600; line-height: 1.2; }
 
-  body .body-section-62 { --reference-unit: calc(100vw / 2400); width: calc(2160 * var(--reference-unit)); min-height: calc(1110 * var(--reference-unit)); margin-inline: auto; padding: 0 calc(220 * var(--reference-unit)); }
+  body .body-section-62 { --reference-unit: calc(var(--section-width) / 2400); }
+body .body-section-62 > .section-container > .section-row > .section-column > .section-content { width: calc(2160 * var(--reference-unit)); min-height: calc(1110 * var(--reference-unit)); margin-inline: auto; padding: 0 calc(220 * var(--reference-unit)); }
   .body-section-62__grid { position: relative; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: calc(685 * var(--reference-unit)) minmax(calc(425 * var(--reference-unit)), auto); }
   .body-section-62__headline { grid-column: 1 / -1; padding: calc(400 * var(--reference-unit)) calc(90 * var(--reference-unit)) 0; }
   body .body-section-62__headline h2 { width: 112%; transform: scaleX(.9); transform-origin: left top; font-family: "Times New Roman", Georgia, serif !important; font-size: max(16px, calc(112 * var(--reference-unit))) !important; font-weight: 400; letter-spacing: -.065em; line-height: .83; }
@@ -838,7 +845,8 @@
   .body-section-62__action i { transform: rotate(45deg); font-size: max(16px, calc(28 * var(--reference-unit))); }
   body .body-section-62 > .reference-controls { top: auto; bottom: 0; transform: none; }
 
-  body .body-section-63 { --reference-unit: calc(100vw / 890); min-height: calc(371 * var(--reference-unit)); padding: calc(43 * var(--reference-unit)) calc(10 * var(--reference-unit)) calc(32 * var(--reference-unit)); }
+  body .body-section-63 { --reference-unit: calc(var(--section-width) / 890); }
+body .body-section-63 > .section-container > .section-row > .section-column > .section-content { min-height: calc(371 * var(--reference-unit)); padding: calc(43 * var(--reference-unit)) calc(10 * var(--reference-unit)) calc(32 * var(--reference-unit)); }
   .body-section-63__grid { gap: calc(11 * var(--reference-unit)); }
   .body-section-63 article { position: relative; display: flex; flex-direction: column; min-height: calc(143 * var(--reference-unit)); padding: calc(18 * var(--reference-unit)) calc(14 * var(--reference-unit)) calc(12 * var(--reference-unit)); }
   .body-section-63__lead { border-radius: calc(7 * var(--reference-unit)); }
@@ -851,7 +859,7 @@
   body .body-section-63 > .reference-controls { top: calc(45 * var(--reference-unit)); transform: none; }
 
   body .body-section-64 { --reference-unit: calc(100vw / 1920); min-height: calc(800 * var(--reference-unit)); padding: calc(205 * var(--reference-unit)) 0 calc(130 * var(--reference-unit)) calc(402 * var(--reference-unit)); }
-  .body-section-64 > div { max-width: calc(500 * var(--reference-unit)); }
+  .body-section-64 > .section-container > .section-row > .section-column > .section-content > div { max-width: calc(500 * var(--reference-unit)); }
   body .body-section-64 p { margin: 0; font-family: Arial, sans-serif !important; font-size: max(16px, calc(15 * var(--reference-unit))) !important; line-height: 1.7; }
   body .body-section-64 p:first-child { font-family: Arial, sans-serif !important; font-size: max(16px, calc(11 * var(--reference-unit))) !important; line-height: 1.4; letter-spacing: .2em; }
   body .body-section-64 p:first-child b { display: block; margin: 0 0 calc(9 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--reference-unit))) !important; letter-spacing: 0; }
@@ -888,10 +896,10 @@
   body .body-section-66 > .reference-controls { top: calc(20 * var(--reference-unit)); transform: none; }
 
   body .body-section-67 { --reference-unit: calc(100vw / 2880); width: calc(2736 * var(--reference-unit)); margin-inline: auto; grid-template-columns: calc(1108 * var(--reference-unit)) minmax(0, 1fr); min-height: calc(1200 * var(--reference-unit)); padding: 0 calc(160 * var(--reference-unit)) calc(210 * var(--reference-unit)); }
-  .body-section-67 > div:first-child { padding: 0; }
+  .body-section-67 > .section-container > .section-row > .section-column > .section-content > div:first-child { padding: 0; }
   body .body-section-67 h2 { width: 107%; margin: calc(-14 * var(--reference-unit)) 0 0; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(160 * var(--reference-unit))) !important; font-weight: 900; font-stretch: 85%; letter-spacing: -.035em; line-height: 1.1; transform: scaleX(.93); transform-origin: left top; }
-  body .body-section-67 > div:first-child p { margin: calc(14 * var(--reference-unit)) 0 calc(90 * var(--reference-unit)); font-family: "Heavu Reference Text", "Arial Narrow", sans-serif !important; font-size: max(16px, calc(76 * var(--reference-unit))) !important; font-weight: 400; font-stretch: 80%; line-height: 1.2; }
-  body .body-section-67 > div:first-child a { padding: calc(38 * var(--reference-unit)) calc(85 * var(--reference-unit)); border-radius: calc(12 * var(--reference-unit)); font-family: "Heavu Reference Text", "Arial Narrow", sans-serif !important; font-size: max(16px, calc(48 * var(--reference-unit))) !important; font-stretch: 75%; line-height: 1.2; }
+  body .body-section-67 > .section-container > .section-row > .section-column > .section-content > div:first-child p { margin: calc(14 * var(--reference-unit)) 0 calc(90 * var(--reference-unit)); font-family: "Heavu Reference Text", "Arial Narrow", sans-serif !important; font-size: max(16px, calc(76 * var(--reference-unit))) !important; font-weight: 400; font-stretch: 80%; line-height: 1.2; }
+  body .body-section-67 > .section-container > .section-row > .section-column > .section-content > div:first-child a { padding: calc(38 * var(--reference-unit)) calc(85 * var(--reference-unit)); border-radius: calc(12 * var(--reference-unit)); font-family: "Heavu Reference Text", "Arial Narrow", sans-serif !important; font-size: max(16px, calc(48 * var(--reference-unit))) !important; font-stretch: 75%; line-height: 1.2; }
   .body-section-67__faq { border-right: 1px solid #37383c; border-bottom: 1px solid #37383c; border-radius: 0 0 calc(10 * var(--reference-unit)) calc(10 * var(--reference-unit)); align-self: start; }
   body .body-section-67 summary { position: relative; padding: calc(52 * var(--reference-unit)) calc(95 * var(--reference-unit)) calc(52 * var(--reference-unit)) calc(55 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(57 * var(--reference-unit))) !important; font-weight: 500; font-stretch: 75%; line-height: 1.15; letter-spacing: -.02em; }
   .body-section-67 summary::after { position: absolute; right: calc(50 * var(--reference-unit)); top: calc(40 * var(--reference-unit)); font-family: Arial, sans-serif; font-size: calc(80 * var(--reference-unit)); font-weight: 400; line-height: 1; }
@@ -915,7 +923,7 @@
   body .body-section-68__numbers span { display: block; margin-top: calc(30 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(24 * var(--reference-unit))) !important; line-height: 1.3; }
 
   body .body-section-69 { --reference-unit: calc(100vw / 2880); min-height: calc(2950 * var(--reference-unit)); padding: calc(95 * var(--reference-unit)) calc(80 * var(--reference-unit)) calc(60 * var(--reference-unit)); }
-  body .body-section-69 > h2 { margin: 0; font-family: Arial, sans-serif !important; font-size: max(16px, calc(710 * var(--reference-unit))) !important; font-weight: 400; line-height: .95; letter-spacing: -.005em; }
+  body .body-section-69 > .section-container > .section-row > .section-column > .section-content > h2 { margin: 0; font-family: Arial, sans-serif !important; font-size: max(16px, calc(710 * var(--reference-unit))) !important; font-weight: 400; line-height: .95; letter-spacing: -.005em; }
   .body-section-69__intro { grid-template-columns: calc(850 * var(--reference-unit)) minmax(0, 1fr); gap: calc(75 * var(--reference-unit)); margin: calc(50 * var(--reference-unit)) 0 calc(145 * var(--reference-unit)); }
   body .body-section-69__intro b { font-family: Arial, sans-serif !important; font-size: max(16px, calc(28 * var(--reference-unit))) !important; font-weight: 400; letter-spacing: -.06em; line-height: 1.2; }
   body .body-section-69__intro p { max-width: calc(740 * var(--reference-unit)); margin-bottom: calc(65 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(40 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.3; letter-spacing: -.035em; }
@@ -935,7 +943,7 @@
   body .body-section-70 p { max-width: none; margin-bottom: calc(63 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(22 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.45; }
   .body-section-70 p:first-of-type { min-height: calc(96 * var(--reference-unit)); }
   .body-section-70 p:nth-of-type(2) { min-height: calc(162 * var(--reference-unit)); margin-bottom: calc(50 * var(--reference-unit)); }
-  .body-section-70 > img { height: calc(666 * var(--reference-unit)); border-radius: calc(12 * var(--reference-unit)); }
+  .body-section-70 > .section-container > .section-row > .section-column > .section-content > img { height: calc(666 * var(--reference-unit)); border-radius: calc(12 * var(--reference-unit)); }
   .body-section-70__stats { gap: calc(75 * var(--reference-unit)); }
   body .body-section-70__stats b { font-family: "Heavu Reference Condensed", "Arial Narrow", sans-serif !important; font-size: max(16px, calc(48 * var(--reference-unit))) !important; font-weight: 400; line-height: 1; }
   body .body-section-70__stats small { margin-top: calc(5 * var(--reference-unit)); font-family: "Arial Narrow", Arial, sans-serif !important; font-size: max(16px, calc(21 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.2; text-transform: capitalize; }
@@ -964,7 +972,7 @@
   body .body-section-72__content h2 { font-family: Arial, sans-serif !important; font-size: max(16px, calc(70 * var(--reference-unit))) !important; font-weight: 700; letter-spacing: -.04em; line-height: .95; }
   body .body-section-72__panel > small { right: calc(38 * var(--reference-unit)); bottom: calc(15 * var(--reference-unit)); font-family: monospace !important; font-size: max(16px, calc(10 * var(--reference-unit))) !important; line-height: 1.2; letter-spacing: 0; }
 
-  body .body-section-73 { --reference-unit: calc(100vw / 1597); }
+  body .body-section-73 { --reference-unit: calc(var(--section-width) / 1597); }
   .body-section-73__header { grid-template-columns: calc(210 * var(--reference-unit)) 1fr; height: calc(133 * var(--reference-unit)); }
   .body-section-73__brand { gap: calc(14 * var(--reference-unit)); padding-left: calc(31 * var(--reference-unit)); }
   .body-section-73__brand > i { font-size: calc(43 * var(--reference-unit)); }
@@ -990,7 +998,8 @@
   body .body-section-73__card aside p { margin: calc(25 * var(--reference-unit)) 0 calc(16 * var(--reference-unit)); font-size: max(16px, calc(14 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.7; }
   body .body-section-73__card aside a { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--reference-unit))) !important; font-weight: 700; }
 
-  body .body-section-74 { --reference-unit: calc(100vw / 2812); padding: calc(42 * var(--reference-unit)) calc(56 * var(--reference-unit)) calc(68 * var(--reference-unit)); }
+  body .body-section-74 { --reference-unit: calc(var(--section-width) / 2812); }
+body .body-section-74 > .section-container > .section-row > .section-column > .section-content { padding: calc(42 * var(--reference-unit)) calc(56 * var(--reference-unit)) calc(68 * var(--reference-unit)); }
   .body-section-74__panel { min-height: calc(481 * var(--reference-unit)); padding: calc(60 * var(--reference-unit)) calc(90 * var(--reference-unit)); border-radius: calc(8 * var(--reference-unit)); }
   body .body-section-74 h2 { margin: 0 0 calc(40 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(88 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.2; letter-spacing: -.01em; }
   body .body-section-74 p { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(36 * var(--reference-unit))) !important; line-height: 1.25; letter-spacing: -.025em; }
@@ -999,11 +1008,11 @@
   .body-section-74__cta i::before { content: '\f061'; }
 
   body .body-section-75 { --reference-unit: calc(100vw / 2175); grid-template-columns: calc(380 * var(--reference-unit)) 1fr; height: calc(1536 * var(--reference-unit)); }
-  .body-section-75 > aside { padding: calc(25 * var(--reference-unit)) calc(56 * var(--reference-unit)) calc(55 * var(--reference-unit)); }
-  body .body-section-75 > aside b { font-family: Arial, sans-serif !important; font-size: max(16px, calc(28 * var(--reference-unit))) !important; font-weight: 700; }
-  body .body-section-75 > aside p { margin: 0 0 calc(52 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(16 * var(--reference-unit))) !important; line-height: 1.2; }
-  .body-section-75 > aside p:last-child { margin-bottom: 0; }
-  body .body-section-75 > aside strong { margin-bottom: calc(12 * var(--reference-unit)); font-family: "Heavu Reference Technical", monospace !important; font-size: max(16px, calc(36 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.1; }
+  .body-section-75 > .section-container > .section-row > .section-column > .section-content > aside { padding: calc(25 * var(--reference-unit)) calc(56 * var(--reference-unit)) calc(55 * var(--reference-unit)); }
+  body .body-section-75 > .section-container > .section-row > .section-column > .section-content > aside b { font-family: Arial, sans-serif !important; font-size: max(16px, calc(28 * var(--reference-unit))) !important; font-weight: 700; }
+  body .body-section-75 > .section-container > .section-row > .section-column > .section-content > aside p { margin: 0 0 calc(52 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(16 * var(--reference-unit))) !important; line-height: 1.2; }
+  .body-section-75 > .section-container > .section-row > .section-column > .section-content > aside p:last-child { margin-bottom: 0; }
+  body .body-section-75 > .section-container > .section-row > .section-column > .section-content > aside strong { margin-bottom: calc(12 * var(--reference-unit)); font-family: "Heavu Reference Technical", monospace !important; font-size: max(16px, calc(36 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.1; }
   .body-section-75 nav { gap: calc(80 * var(--reference-unit)); height: calc(78 * var(--reference-unit)); padding: 0 calc(58 * var(--reference-unit)); }
   body .body-section-75 nav a, body .body-section-75 nav span { font-family: Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--reference-unit))) !important; line-height: 1.2; white-space: nowrap; letter-spacing: -.045em; }
   .body-section-75 nav a::before { margin-right: calc(15 * var(--reference-unit)); }
@@ -1015,7 +1024,8 @@
   body .body-section-75 footer p { max-width: calc(410 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--reference-unit))) !important; line-height: 1.35; letter-spacing: -.04em; }
   body .body-section-75 footer p:first-child { font-size: max(16px, calc(24 * var(--reference-unit))) !important; }
 
-  body .body-section-76 { --reference-unit: calc(100vw / 2153); padding-left: 0; }
+  body .body-section-76 { --reference-unit: calc(var(--section-width) / 2153); }
+body .body-section-76 > .section-container > .section-row > .section-column > .section-content { padding-left: 0; }
   .body-section-76__photo { min-height: calc(1215 * var(--reference-unit)); }
   .body-section-76__photo::after { right: calc(220 * var(--reference-unit)); left: calc(220 * var(--reference-unit)); }
   .body-section-76__intro { grid-template-columns: calc(930 * var(--reference-unit)) 1fr; gap: calc(90 * var(--reference-unit)); width: calc(1714 * var(--reference-unit)); margin: auto; padding: calc(115 * var(--reference-unit)) calc(70 * var(--reference-unit)) calc(110 * var(--reference-unit)); }
@@ -1085,7 +1095,8 @@
   body .body-section-77 h2, body .body-section-77 article > p { font-size: max(16px, calc(11 * var(--reference-unit))) !important; }
   body .body-section-77 > .reference-controls { top: calc(48 * var(--reference-unit)); transform: none; }
 
-  body .body-section-78 { --reference-unit: calc(100vw / 2582); min-height: calc(1406 * var(--reference-unit)); padding: calc(220 * var(--reference-unit)) calc(130 * var(--reference-unit)) 0; }
+  body .body-section-78 { --reference-unit: calc(var(--section-width) / 2582); }
+body .body-section-78 > .section-container > .section-row > .section-column > .section-content { min-height: calc(1406 * var(--reference-unit)); padding: calc(220 * var(--reference-unit)) calc(130 * var(--reference-unit)) 0; }
   .body-section-78__intro { grid-template-columns: calc(1390 * var(--reference-unit)) 1fr; gap: calc(132 * var(--reference-unit)); padding: 0 0 calc(137 * var(--reference-unit)); }
   body .body-section-78 h2 { position: relative; top: calc(-12 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(76 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.105263; letter-spacing: -.025em; }
   body .body-section-78__intro p { max-width: none; margin: calc(44 * var(--reference-unit)) 0 0; font-family: Arial, sans-serif !important; font-size: max(16px, calc(34 * var(--reference-unit))) !important; line-height: 1.15; letter-spacing: -.03em; }
@@ -1116,13 +1127,14 @@
 
   body .body-section-81 { --reference-unit: calc(100vw / 2155); min-height: calc(973 * var(--reference-unit)); padding: calc(160 * var(--reference-unit)) calc(88 * var(--reference-unit)) calc(112 * var(--reference-unit)); }
   body .body-section-81 h2 { position: relative; top: calc(-5 * var(--reference-unit)); margin: 0 0 calc(98 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(110 * var(--reference-unit))) !important; font-weight: 300; line-height: 1; letter-spacing: -.015em; }
-  .body-section-81 > div { gap: calc(31 * var(--reference-unit)); }
-  body .body-section-81 > div > a { min-height: calc(230 * var(--reference-unit)); padding: calc(35 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(28 * var(--reference-unit))) !important; line-height: 1.08; letter-spacing: -.035em; }
+  .body-section-81 > .section-container > .section-row > .section-column > .section-content > div { gap: calc(31 * var(--reference-unit)); }
+  body .body-section-81 > .section-container > .section-row > .section-column > .section-content > div > a { min-height: calc(230 * var(--reference-unit)); padding: calc(35 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(28 * var(--reference-unit))) !important; line-height: 1.08; letter-spacing: -.035em; }
   .body-section-81 i { top: calc(31 * var(--reference-unit)); right: calc(35 * var(--reference-unit)); font-size: calc(44 * var(--reference-unit)); font-weight: 900; transform: rotate(-45deg); }
   .body-section-81 i::before { content: '\f061'; }
   body .body-section-81 > .reference-controls { top: calc(165 * var(--reference-unit)); transform: none; }
 
-  body .body-section-82 { --reference-unit: calc(100vw / 2157); grid-template-columns: calc(1093 * var(--reference-unit)) 1fr; min-height: calc(1168 * var(--reference-unit)); }
+  body .body-section-82 { --reference-unit: calc(var(--section-width) / 2157); }
+body .body-section-82 > .section-container > .section-row > .section-column > .section-content { grid-template-columns: calc(1093 * var(--reference-unit)) 1fr; min-height: calc(1168 * var(--reference-unit)); }
   .body-section-82__copy { padding: calc(270 * var(--reference-unit)) calc(90 * var(--reference-unit)); }
   body .body-section-82 h2 { position: relative; top: calc(8 * var(--reference-unit)); margin: 0 0 calc(58 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(112 * var(--reference-unit))) !important; font-weight: 300; line-height: .95; letter-spacing: -.035em; }
   body .body-section-82__copy p { max-width: calc(600 * var(--reference-unit)); margin: 0 0 calc(40 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(24 * var(--reference-unit))) !important; line-height: 1.45; letter-spacing: -.005em; }
@@ -1137,7 +1149,8 @@
   .body-section-82__mosaic img:nth-child(5) { top: calc(950 * var(--reference-unit)); left: 0; height: calc(392 * var(--reference-unit)); }
   .body-section-82__mosaic img:nth-child(6) { top: calc(825 * var(--reference-unit)); right: 0; height: calc(392 * var(--reference-unit)); }
 
-  body .body-section-83 { --reference-unit: calc(100vw / 2108); min-height: calc(1048 * var(--reference-unit)); padding: 0 calc(70 * var(--reference-unit)); }
+  body .body-section-83 { --reference-unit: calc(var(--section-width) / 2108); }
+body .body-section-83 > .section-container > .section-row > .section-column > .section-content { min-height: calc(1048 * var(--reference-unit)); padding: 0 calc(70 * var(--reference-unit)); }
   .body-section-83__metric { padding-bottom: calc(48 * var(--reference-unit)); }
   body .body-section-83 b { display: inline-block; font-family: "Times New Roman", serif !important; font-size: max(16px, calc(170 * var(--reference-unit))) !important; font-weight: 400; line-height: .9; letter-spacing: -.085em; transform: translateY(calc(20 * var(--reference-unit))) scaleX(.9); }
   .body-section-83__metric:nth-child(1) b { transform: translateY(calc(20 * var(--reference-unit))) scaleX(.86); }
@@ -1148,7 +1161,7 @@
 
   body .body-section-84 { --reference-unit: calc(100vw / 2110); grid-template-columns: calc(970 * var(--reference-unit)) 1fr; height: calc(1522 * var(--reference-unit)); gap: calc(45 * var(--reference-unit)); padding: calc(120 * var(--reference-unit)) 0 0 calc(40 * var(--reference-unit)); }
   body .body-section-84 h2 { margin: calc(36 * var(--reference-unit)) 0 calc(16 * var(--reference-unit)); font-family: "Times New Roman", serif !important; font-size: max(16px, calc(94 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.08; letter-spacing: -.055em; white-space: nowrap; }
-  body .body-section-84 > div:first-child > p { max-width: calc(900 * var(--reference-unit)); margin: 0; font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(32 * var(--reference-unit))) !important; line-height: 1.3; letter-spacing: -.03em; }
+  body .body-section-84 > .section-container > .section-row > .section-column > .section-content > div:first-child > p { max-width: calc(900 * var(--reference-unit)); margin: 0; font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(32 * var(--reference-unit))) !important; line-height: 1.3; letter-spacing: -.03em; }
   .body-section-84 ul { margin: calc(459 * var(--reference-unit)) 0 0; }
   body .body-section-84 li { padding: calc(26 * var(--reference-unit)) 0; border-top: 0; border-bottom: 1px solid #e6e0d9; font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(30 * var(--reference-unit))) !important; line-height: 1.3; letter-spacing: -.04em; }
   .body-section-84 li.is-active { border-bottom-color: #77716a; }
@@ -1205,7 +1218,8 @@
   body .body-section-90 li { height: calc(68 * var(--reference-unit)); border-radius: calc(40 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(28 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.1; }
   body .body-section-90 > .reference-controls { top: calc(20 * var(--reference-unit)); transform: none; }
 
-  body .body-section-91 { --reference-unit: calc(100vw / 1361); height: calc(565 * var(--reference-unit)); padding: calc(52 * var(--reference-unit)) 0 0 calc(48 * var(--reference-unit)); }
+  body .body-section-91 { --reference-unit: calc(var(--section-width) / 1361); }
+body .body-section-91 > .section-container > .section-row > .section-column > .section-content { height: calc(565 * var(--reference-unit)); padding: calc(52 * var(--reference-unit)) 0 0 calc(48 * var(--reference-unit)); }
   body .body-section-91 h2 { position: relative; top: calc(2 * var(--reference-unit)); margin: 0 0 calc(45 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(54 * var(--reference-unit))) !important; font-weight: 500; letter-spacing: -.015em; line-height: 1.04; }
   body .body-section-91__copy > a { width: calc(214 * var(--reference-unit)); height: max(44px, calc(64 * var(--reference-unit))); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(16 * var(--reference-unit))) !important; font-weight: 500; }
   body .body-section-91__copy > .body-section-91__devices { width: auto; height: auto; margin-top: calc(14 * var(--reference-unit)); font-size: max(16px, calc(14 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.2; }
@@ -1250,7 +1264,8 @@
   .body-section-94__grid a { height: calc(360 * var(--reference-unit)); border-radius: calc(10 * var(--reference-unit)); }
   body .body-section-94__grid span { right: calc(16 * var(--reference-unit)); bottom: calc(16 * var(--reference-unit)); left: calc(16 * var(--reference-unit)); min-height: calc(40 * var(--reference-unit)); border-radius: calc(5 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(18 * var(--reference-unit))) !important; font-weight: 600; line-height: 1.1; }
 
-  body .body-section-95 { --reference-unit: calc(100vw / 1580); height: calc(429 * var(--reference-unit)); padding: calc(61 * var(--reference-unit)) calc(30 * var(--reference-unit)) 0; }
+  body .body-section-95 { --reference-unit: calc(var(--section-width) / 1580); }
+body .body-section-95 > .section-container > .section-row > .section-column > .section-content { height: calc(429 * var(--reference-unit)); padding: calc(61 * var(--reference-unit)) calc(30 * var(--reference-unit)) 0; }
   .body-section-95__intro { grid-template-columns: calc(600 * var(--reference-unit)) 1fr; max-width: calc(1156 * var(--reference-unit)); }
   body .body-section-95 h2 { font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(52 * var(--reference-unit))) !important; font-weight: 700; letter-spacing: 0; line-height: 1.2; }
   body .body-section-95__intro p { max-width: calc(470 * var(--reference-unit)); margin: calc(8 * var(--reference-unit)) 0 0; font-family: "Heavu Reference Light", Arial, sans-serif !important; font-size: max(16px, calc(17 * var(--reference-unit))) !important; font-weight: 300; line-height: 1.4; letter-spacing: 0; }
@@ -1265,7 +1280,8 @@
   body .body-section-95__logos span:nth-child(4) { font-family: Arial, sans-serif !important; font-size: 16px !important; }
   body .body-section-95__logos small { margin-top: calc(9 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: max(16px, calc(15 * var(--reference-unit))) !important; line-height: 1; letter-spacing: .25em; white-space: nowrap; }
 
-  body .body-section-96 { --reference-unit: calc(100vw / 1417); height: calc(716 * var(--reference-unit)); padding-top: calc(102 * var(--reference-unit)); }
+  body .body-section-96 { --reference-unit: calc(var(--section-width) / 1417); }
+body .body-section-96 > .section-container > .section-row > .section-column > .section-content { height: calc(716 * var(--reference-unit)); padding-top: calc(102 * var(--reference-unit)); }
   .body-section-96__track { gap: calc(24 * var(--reference-unit)); padding-left: calc(109 * var(--reference-unit)); }
   .body-section-96 article { flex-basis: calc(500 * var(--reference-unit)); height: calc(500 * var(--reference-unit)); }
   .body-section-96 article > div { right: calc(32 * var(--reference-unit)); bottom: calc(33 * var(--reference-unit)); left: calc(32 * var(--reference-unit)); }
@@ -1290,7 +1306,8 @@
   .body-section-97__certificate { flex-direction: column; align-items: flex-start; gap: calc(5 * var(--reference-unit)); margin-top: calc(22 * var(--reference-unit)); padding-left: calc(80 * var(--reference-unit)); }
   body .body-section-97__certificate p, body .body-section-97__certificate b, body .body-section-97__certificate span, body .body-section-97__certificate a { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(10 * var(--reference-unit))) !important; line-height: 1.5; white-space: nowrap; }
 
-  body .body-section-98 { --reference-unit: calc(100vw / 1406); height: calc(987 * var(--reference-unit)); padding: calc(110 * var(--reference-unit)) calc(60 * var(--reference-unit)) 0 calc(72 * var(--reference-unit)); }
+  body .body-section-98 { --reference-unit: calc(var(--section-width) / 1406); }
+body .body-section-98 > .section-container > .section-row > .section-column > .section-content { height: calc(987 * var(--reference-unit)); padding: calc(110 * var(--reference-unit)) calc(60 * var(--reference-unit)) 0 calc(72 * var(--reference-unit)); }
   body .body-section-98 h2 { position: relative; top: calc(3 * var(--reference-unit)); margin: 0 0 calc(72 * var(--reference-unit)); font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(50 * var(--reference-unit))) !important; font-weight: 700; letter-spacing: 0; line-height: 1.392; }
   .body-section-98__grid article { position: relative; min-height: calc(302 * var(--reference-unit)); padding: calc(48 * var(--reference-unit)); }
   .body-section-98__grid article:nth-child(5) { border-right: 1px solid #ddd; }
@@ -1318,17 +1335,19 @@
   body .body-section-99__grid h3 { max-width: calc(350 * var(--reference-unit)); min-height: calc(70 * var(--reference-unit)); margin: calc(21 * var(--reference-unit)) 0 calc(14 * var(--reference-unit)); font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(24 * var(--reference-unit))) !important; font-weight: 700; letter-spacing: 0; line-height: 1.4; }
   body .body-section-99__grid p { min-height: calc(92 * var(--reference-unit)); margin: 0 0 calc(26 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(17 * var(--reference-unit))) !important; line-height: 1.8; }
 
-  body .body-section-100 { --reference-unit: calc(100vw / 1438); height: calc(455 * var(--reference-unit)); padding: calc(83 * var(--reference-unit)) calc(80 * var(--reference-unit)) 0; }
+  body .body-section-100 { --reference-unit: calc(var(--section-width) / 1438); }
+body .body-section-100 > .section-container > .section-row > .section-column > .section-content { height: calc(455 * var(--reference-unit)); padding: calc(83 * var(--reference-unit)) calc(80 * var(--reference-unit)) 0; }
   body .body-section-100 h2 { position: relative; top: calc(3 * var(--reference-unit)); margin: 0 0 calc(73 * var(--reference-unit)); font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(50 * var(--reference-unit))) !important; font-weight: 700; letter-spacing: -.008em; line-height: 1.392; }
-  .body-section-100 > div[aria-label="Technology partners"] { grid-template-columns: calc(270 * var(--reference-unit)) calc(270 * var(--reference-unit)) calc(250 * var(--reference-unit)) calc(190 * var(--reference-unit)) 1fr; gap: calc(35 * var(--reference-unit)); }
-  body .body-section-100 > div[aria-label="Technology partners"] span { justify-content: flex-start; font-family: Arial, sans-serif !important; font-size: max(16px, calc(38 * var(--reference-unit))) !important; font-weight: 700; line-height: 1; letter-spacing: -.035em; }
-  body .body-section-100 > div[aria-label="Technology partners"] span:nth-child(2) { letter-spacing: -.04em; }
-  body .body-section-100 > div[aria-label="Technology partners"] span:nth-child(3) { gap: calc(7 * var(--reference-unit)); font-size: max(16px, calc(42 * var(--reference-unit))) !important; }
-  body .body-section-100 > div[aria-label="Technology partners"] small { font-family: Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.05; }
-  body .body-section-100 > div[aria-label="Technology partners"] span:nth-child(4) { font-family: serif !important; font-size: max(16px, calc(42 * var(--reference-unit))) !important; }
-  body .body-section-100 > div[aria-label="Technology partners"] span:nth-child(5) { justify-content: flex-end; font-size: max(16px, calc(38 * var(--reference-unit))) !important; }
+  .body-section-100 > .section-container > .section-row > .section-column > .section-content > div[aria-label="Technology partners"] { grid-template-columns: calc(270 * var(--reference-unit)) calc(270 * var(--reference-unit)) calc(250 * var(--reference-unit)) calc(190 * var(--reference-unit)) 1fr; gap: calc(35 * var(--reference-unit)); }
+  body .body-section-100 > .section-container > .section-row > .section-column > .section-content > div[aria-label="Technology partners"] span { justify-content: flex-start; font-family: Arial, sans-serif !important; font-size: max(16px, calc(38 * var(--reference-unit))) !important; font-weight: 700; line-height: 1; letter-spacing: -.035em; }
+  body .body-section-100 > .section-container > .section-row > .section-column > .section-content > div[aria-label="Technology partners"] span:nth-child(2) { letter-spacing: -.04em; }
+  body .body-section-100 > .section-container > .section-row > .section-column > .section-content > div[aria-label="Technology partners"] span:nth-child(3) { gap: calc(7 * var(--reference-unit)); font-size: max(16px, calc(42 * var(--reference-unit))) !important; }
+  body .body-section-100 > .section-container > .section-row > .section-column > .section-content > div[aria-label="Technology partners"] small { font-family: Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.05; }
+  body .body-section-100 > .section-container > .section-row > .section-column > .section-content > div[aria-label="Technology partners"] span:nth-child(4) { font-family: serif !important; font-size: max(16px, calc(42 * var(--reference-unit))) !important; }
+  body .body-section-100 > .section-container > .section-row > .section-column > .section-content > div[aria-label="Technology partners"] span:nth-child(5) { justify-content: flex-end; font-size: max(16px, calc(38 * var(--reference-unit))) !important; }
 
-  body .body-section-101 { --reference-unit: calc(100vw / 1915); height: calc(1264 * var(--reference-unit)); padding: calc(125 * var(--reference-unit)) 0 0 calc(298 * var(--reference-unit)); }
+  body .body-section-101 { --reference-unit: calc(var(--section-width) / 1915); }
+body .body-section-101 > .section-container > .section-row > .section-column > .section-content { height: calc(1264 * var(--reference-unit)); padding: calc(125 * var(--reference-unit)) 0 0 calc(298 * var(--reference-unit)); }
   body .body-section-101 h2 { margin: 0 0 calc(41 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(64 * var(--reference-unit))) !important; font-weight: 600; letter-spacing: -.035em; line-height: 1.2; }
   body .body-section-101__copy p { max-width: calc(1300 * var(--reference-unit)); min-height: calc(106 * var(--reference-unit)); margin: 0 0 calc(26 * var(--reference-unit)); font-family: "Heavu Reference Light", Arial, sans-serif !important; font-size: max(16px, calc(30 * var(--reference-unit))) !important; font-weight: 300; line-height: 1.7; letter-spacing: -.025em; }
   body .body-section-101__copy a { position: relative; top: calc(-7 * var(--reference-unit)); width: calc(168 * var(--reference-unit)); height: max(44px, calc(52 * var(--reference-unit))); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--reference-unit))) !important; font-weight: 600; border-radius: calc(3 * var(--reference-unit)); }
@@ -1339,13 +1358,15 @@
   .body-section-101__controls { left: calc(-120 * var(--reference-unit)); top: calc(230 * var(--reference-unit)); bottom: auto; gap: calc(20 * var(--reference-unit)); }
   .body-section-101__controls a { width: max(44px, calc(61 * var(--reference-unit))); height: max(44px, calc(61 * var(--reference-unit))); font-size: max(16px, calc(20 * var(--reference-unit))); }
 
-  body .body-section-102 { --reference-unit: calc(100vw / 1843); height: calc(633 * var(--reference-unit)); padding: calc(138 * var(--reference-unit)) calc(292 * var(--reference-unit)) 0 calc(230 * var(--reference-unit)); gap: calc(80 * var(--reference-unit)); }
+  body .body-section-102 { --reference-unit: calc(var(--section-width) / 1843); }
+body .body-section-102 > .section-container > .section-row > .section-column > .section-content { height: calc(633 * var(--reference-unit)); padding: calc(138 * var(--reference-unit)) calc(292 * var(--reference-unit)) 0 calc(230 * var(--reference-unit)); gap: calc(80 * var(--reference-unit)); }
   .body-section-102__card { height: calc(320 * var(--reference-unit)); }
   body .body-section-102__card h2 { position: relative; top: calc(3 * var(--reference-unit)); margin: 0 0 calc(21 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(31 * var(--reference-unit))) !important; font-weight: 600; letter-spacing: -.035em; line-height: 1.2; }
   body .body-section-102__card p { font-family: "Heavu Reference Light", Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--reference-unit))) !important; font-weight: 300; line-height: 1.4; letter-spacing: -.025em; }
   .body-section-102__card--muted :is(h2, p) { transform: translateX(calc(-18 * var(--reference-unit))); }
 
-  body .body-section-103 { --reference-unit: calc(100vw / 1895); height: calc(582 * var(--reference-unit)); padding: calc(140 * var(--reference-unit)) calc(280 * var(--reference-unit)) 0 calc(295 * var(--reference-unit)); grid-template-columns: calc(560 * var(--reference-unit)) 1fr; }
+  body .body-section-103 { --reference-unit: calc(var(--section-width) / 1895); }
+body .body-section-103 > .section-container > .section-row > .section-column > .section-content { height: calc(582 * var(--reference-unit)); padding: calc(140 * var(--reference-unit)) calc(280 * var(--reference-unit)) 0 calc(295 * var(--reference-unit)); grid-template-columns: calc(560 * var(--reference-unit)) 1fr; }
   body .body-section-103 h2 { margin: 0 0 calc(52 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(42 * var(--reference-unit))) !important; font-weight: 600; letter-spacing: -.035em; line-height: 1.36; }
   body .body-section-103__intro > a { width: calc(168 * var(--reference-unit)); height: max(44px, calc(51 * var(--reference-unit))); border-radius: calc(3 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--reference-unit))) !important; font-weight: 600; }
   .body-section-103__plans { gap: calc(39 * var(--reference-unit)); }
@@ -1356,7 +1377,8 @@
   body .body-section-103__plans h4 small { font-family: inherit !important; font-size: max(16px, calc(18 * var(--reference-unit))) !important; }
   body .body-section-103__plans a { width: calc(151 * var(--reference-unit)); height: max(44px, calc(39 * var(--reference-unit))); margin-top: calc(35 * var(--reference-unit)); border-radius: calc(3 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--reference-unit))) !important; font-weight: 600; }
 
-  body .body-section-104 { --reference-unit: calc(100vw / 1189); height: calc(561 * var(--reference-unit)); padding: calc(124 * var(--reference-unit)) calc(103 * var(--reference-unit)) 0 calc(109 * var(--reference-unit)); grid-template-columns: calc(499 * var(--reference-unit)) 1fr; }
+  body .body-section-104 { --reference-unit: calc(var(--section-width) / 1189); }
+body .body-section-104 > .section-container > .section-row > .section-column > .section-content { height: calc(561 * var(--reference-unit)); padding: calc(124 * var(--reference-unit)) calc(103 * var(--reference-unit)) 0 calc(109 * var(--reference-unit)); grid-template-columns: calc(499 * var(--reference-unit)) 1fr; }
   body .body-section-104__copy > p:first-child { margin: 0 0 calc(20 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--reference-unit))) !important; line-height: 1.2; letter-spacing: -.04em; }
   body .body-section-104 h2 { width: calc(480 * var(--reference-unit)); height: calc(148 * var(--reference-unit)); margin: 0 0 calc(29 * var(--reference-unit)); padding-left: calc(25 * var(--reference-unit)); border-left-width: calc(7 * var(--reference-unit)); font-family: "Heavu Reference Sans", Arial, sans-serif !important; font-size: max(16px, calc(58 * var(--reference-unit))) !important; font-weight: 1000; letter-spacing: -.05em; line-height: .89; transform: none; }
   body .body-section-104__copy > p:not(:first-child) { max-width: calc(390 * var(--reference-unit)); margin: 0 0 calc(20 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--reference-unit))) !important; line-height: 1.4; letter-spacing: -.02em; }
@@ -1379,7 +1401,8 @@
   .body-section-105__cards img { height: calc(70 * var(--reference-unit)); }
   .body-section-105__cards i { right: calc(34 * var(--reference-unit)); bottom: calc(53 * var(--reference-unit)); width: calc(36 * var(--reference-unit)); height: calc(36 * var(--reference-unit)); font-size: max(16px, calc(16 * var(--reference-unit))); }
 
-  body .body-section-106 { --reference-unit: calc(100vw / 1902); height: calc(1041 * var(--reference-unit)); }
+  body .body-section-106 { --reference-unit: calc(var(--section-width) / 1902); }
+body .body-section-106 > .section-container > .section-row > .section-column > .section-content { height: calc(1041 * var(--reference-unit)); }
   .body-section-106__hero { height: calc(740 * var(--reference-unit)); padding: calc(203 * var(--reference-unit)) 0 0 calc(365 * var(--reference-unit)); }
   body .body-section-106__hero > div > p { position: relative; top: calc(-1 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(72 * var(--reference-unit))) !important; font-weight: 400; letter-spacing: .03em; line-height: 1.2; }
   body .body-section-106 h2 { margin: 0 0 calc(16 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(84 * var(--reference-unit))) !important; font-weight: 600; letter-spacing: -.015em; line-height: 1.05; }
@@ -1404,7 +1427,8 @@
   .body-section-107__site { align-items: flex-start; }
   .body-section-107__site img { width: calc(572 * var(--reference-unit)); height: calc(400 * var(--reference-unit)); }
 
-  body .body-section-108 { --reference-unit: calc(100vw / 1913); height: calc(1420 * var(--reference-unit)); padding-top: calc(58 * var(--reference-unit)); }
+  body .body-section-108 { --reference-unit: calc(var(--section-width) / 1913); }
+body .body-section-108 > .section-container > .section-row > .section-column > .section-content { height: calc(1420 * var(--reference-unit)); padding-top: calc(58 * var(--reference-unit)); }
   .body-section-108__dark { position: relative; height: calc(786 * var(--reference-unit)); padding: calc(100 * var(--reference-unit)) calc(368 * var(--reference-unit)) 0 calc(375 * var(--reference-unit)); }
   .body-section-108__cta { grid-template-columns: calc(555 * var(--reference-unit)) calc(275 * var(--reference-unit)) calc(275 * var(--reference-unit)); gap: calc(30 * var(--reference-unit)); }
   body .body-section-108__cta h2 { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(44 * var(--reference-unit))) !important; font-weight: 600; line-height: 1.35; letter-spacing: -.025em; }
@@ -1466,7 +1490,8 @@
   .body-section-110 :is(.body-section-110__quote, .body-section-110__lead a, .body-section-110__about a) i { transform: rotate(-45deg); }
   .body-section-110 :is(.body-section-110__quote, .body-section-110__lead a, .body-section-110__about a) i::before { content: '\f061'; }
 
-  body .body-section-111 { --reference-unit: calc(100vw / 734); height: calc(130 * var(--reference-unit)); padding-top: calc(16 * var(--reference-unit)); }
+  body .body-section-111 { --reference-unit: calc(var(--section-width) / 734); }
+body .body-section-111 > .section-container > .section-row > .section-column > .section-content { height: calc(130 * var(--reference-unit)); padding-top: calc(16 * var(--reference-unit)); }
   .body-section-111__statement { justify-content: flex-start; gap: calc(170 * var(--reference-unit)); height: calc(61 * var(--reference-unit)); padding-left: calc(142 * var(--reference-unit)); }
   body .body-section-111__statement p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.2; }
   body .body-section-111__statement a { width: calc(65 * var(--reference-unit)); height: max(44px, calc(21 * var(--reference-unit))); border-radius: calc(1 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: 16px !important; font-weight: 500; }
@@ -1477,7 +1502,8 @@
   body .body-section-111__contacts b { font-size: max(16px, calc(6 * var(--reference-unit))) !important; }
   .body-section-111__contacts p { gap: calc(2 * var(--reference-unit)); }
 
-  body .body-section-112 { --reference-unit: calc(100vw / 1438); height: calc(776 * var(--reference-unit)); }
+  body .body-section-112 { --reference-unit: calc(var(--section-width) / 1438); }
+body .body-section-112 > .section-container > .section-row > .section-column > .section-content { height: calc(776 * var(--reference-unit)); }
   .body-section-112 header { height: calc(306 * var(--reference-unit)); padding-top: calc(50 * var(--reference-unit)); }
   body .body-section-112 h2 { margin: 0 0 calc(32 * var(--reference-unit)); font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(50 * var(--reference-unit))) !important; font-weight: 600; line-height: 1.3; letter-spacing: -.015em; }
   body .body-section-112 header p { font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--reference-unit))) !important; line-height: 1.2; }
@@ -1498,8 +1524,9 @@
   .body-section-113__video span { width: calc(118 * var(--reference-unit)); height: calc(118 * var(--reference-unit)); font-size: calc(40 * var(--reference-unit)); }
   body .body-section-113__video i { margin-left: calc(6 * var(--reference-unit)); font-size: calc(40 * var(--reference-unit)) !important; }
 
-  body .body-section-114 { --reference-unit: calc(100vw / 1470); height: calc(832 * var(--reference-unit)); padding: calc(93 * var(--reference-unit)) 0 0; }
-  body .body-section-114 > h2 { position: relative; top: calc(-6 * var(--reference-unit)); margin: 0 0 calc(71 * var(--reference-unit)); font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(52 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.35; letter-spacing: -.01em; }
+  body .body-section-114 { --reference-unit: calc(var(--section-width) / 1470); }
+body .body-section-114 > .section-container > .section-row > .section-column > .section-content { height: calc(832 * var(--reference-unit)); padding: calc(93 * var(--reference-unit)) 0 0; }
+  body .body-section-114 > .section-container > .section-row > .section-column > .section-content > h2 { position: relative; top: calc(-6 * var(--reference-unit)); margin: 0 0 calc(71 * var(--reference-unit)); font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(52 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.35; letter-spacing: -.01em; }
   .body-section-114__grid { height: calc(447 * var(--reference-unit)); min-height: 0; }
   .body-section-114 article { padding: 0; }
   body .body-section-114 h3 { position: absolute; top: calc(40 * var(--reference-unit)); left: calc(25 * var(--reference-unit)); right: calc(25 * var(--reference-unit)); font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(24 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.2; letter-spacing: -.025em; }
@@ -1517,7 +1544,7 @@
   .body-section-115__sectors { bottom: calc(35 * var(--reference-unit)); left: calc(38 * var(--reference-unit)); width: calc(1014 * var(--reference-unit)); }
   body .body-section-115__sectors a { min-height: calc(77 * var(--reference-unit)); padding: calc(14 * var(--reference-unit)) calc(10 * var(--reference-unit)) calc(4 * var(--reference-unit)); font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(52 * var(--reference-unit))) !important; font-weight: 600; letter-spacing: -.02em; line-height: 1.12; }
   .body-section-115__sectors a:not(.is-active) { padding-left: 0; }
-  .body-section-115 > img { right: calc(39 * var(--reference-unit)); bottom: calc(33 * var(--reference-unit)); width: calc(385 * var(--reference-unit)); height: calc(385 * var(--reference-unit)); }
+  .body-section-115 > .section-container > .section-row > .section-column > .section-content > img { right: calc(39 * var(--reference-unit)); bottom: calc(33 * var(--reference-unit)); width: calc(385 * var(--reference-unit)); height: calc(385 * var(--reference-unit)); }
 
   body .body-section-116 { --reference-unit: calc(100vw / 1475); height: calc(2855 * var(--reference-unit)); }
   .body-section-116__hero { height: calc(1108 * var(--reference-unit)); padding-top: calc(80 * var(--reference-unit)); }
@@ -1552,7 +1579,8 @@
   body .body-section-117__right a { display: inline-flex; align-items: center; justify-content: center; width: max(139px, calc(139 * var(--reference-unit))); height: max(44px, calc(52 * var(--reference-unit))); padding: 0; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--reference-unit))) !important; font-weight: 500; letter-spacing: .13em; }
   .body-section-117__right img { position: absolute; top: calc(318 * var(--reference-unit)); width: calc(363 * var(--reference-unit)); height: calc(280 * var(--reference-unit)); border-radius: calc(6 * var(--reference-unit)); }
 
-  body .body-section-118 { --reference-unit: calc(100vw / 1439); position: relative; height: calc(758 * var(--reference-unit)); padding-top: calc(30 * var(--reference-unit)); }
+  body .body-section-118 { --reference-unit: calc(var(--section-width) / 1439); position: relative; }
+body .body-section-118 > .section-container > .section-row > .section-column > .section-content { height: calc(758 * var(--reference-unit)); padding-top: calc(30 * var(--reference-unit)); }
   .body-section-118 header { height: calc(570 * var(--reference-unit)); padding-top: calc(72 * var(--reference-unit)); }
   body .body-section-118 h2 { position: relative; top: calc(-3 * var(--reference-unit)); margin: 0 0 calc(26 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(43 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.25; letter-spacing: 0; }
   body .body-section-118 header a { display: inline-flex; align-items: center; justify-content: center; width: max(212px, calc(212 * var(--reference-unit))); height: max(44px, calc(52 * var(--reference-unit))); padding: 0; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--reference-unit))) !important; font-weight: 500; letter-spacing: .1em; }
@@ -1578,7 +1606,8 @@
   body .body-section-119 p { margin: 0 0 calc(12 * var(--reference-unit)); font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(16 * var(--reference-unit))) !important; font-weight: 600; line-height: 1.2; letter-spacing: -.015em; }
   .body-section-119 p:last-child { margin-bottom: 0; font-weight: 400; }
 
-  body .body-section-120 { --reference-unit: calc(100vw / 1430); height: calc(894 * var(--reference-unit)); padding: calc(135 * var(--reference-unit)) calc(95 * var(--reference-unit)) 0 calc(90 * var(--reference-unit)); grid-template-columns: calc(619 * var(--reference-unit)) minmax(0, 1fr); }
+  body .body-section-120 { --reference-unit: calc(var(--section-width) / 1430); }
+body .body-section-120 > .section-container > .section-row > .section-column > .section-content { height: calc(894 * var(--reference-unit)); padding: calc(135 * var(--reference-unit)) calc(95 * var(--reference-unit)) 0 calc(90 * var(--reference-unit)); grid-template-columns: calc(619 * var(--reference-unit)) minmax(0, 1fr); }
   body .body-section-120__intro h2 { margin: 0 0 calc(34 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(54 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.2; letter-spacing: -.015em; }
   body .body-section-120__intro p { max-width: calc(570 * var(--reference-unit)); margin: 0 0 calc(28 * var(--reference-unit)); font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(18 * var(--reference-unit))) !important; line-height: 1.3; letter-spacing: -.025em; }
   body .body-section-120__intro a { justify-content: center; width: calc(220 * var(--reference-unit)); min-height: max(44px, calc(52 * var(--reference-unit))); gap: calc(15 * var(--reference-unit)); padding: 0; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--reference-unit))) !important; font-weight: 500; letter-spacing: .16em; line-height: 1.2; }
@@ -1592,7 +1621,8 @@
   .body-section-120__timeline .is-active img { height: calc(285 * var(--reference-unit)); border-radius: calc(6 * var(--reference-unit)); }
   .body-section-120__timeline article:not(.is-active) { min-height: calc(61 * var(--reference-unit)); align-items: center; }
 
-  body .body-section-121 { --reference-unit: calc(100vw / 1428); height: auto; min-height: calc(766 * var(--reference-unit)); padding: calc(90 * var(--reference-unit)) calc(70 * var(--reference-unit)) calc(90 * var(--reference-unit)) calc(80 * var(--reference-unit)); grid-template-columns: calc(540 * var(--reference-unit)) minmax(0, 1fr); gap: calc(110 * var(--reference-unit)); }
+  body .body-section-121 { --reference-unit: calc(var(--section-width) / 1428); }
+body .body-section-121 > .section-container > .section-row > .section-column > .section-content { height: auto; min-height: calc(766 * var(--reference-unit)); padding: calc(90 * var(--reference-unit)) calc(70 * var(--reference-unit)) calc(90 * var(--reference-unit)) calc(80 * var(--reference-unit)); grid-template-columns: calc(540 * var(--reference-unit)) minmax(0, 1fr); gap: calc(110 * var(--reference-unit)); }
   .body-section-121__aside { padding: calc(7 * var(--reference-unit)) 0 0; }
   body .body-section-121 > .reference-controls { top: calc(97 * var(--reference-unit)); right: auto; left: calc(645 * var(--reference-unit)); transform: none; grid-template-columns: 60px !important; }
   body .body-section-121__aside h2 { position: relative; top: calc(-4 * var(--reference-unit)); font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(44 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.2; letter-spacing: -.03em; }
@@ -1645,7 +1675,8 @@
   body .body-section-125__stats article:last-child small { font-size: max(16px, calc(40 * var(--reference-unit))) !important; }
   body .body-section-125__stats p { margin: calc(36 * var(--reference-unit)) 0 0; font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--reference-unit))) !important; line-height: 1.35; }
 
-  body .body-section-126 { --reference-unit: calc(100vw / 1967); height: calc(1077 * var(--reference-unit)); }
+  body .body-section-126 { --reference-unit: calc(var(--section-width) / 1967); }
+body .body-section-126 > .section-container > .section-row > .section-column > .section-content { height: calc(1077 * var(--reference-unit)); }
   body .body-section-126__iso { top: calc(180 * var(--reference-unit)); right: calc(-80 * var(--reference-unit)); font-family: Arial, sans-serif !important; font-size: calc(880 * var(--reference-unit)) !important; font-weight: 900; line-height: .72; letter-spacing: -.15em; }
   .body-section-126__video { top: calc(115 * var(--reference-unit)); left: calc(65 * var(--reference-unit)); width: calc(1125 * var(--reference-unit)); height: calc(770 * var(--reference-unit)); border-radius: calc(19 * var(--reference-unit)); }
   .body-section-126__video span { width: calc(164 * var(--reference-unit)); height: calc(164 * var(--reference-unit)); }
@@ -1660,7 +1691,7 @@
   .body-section-126__clients { bottom: calc(73 * var(--reference-unit)); left: calc(281 * var(--reference-unit)); }
 
   body .body-section-127 { --reference-unit: calc(100vw / 1199); height: calc(574 * var(--reference-unit)); }
-  .body-section-127 > div { right: calc(32 * var(--reference-unit)); bottom: calc(28 * var(--reference-unit)); left: calc(32 * var(--reference-unit)); }
+  .body-section-127 > .section-container > .section-row > .section-column > .section-content > div { right: calc(32 * var(--reference-unit)); bottom: calc(28 * var(--reference-unit)); left: calc(32 * var(--reference-unit)); }
   body .body-section-127 h2 { position: relative; top: calc(5 * var(--reference-unit)); width: max-content; max-width: calc(810 * var(--reference-unit)); margin: 0 0 calc(12 * var(--reference-unit)); transform: scaleX(1.4); transform-origin: left center; font-family: "Heavu Reference Technical", Arial, sans-serif !important; font-size: max(16px, calc(72 * var(--reference-unit))) !important; font-weight: 600; letter-spacing: -.04em; line-height: .88; white-space: nowrap; }
   body .body-section-127 p { transform: scaleX(1.06); transform-origin: left center; font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(18 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.05; }
 
@@ -1703,7 +1734,8 @@
   body .body-section-130__rail strong { padding: calc(24 * var(--reference-unit)) calc(15 * var(--reference-unit)); font-family: "Heavu Reference Condensed", Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.2; }
   body .body-section-130__rail article:nth-child(n+3) strong { font-family: "Manrope", Arial, sans-serif !important; font-weight: 700; text-transform: none; }
 
-  body .body-section-131 { --reference-unit: calc(100vw / 1436); box-sizing: border-box; height: calc(578 * var(--reference-unit)); padding: calc(36 * var(--reference-unit)) 0 calc(47 * var(--reference-unit)); grid-template-columns: calc(720 * var(--reference-unit)) minmax(0, 1fr); }
+  body .body-section-131 { --reference-unit: calc(var(--section-width) / 1436); box-sizing: border-box; }
+body .body-section-131 > .section-container > .section-row > .section-column > .section-content { height: calc(578 * var(--reference-unit)); padding: calc(36 * var(--reference-unit)) 0 calc(47 * var(--reference-unit)); grid-template-columns: calc(720 * var(--reference-unit)) minmax(0, 1fr); }
   .body-section-131__video a { width: calc(84 * var(--reference-unit)); height: calc(84 * var(--reference-unit)); border-width: calc(4 * var(--reference-unit)); }
   body .body-section-131__video i { margin-left: calc(5 * var(--reference-unit)); font-size: max(16px, calc(28 * var(--reference-unit))) !important; }
   body .body-section-131__list a { position: relative; grid-template-columns: calc(100 * var(--reference-unit)) minmax(0, 1fr); font-family: "Heavu Reference Condensed", Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--reference-unit))) !important; font-weight: 400; line-height: 1.2; letter-spacing: .11em; }
@@ -1736,9 +1768,10 @@
   body .body-section-133 li { gap: calc(15 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(17 * var(--reference-unit))) !important; line-height: 1.3; }
   body .body-section-133 li span { font-family: inherit !important; font-size: inherit !important; }
   body .body-section-133 li i { flex: 0 0 calc(26 * var(--reference-unit)); font-size: max(16px, calc(26 * var(--reference-unit))) !important; }
-  .body-section-133 > img { height: calc(487 * var(--reference-unit)); }
+  .body-section-133 > .section-container > .section-row > .section-column > .section-content > img { height: calc(487 * var(--reference-unit)); }
 
-  body .body-section-134 { --reference-unit: calc(100vw / 1509); min-height: calc(1518 * var(--reference-unit)); padding: calc(75 * var(--reference-unit)) calc(93 * var(--reference-unit)) calc(60 * var(--reference-unit)) calc(96 * var(--reference-unit)); }
+  body .body-section-134 { --reference-unit: calc(var(--section-width) / 1509); }
+body .body-section-134 > .section-container > .section-row > .section-column > .section-content { min-height: calc(1518 * var(--reference-unit)); padding: calc(75 * var(--reference-unit)) calc(93 * var(--reference-unit)) calc(60 * var(--reference-unit)) calc(96 * var(--reference-unit)); }
   body .body-section-134 header > p { margin: 0 0 calc(27 * var(--reference-unit)); padding: calc(15 * var(--reference-unit)) calc(12 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--reference-unit))) !important; line-height: 1.2; letter-spacing: .1em; }
   .body-section-134 header > p::before { width: calc(12 * var(--reference-unit)); height: calc(12 * var(--reference-unit)); margin: 0 calc(12 * var(--reference-unit)) 0 0; vertical-align: baseline; }
   body .body-section-134 h2 { margin: 0 0 calc(27 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(36 * var(--reference-unit))) !important; font-weight: 500; line-height: 1.2; letter-spacing: -.025em; }
@@ -1754,7 +1787,8 @@
   body :is(.body-section-132__copy > p:first-child, .body-section-133__eyebrow, .body-section-134 header > p) { margin-bottom: calc(27 * var(--reference-unit) + max(0px, calc(6 * var(--reference-unit) - max(0px, calc(16px - 12 * var(--reference-unit))) * 1.4))); }
   body :is(.body-section-132, .body-section-133, .body-section-134) h2 { margin-bottom: calc(27 * var(--reference-unit) - max(0px, calc(3 * var(--reference-unit) - max(0px, calc(16px - 12 * var(--reference-unit))) * .7))); }
 
-  body .body-section-135 { --reference-unit: calc(100vw / 829); height: calc(258 * var(--reference-unit)); padding: calc(20 * var(--reference-unit)) calc(20 * var(--reference-unit)) calc(36 * var(--reference-unit)) calc(32 * var(--reference-unit)); }
+  body .body-section-135 { --reference-unit: calc(var(--section-width) / 829); }
+body .body-section-135 > .section-container > .section-row > .section-column > .section-content { height: calc(258 * var(--reference-unit)); padding: calc(20 * var(--reference-unit)) calc(20 * var(--reference-unit)) calc(36 * var(--reference-unit)) calc(32 * var(--reference-unit)); }
   body .body-section-135__industries > p { margin: 0 0 calc(9 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(8 * var(--reference-unit))) !important; font-weight: 700; line-height: 1.2; }
   .body-section-135__industries > div { height: calc(52 * var(--reference-unit)); }
   .body-section-135__industries article { gap: calc(7 * var(--reference-unit)); }
@@ -1775,7 +1809,8 @@
   body .body-section-134__grid h3, body .body-section-134__grid p { width: calc(100% / 1.11); transform: scaleX(1.11); transform-origin: left top; }
   body .body-section-135 > .reference-controls { top: 10px; transform: none; grid-template-columns: repeat(3, 60px) !important; }
 
-  body .body-section-123 { --reference-unit: calc(100vw / 955); height: calc(1305 * var(--reference-unit)); }
+  body .body-section-123 { --reference-unit: calc(var(--section-width) / 955); }
+body .body-section-123 > .section-container > .section-row > .section-column > .section-content { height: calc(1305 * var(--reference-unit)); }
   .body-section-123__header { position: relative; grid-template-columns: minmax(0, 1fr) auto calc(52 * var(--reference-unit)); height: calc(52 * var(--reference-unit)); }
   body .body-section-123__brand { justify-self: start; width: max-content; gap: calc(5 * var(--reference-unit)); padding-left: calc(19 * var(--reference-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(9 * var(--reference-unit))) !important; font-weight: 500; line-height: 1; }
   body .body-section-123__brand span { font-family: inherit !important; font-size: inherit !important; }
@@ -1809,8 +1844,9 @@
   body main > section.body-section-123[class] .body-section-123__arrows button:not(.reference-control) { display: grid; width: max(44px, calc(32 * var(--reference-unit))); height: max(44px, calc(30 * var(--reference-unit))); min-height: 0 !important; padding: 0; border: 0; place-items: center; background: transparent; color: inherit; }
   body .body-section-123__arrows i { font-size: max(16px, calc(10 * var(--reference-unit))) !important; }
 
-  body main > :is(.body-section-136, .body-section-137, .body-section-138, .body-section-139, .body-section-140) > .new-section-container { display: contents; }
-  body main > section.body-section-136[class] { --section-unit: calc(100vw / 917); height: auto !important; min-height: calc(284 * var(--section-unit)) !important; padding: calc(21 * var(--section-unit)) calc(46 * var(--section-unit)) calc(23 * var(--section-unit)) calc(51 * var(--section-unit)) !important; }
+
+  body main > section.body-section-136[class] { --section-unit: calc(var(--section-width) / 917); }
+body main > section.body-section-136[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(284 * var(--section-unit)) !important; padding: calc(21 * var(--section-unit)) calc(46 * var(--section-unit)) calc(23 * var(--section-unit)) calc(51 * var(--section-unit)) !important; }
   body main > section.body-section-136[class] .body-section-136__eyebrow { font-size: max(16px, calc(10 * var(--section-unit))) !important; line-height: 1.4; }
   body main > section.body-section-136[class] h2 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-weight: 600; letter-spacing: 0; }
   body main > section.body-section-136[class] mark { font-family: Georgia, serif !important; font-size: max(16px, calc(23 * var(--section-unit))) !important; font-style: normal; font-weight: 700; line-height: inherit; }
@@ -1819,10 +1855,12 @@
   body main > section.body-section-136[class] strong { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(30 * var(--section-unit))) !important; font-weight: 600; line-height: 1.05; letter-spacing: -.025em; }
   body main > section.body-section-136[class] .body-section-136__metrics p { margin-top: calc(17 * var(--section-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--section-unit))) !important; line-height: 1.2; }
 
-  body main > section.body-section-137[class] { --section-unit: calc(100vw / 1588); height: calc(316 * var(--section-unit)) !important; min-height: 0 !important; padding: calc(97 * var(--section-unit)) calc(117 * var(--section-unit)) calc(50 * var(--section-unit)) !important; }
+  body main > section.body-section-137[class] { --section-unit: calc(var(--section-width) / 1588); }
+body main > section.body-section-137[class] > .section-container > .section-row > .section-column > .section-content { height: calc(316 * var(--section-unit)) !important; min-height: 0 !important; padding: calc(97 * var(--section-unit)) calc(117 * var(--section-unit)) calc(50 * var(--section-unit)) !important; }
   body main > section.body-section-137[class] h2 { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-weight: 600; }
 
-  body main > section.body-section-138[class] { --section-unit: calc(100vw / 1317); height: auto !important; min-height: calc(643 * var(--section-unit)) !important; padding: calc(70 * var(--section-unit)) calc(84 * var(--section-unit)) calc(108 * var(--section-unit)) !important; }
+  body main > section.body-section-138[class] { --section-unit: calc(var(--section-width) / 1317); }
+body main > section.body-section-138[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(643 * var(--section-unit)) !important; padding: calc(70 * var(--section-unit)) calc(84 * var(--section-unit)) calc(108 * var(--section-unit)) !important; }
   body main > section.body-section-138[class] h2 { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(32 * var(--section-unit))) !important; font-weight: 600; line-height: 1.2; }
   body main > section.body-section-138[class] .body-section-138__subtitle { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(25 * var(--section-unit))) !important; font-weight: 400; line-height: 1.23; }
   .body-section-138__cards { margin-top: calc(74 * var(--section-unit)); }
@@ -1840,11 +1878,13 @@
   body main > section.body-section-139[class] .body-section-139__form button { font-size: max(16px, calc(22 * var(--section-unit))) !important; font-weight: 600; line-height: 1.2; }
   body main > section.body-section-139[class] .body-section-139__form button i { font-size: max(16px, calc(24 * var(--section-unit))) !important; line-height: 1; }
 
-  body main > section.body-section-140[class] { --section-unit: calc(100vw / 1077); height: calc(967 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; overflow: hidden; border-radius: 0 0 calc(18 * var(--section-unit)) calc(18 * var(--section-unit)); }
+  body main > section.body-section-140[class] { --section-unit: calc(var(--section-width) / 1077); overflow: hidden; border-radius: 0 0 calc(18 * var(--section-unit)) calc(18 * var(--section-unit)); }
+body main > section.body-section-140[class] > .section-container > .section-row > .section-column > .section-content { height: calc(967 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
   body main > section.body-section-140[class] .body-section-140__benefits span { font-size: max(16px, calc(14 * var(--section-unit))) !important; line-height: 1.6; }
 
-  body main > :is(.body-section-141, .body-section-142, .body-section-143, .body-section-144, .body-section-145) > .new-section-container { display: contents; }
-  body main > section.body-section-141[class] { --section-unit: calc(100vw / 698); height: auto !important; min-height: calc(457 * var(--section-unit)) !important; padding: 0 0 calc(42 * var(--section-unit)) !important; }
+
+  body main > section.body-section-141[class] { --section-unit: calc(var(--section-width) / 698); }
+body main > section.body-section-141[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(457 * var(--section-unit)) !important; padding: 0 0 calc(42 * var(--section-unit)) !important; }
   body main > section.body-section-141[class] h2 { font-family: "Heavu Reference Technical", Arial, sans-serif !important; font-size: max(16px, calc(25 * var(--section-unit))) !important; font-weight: 700; line-height: 1.1712; letter-spacing: -.035em; word-spacing: calc(2 * var(--section-unit)); }
   body main > section.body-section-141[class] .body-section-141__description { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(7 * var(--section-unit))) !important; line-height: max(20px, calc(14.625 * var(--section-unit))); }
   body main > section.body-section-141[class] .body-section-141__metrics strong { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(44 * var(--section-unit))) !important; font-weight: 300; line-height: 1.1; }
@@ -1852,7 +1892,8 @@
   body main > section.body-section-141[class] .body-section-141__mission span { font-family: "Heavu Reference Technical", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--section-unit))) !important; font-weight: 700; line-height: 1.45; }
   body main > section.body-section-141[class] .body-section-141__mission i { font-size: max(16px, calc(14 * var(--section-unit))) !important; }
 
-  body main > section.body-section-142[class] { --section-unit: calc(100vw / 1151); height: auto !important; min-height: calc(607 * var(--section-unit)) !important; padding: calc(60 * var(--section-unit)) calc(64 * var(--section-unit)) calc(49 * var(--section-unit)) calc(72 * var(--section-unit)) !important; }
+  body main > section.body-section-142[class] { --section-unit: calc(var(--section-width) / 1151); }
+body main > section.body-section-142[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(607 * var(--section-unit)) !important; padding: calc(60 * var(--section-unit)) calc(64 * var(--section-unit)) calc(49 * var(--section-unit)) calc(72 * var(--section-unit)) !important; }
   body main > section.body-section-142[class] .body-section-142__intro > p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(16 * var(--section-unit))) !important; font-weight: 500; line-height: 1.4; }
   body main > section.body-section-142[class] h2 { font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(37 * var(--section-unit))) !important; font-weight: 700; line-height: 1.13; letter-spacing: .01em; }
   body main > section.body-section-142[class] .body-section-142__card h3 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(18 * var(--section-unit))) !important; font-weight: 500; line-height: 1.25; }
@@ -1861,7 +1902,8 @@
   body main > section.body-section-142[class] .body-section-142__solution h3 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(18 * var(--section-unit))) !important; font-weight: 500; line-height: 1.22; }
   body main > section.body-section-142[class] .body-section-142__solution a { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(15 * var(--section-unit))) !important; font-weight: 700; line-height: 1.4; white-space: nowrap; }
 
-  body main > section.body-section-143[class] { --section-unit: calc(100vw / 380); height: auto !important; min-height: calc(151 * var(--section-unit)) !important; padding: 0 !important; }
+  body main > section.body-section-143[class] { --section-unit: calc(var(--section-width) / 380); }
+body main > section.body-section-143[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(151 * var(--section-unit)) !important; padding: 0 !important; }
   .body-section-143__benefits { height: calc(38 * var(--section-unit)); }
   body main > section.body-section-143[class] .body-section-143__benefits h3 { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(7.8 * var(--section-unit))) !important; font-weight: 600; line-height: 1.4; }
   body main > section.body-section-143[class] .body-section-143__benefits p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(7.2 * var(--section-unit))) !important; font-weight: 500; line-height: 1.7; }
@@ -1870,7 +1912,8 @@
   body main > section.body-section-143[class] .body-section-143__fields label > i:first-child { font-size: max(16px, calc(10 * var(--section-unit))) !important; }
   body main > section.body-section-143[class] .body-section-143__fields label > i:last-child { font-size: max(16px, calc(8 * var(--section-unit))) !important; }
 
-  body main > section.body-section-144[class] { --section-unit: calc(100vw / 1195); height: calc(127 * var(--section-unit)) !important; min-height: 0 !important; padding: calc(25 * var(--section-unit)) calc(74 * var(--section-unit)) calc(27 * var(--section-unit)) calc(86 * var(--section-unit)) !important; }
+  body main > section.body-section-144[class] { --section-unit: calc(var(--section-width) / 1195); }
+body main > section.body-section-144[class] > .section-container > .section-row > .section-column > .section-content { height: calc(127 * var(--section-unit)) !important; min-height: 0 !important; padding: calc(25 * var(--section-unit)) calc(74 * var(--section-unit)) calc(27 * var(--section-unit)) calc(86 * var(--section-unit)) !important; }
   body main > section.body-section-144[class] > .reference-controls { top: calc(14 * var(--section-unit)); left: calc(270 * var(--section-unit)); right: auto; gap: 6px; grid-template-columns: repeat(2, 48px) !important; }
   body main > section.body-section-144[class] > .reference-controls > :is(a, button) { width: 48px; height: 48px; min-height: 48px !important; max-width: 48px; max-height: 48px; }
   body main > section.body-section-144[class] strong { font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(44 * var(--section-unit))) !important; font-weight: 700; font-style: normal; line-height: 1.125; letter-spacing: -.025em; transform: skewX(-7deg); }
@@ -1886,14 +1929,16 @@
   body main > section.body-section-145[class] .body-section-145__steps p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(11 * var(--section-unit))) !important; line-height: 1.4; }
   body main > section.body-section-145[class] .body-section-145__quote { width: calc(266 * var(--section-unit)); height: calc(53 * var(--section-unit)); padding: 0; font-size: max(16px, calc(17 * var(--section-unit))) !important; line-height: 1.4; }
 
-  body main > :is(.body-section-146, .body-section-147, .body-section-148, .body-section-149, .body-section-150) > .new-section-container { display: contents; }
-  body main > section.body-section-146[class] { --section-unit: calc(100vw / 996); height: calc(446 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
+
+  body main > section.body-section-146[class] { --section-unit: calc(var(--section-width) / 996); }
+body main > section.body-section-146[class] > .section-container > .section-row > .section-column > .section-content { height: calc(446 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
   body main > section.body-section-146[class] h2 { font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(53 * var(--section-unit))) !important; font-weight: 700; line-height: 1.02; transform: scaleX(.97); transform-origin: left top; }
   body main > section.body-section-146[class] .body-section-146__subtitle { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--section-unit))) !important; line-height: 1.4; }
   body main > section.body-section-146[class] .body-section-146__quote { width: calc(154 * var(--section-unit)); height: calc(46 * var(--section-unit)); padding: 0; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(11 * var(--section-unit))) !important; line-height: 1.4; }
   body main > section.body-section-146[class] :is(.body-section-146__subtitle i, .body-section-146__quote i) { font-size: 16px !important; }
 
-  body main > section.body-section-147[class] { --section-unit: calc(100vw / 2951); height: calc(1246 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
+  body main > section.body-section-147[class] { --section-unit: calc(var(--section-width) / 2951); }
+body main > section.body-section-147[class] > .section-container > .section-row > .section-column > .section-content { height: calc(1246 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
   body main > section.body-section-147[class] .body-section-147__eyebrow { width: max-content; min-width: calc(368 * var(--section-unit)); height: calc(75 * var(--section-unit)); padding: 0 calc(24 * var(--section-unit)); font-size: max(16px, calc(24 * var(--section-unit))) !important; font-weight: 500; line-height: 1.4; }
   body main > section.body-section-147[class] h2 { font-weight: 600; letter-spacing: -.03em; }
   body main > section.body-section-147[class] .body-section-147__description { top: calc(240 * var(--section-unit) - max(0px, 16px - 24 * var(--section-unit)) * 8); font-size: max(16px, calc(24 * var(--section-unit))) !important; font-weight: 500; line-height: 1.55; }
@@ -1904,7 +1949,8 @@
   body main > section.body-section-147.new-body-section[class] .body-section-147__card-link { width: max(44px, calc(87 * var(--section-unit))); height: max(44px, calc(87 * var(--section-unit))); min-height: 0 !important; }
   body main > section.body-section-147[class] .body-section-147__card-link i { font-size: max(16px, calc(21 * var(--section-unit))) !important; }
 
-  body main > section.body-section-148[class] { --section-unit: calc(100vw / 1400); height: auto !important; min-height: calc(722 * var(--section-unit)) !important; padding: calc(17 * var(--section-unit)) 0 calc(45 * var(--section-unit)) !important; }
+  body main > section.body-section-148[class] { --section-unit: calc(var(--section-width) / 1400); }
+body main > section.body-section-148[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(722 * var(--section-unit)) !important; padding: calc(17 * var(--section-unit)) 0 calc(45 * var(--section-unit)) !important; }
   body main > section.body-section-148[class] .body-section-148__eyebrow { font-size: max(16px, calc(10 * var(--section-unit))) !important; line-height: 1.4; }
   body main > section.body-section-148[class] h2 { margin-top: calc(23 * var(--section-unit) - max(0px, 16px - 10 * var(--section-unit)) * 1.4); font-family: Georgia, serif !important; font-size: max(16px, calc(33 * var(--section-unit))) !important; font-weight: 400; line-height: 1; letter-spacing: -.025em; }
   body main > section.body-section-148[class] h2 span { font-family: inherit !important; }
@@ -1916,7 +1962,8 @@
   body main > section.body-section-148.new-body-section[class] .body-section-148__play { width: max(44px, calc(39 * var(--section-unit))); height: max(44px, calc(39 * var(--section-unit))); min-height: 0 !important; }
   body main > section.body-section-148[class] .body-section-148__play i { font-size: max(16px, calc(13 * var(--section-unit))) !important; }
 
-  body main > section.body-section-149[class] { --section-unit: calc(100vw / 1063); height: auto !important; min-height: calc(922 * var(--section-unit)) !important; padding: calc(29 * var(--section-unit)) calc(64 * var(--section-unit)) calc(108 * var(--section-unit)) calc(72 * var(--section-unit)) !important; }
+  body main > section.body-section-149[class] { --section-unit: calc(var(--section-width) / 1063); }
+body main > section.body-section-149[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(922 * var(--section-unit)) !important; padding: calc(29 * var(--section-unit)) calc(64 * var(--section-unit)) calc(108 * var(--section-unit)) calc(72 * var(--section-unit)) !important; }
   body main > section.body-section-149[class] h2 { font-weight: 500; }
   body main > section.body-section-149[class] h2 span { display: inline-block; margin-left: calc(6 * var(--section-unit)); }
   body main > section.body-section-149[class] h2 span:last-child { margin-left: calc(10 * var(--section-unit)); transform: scaleX(1.01); transform-origin: left center; }
@@ -1929,7 +1976,8 @@
   body main > section.body-section-149[class] .body-section-149__byline { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(11.5 * var(--section-unit))) !important; line-height: 1.45; }
   body main > section.body-section-149[class] :is(.body-section-149__learn i, .body-section-149__action i, blockquote i) { font-size: max(16px, calc(12 * var(--section-unit))) !important; }
 
-  body main > section.body-section-150[class] { --section-unit: calc(100vw / 1125); height: auto !important; min-height: calc(628 * var(--section-unit)) !important; padding: calc(49 * var(--section-unit)) calc(87 * var(--section-unit)) calc(57 * var(--section-unit)) calc(85 * var(--section-unit)) !important; }
+  body main > section.body-section-150[class] { --section-unit: calc(var(--section-width) / 1125); }
+body main > section.body-section-150[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(628 * var(--section-unit)) !important; padding: calc(49 * var(--section-unit)) calc(87 * var(--section-unit)) calc(57 * var(--section-unit)) calc(85 * var(--section-unit)) !important; }
   body main > section.body-section-150[class] h2 { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-weight: 500; }
   body main > section.body-section-150[class] .body-section-150__header p { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(17 * var(--section-unit))) !important; line-height: 1.6; }
   body main > section.body-section-150[class] .body-section-150__caption p { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(18 * var(--section-unit))) !important; line-height: 1.4; }
@@ -1940,8 +1988,9 @@
   body main > section.body-section-150[class] .body-section-150__toolbar :is(button[data-preview-play], button[data-preview-fullscreen]) i { font-size: max(16px, calc(16 * var(--section-unit))) !important; }
   body main > section.body-section-150[class] .body-section-150__time { font-size: max(16px, calc(14 * var(--section-unit))) !important; line-height: 1.4; }
 
-  body main > :is(.body-section-151, .body-section-152, .body-section-153, .body-section-154, .body-section-155) > .new-section-container { display: contents; }
-  body main > section.body-section-151[class] { --section-unit: calc(100vw / 3193); height: auto !important; min-height: calc(1495 * var(--section-unit)) !important; padding: calc(95 * var(--section-unit)) calc(275 * var(--section-unit)) calc(151 * var(--section-unit)) calc(279 * var(--section-unit)) !important; }
+
+  body main > section.body-section-151[class] { --section-unit: calc(var(--section-width) / 3193); }
+body main > section.body-section-151[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(1495 * var(--section-unit)) !important; padding: calc(95 * var(--section-unit)) calc(275 * var(--section-unit)) calc(151 * var(--section-unit)) calc(279 * var(--section-unit)) !important; }
   body main > section.body-section-151[class] h2 { font-family: Manrope, Arial, sans-serif !important; font-size: max(16px, calc(36 * var(--section-unit))) !important; font-weight: 600; line-height: 1.3; }
   body main > section.body-section-151[class] .body-section-151__fields label { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(30 * var(--section-unit))) !important; font-weight: 500; line-height: 1.25; }
   .body-section-151__input, .body-section-151__input--price { height: calc(95 * var(--section-unit)); min-height: 0; }
@@ -1955,7 +2004,8 @@
   .body-section-151__price-steps i { font-size: max(16px, calc(17 * var(--section-unit))) !important; line-height: 1; }
   body main > section.body-section-151.new-body-section[class] .body-section-151__submit { height: calc(95 * var(--section-unit)); min-height: 0 !important; font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(32 * var(--section-unit))) !important; font-weight: 400; line-height: 1.3; }
 
-  body main > section.body-section-152[class] { --section-unit: calc(100vw / 922); height: calc(149 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
+  body main > section.body-section-152[class] { --section-unit: calc(var(--section-width) / 922); }
+body main > section.body-section-152[class] > .section-container > .section-row > .section-column > .section-content { height: calc(149 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
   body main > section.body-section-152[class] > .reference-controls { top: 0; }
   .body-section-152__strip { top: calc(42 * var(--section-unit)); left: calc(-71 * var(--section-unit)); right: auto; white-space: nowrap; }
   body main > section.body-section-152[class] .body-section-152__strip h2 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(80 * var(--section-unit))) !important; font-weight: 800; line-height: 1; letter-spacing: calc(.3 * var(--section-unit)); }
@@ -1963,7 +2013,8 @@
   body main > section.body-section-152[class] .body-section-152__cta { margin-right: calc(30 * var(--section-unit)); }
   .body-section-152__cta i { font-size: max(16px, calc(26 * var(--section-unit))) !important; font-weight: 900; }
 
-  body main > section.body-section-153[class] { --section-unit: calc(100vw / 1928); height: auto !important; min-height: calc(977 * var(--section-unit)) !important; padding: calc(115 * var(--section-unit)) calc(82 * var(--section-unit)) calc(174 * var(--section-unit)) calc(104 * var(--section-unit)) !important; }
+  body main > section.body-section-153[class] { --section-unit: calc(var(--section-width) / 1928); }
+body main > section.body-section-153[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(977 * var(--section-unit)) !important; padding: calc(115 * var(--section-unit)) calc(82 * var(--section-unit)) calc(174 * var(--section-unit)) calc(104 * var(--section-unit)) !important; }
   body main > section.body-section-153[class] h2 { font-family: "Heavu Reference Condensed", Impact, sans-serif !important; font-size: max(16px, calc(80 * var(--section-unit))) !important; font-weight: 400; line-height: 1.02; letter-spacing: 0; -webkit-text-stroke: 0; }
   .body-section-153__name { height: calc(104 * var(--section-unit)); flex-direction: row; align-items: center; gap: 0; }
   body main > section.body-section-153[class] h3 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(28 * var(--section-unit))) !important; font-weight: 600; line-height: 1.2; letter-spacing: calc(.3 * var(--section-unit)); }
@@ -1971,7 +2022,8 @@
   body main > section.body-section-153.new-body-section[class] .body-section-153__social a { display: grid; place-items: center; width: max(16px, calc(24 * var(--section-unit))); height: max(16px, calc(24 * var(--section-unit))); min-height: 0 !important; font-size: max(16px, calc(24 * var(--section-unit))) !important; line-height: 1; }
   .body-section-153__social i { font-size: inherit; }
 
-  body main > section.body-section-154[class] { --section-unit: calc(100vw / 1945); height: auto !important; min-height: calc(1115 * var(--section-unit)) !important; padding: calc(98 * var(--section-unit)) calc(99 * var(--section-unit)) calc(65 * var(--section-unit)) calc(104 * var(--section-unit)) !important; }
+  body main > section.body-section-154[class] { --section-unit: calc(var(--section-width) / 1945); }
+body main > section.body-section-154[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(1115 * var(--section-unit)) !important; padding: calc(98 * var(--section-unit)) calc(99 * var(--section-unit)) calc(65 * var(--section-unit)) calc(104 * var(--section-unit)) !important; }
   body main > section.body-section-154[class] h2 { font-family: "Heavu Reference Condensed", Impact, sans-serif !important; font-size: max(16px, calc(80 * var(--section-unit))) !important; font-weight: 400; line-height: 1.02; letter-spacing: 0; -webkit-text-stroke: 0; }
   body main > section.body-section-154.new-body-section[class] .body-section-154__more { min-height: 0 !important; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(20 * var(--section-unit))) !important; font-weight: 500; line-height: 1.3; }
   .body-section-154__more i { font-size: max(16px, calc(17 * var(--section-unit))) !important; }
@@ -1989,22 +2041,26 @@
   body main > section.body-section-155[class] .body-section-155__services p { font-size: max(16px, calc(14 * var(--section-unit))) !important; font-weight: 600; line-height: 1.4; }
   .body-section-155__services article { padding-top: calc(39 * var(--section-unit)); }
 
-  body main > :is(.body-section-156, .body-section-157, .body-section-158, .body-section-159, .body-section-160) > .new-section-container { display: contents; }
-  body main > section.body-section-156[class] { --section-unit: calc(100vw / 1198); height: calc(185 * var(--section-unit)) !important; min-height: 0 !important; padding: calc(27 * var(--section-unit)) 0 calc(23 * var(--section-unit)) !important; }
+
+  body main > section.body-section-156[class] { --section-unit: calc(var(--section-width) / 1198); }
+body main > section.body-section-156[class] > .section-container > .section-row > .section-column > .section-content { height: calc(185 * var(--section-unit)) !important; min-height: 0 !important; padding: calc(27 * var(--section-unit)) 0 calc(23 * var(--section-unit)) !important; }
   body main > section.body-section-156[class] h2 { font-size: max(16px, calc(34 * var(--section-unit))) !important; font-weight: 600; line-height: 1.3; letter-spacing: calc(.5 * var(--section-unit)); }
   body main > section.body-section-156.new-body-section[class] .body-section-156__band a { width: calc(141 * var(--section-unit)); height: calc(49 * var(--section-unit)); min-height: 0 !important; padding: 0; font-family: Manrope, Arial, sans-serif !important; font-size: max(16px, calc(13 * var(--section-unit))) !important; font-weight: 700; line-height: 1.3; }
 
-  body main > section.body-section-157[class] { --section-unit: calc(100vw / 1341); height: calc(210 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
+  body main > section.body-section-157[class] { --section-unit: calc(var(--section-width) / 1341); }
+body main > section.body-section-157[class] > .section-container > .section-row > .section-column > .section-content { height: calc(210 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
   body main > section.body-section-157[class] h2 { font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(36 * var(--section-unit))) !important; font-weight: 700; line-height: 1.2; }
   body main > section.body-section-157[class] p { font-family: "Heavu Reference Regular", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--section-unit))) !important; font-weight: 400; line-height: calc(31 * var(--section-unit)); }
   body main > section.body-section-157[class] .body-section-157__preview span { font-size: max(16px, calc(20 * var(--section-unit))) !important; line-height: 1; }
   .body-section-157__preview i { font-size: inherit; }
 
-  body main > section.body-section-158[class] { --section-unit: calc(100vw / 1349); display: flex !important; height: auto !important; min-height: calc(227 * var(--section-unit)) !important; padding: calc(83 * var(--section-unit)) calc(149 * var(--section-unit)) calc(80 * var(--section-unit)) calc(147 * var(--section-unit)) !important; }
+  body main > section.body-section-158[class] { --section-unit: calc(var(--section-width) / 1349); }
+body main > section.body-section-158[class] > .section-container > .section-row > .section-column > .section-content { display: flex !important; height: auto !important; min-height: calc(227 * var(--section-unit)) !important; padding: calc(83 * var(--section-unit)) calc(149 * var(--section-unit)) calc(80 * var(--section-unit)) calc(147 * var(--section-unit)) !important; }
   body main > section.body-section-158[class] h2 { top: calc(-3 * var(--section-unit)); font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(26.4 * var(--section-unit))) !important; font-weight: 700; line-height: 1.3; }
-  body main > section.body-section-158[class] > .new-section-container > a { font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--section-unit))) !important; font-weight: 700; line-height: 1.3; }
+  body main > section.body-section-158[class] > .section-container > .section-row > .section-column > .section-content > a { font-family: "Heavu Reference Geometric", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--section-unit))) !important; font-weight: 700; line-height: 1.3; }
 
-  body main > section.body-section-159[class] { --section-unit: calc(100vw / 1399); height: auto !important; min-height: calc(633 * var(--section-unit)) !important; padding: calc(57 * var(--section-unit)) calc(51 * var(--section-unit)) calc(15 * var(--section-unit)) calc(52 * var(--section-unit)) !important; }
+  body main > section.body-section-159[class] { --section-unit: calc(var(--section-width) / 1399); }
+body main > section.body-section-159[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(633 * var(--section-unit)) !important; padding: calc(57 * var(--section-unit)) calc(51 * var(--section-unit)) calc(15 * var(--section-unit)) calc(52 * var(--section-unit)) !important; }
   body main > section.body-section-159[class] h2 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(48 * var(--section-unit))) !important; font-weight: 400; line-height: calc(55 * var(--section-unit)); }
   body main > section.body-section-159[class] .body-section-159__header p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(22 * var(--section-unit))) !important; font-weight: 400; line-height: calc(32 * var(--section-unit)); }
   body main > section.body-section-159[class] .body-section-159__team > p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(22 * var(--section-unit))) !important; font-weight: 500; line-height: 1.3; }
@@ -2018,8 +2074,9 @@
   body main > section.body-section-160.new-body-section[class] .body-section-160__actions a { width: calc(210 * var(--section-unit)); height: calc(51 * var(--section-unit)); min-height: 0 !important; padding: 0; font-family: Manrope, Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--section-unit))) !important; font-weight: 700; line-height: 1.3; }
   body main > section.body-section-160[class] .body-section-160__photo > a { font-size: max(16px, calc(15 * var(--section-unit))) !important; line-height: 1; }
 
-  body main > :is(.body-section-161, .body-section-162, .body-section-163, .body-section-164, .body-section-165) > .new-section-container { display: contents; }
-  body main > section.body-section-161[class] { --section-unit: calc(100vw / 1591); height: auto !important; min-height: calc(154 * var(--section-unit)) !important; padding: calc(36 * var(--section-unit)) 0 0 !important; }
+
+  body main > section.body-section-161[class] { --section-unit: calc(var(--section-width) / 1591); }
+body main > section.body-section-161[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(154 * var(--section-unit)) !important; padding: calc(36 * var(--section-unit)) 0 0 !important; }
   body main > section.body-section-161[class] h2 { font-size: max(16px, calc(18 * var(--section-unit))) !important; font-weight: 700; line-height: calc(24 * var(--section-unit)); }
   body main > section.body-section-161[class] .body-section-161__intro p { width: calc(300 * var(--section-unit)); font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(13 * var(--section-unit))) !important; font-weight: 400; line-height: max(20px, calc(20 * var(--section-unit))); }
   body main > section.body-section-161.new-body-section[class] input { min-height: 0 !important; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(13 * var(--section-unit))) !important; line-height: 1.3; }
@@ -2039,13 +2096,15 @@
   body main > section.body-section-162[class] .body-section-162__support p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(10 * var(--section-unit))) !important; font-weight: 400; line-height: calc(17 * var(--section-unit)); }
   body main > section.body-section-162.new-body-section[class] .body-section-162__contact { width: calc(98 * var(--section-unit)); height: calc(34 * var(--section-unit)); min-height: 0 !important; padding: 0; font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(10 * var(--section-unit))) !important; font-weight: 600; line-height: 1.3; }
 
-  body main > section.body-section-163[class] { --section-unit: calc(100vw / 837); height: auto !important; min-height: calc(423 * var(--section-unit)) !important; padding: calc(40 * var(--section-unit)) calc(84 * var(--section-unit)) calc(55 * var(--section-unit)) calc(99 * var(--section-unit)) !important; }
+  body main > section.body-section-163[class] { --section-unit: calc(var(--section-width) / 837); }
+body main > section.body-section-163[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(423 * var(--section-unit)) !important; padding: calc(40 * var(--section-unit)) calc(84 * var(--section-unit)) calc(55 * var(--section-unit)) calc(99 * var(--section-unit)) !important; }
   body main > section.body-section-163[class] h2, body main > section.body-section-163[class] h2 span { font-family: "Heavu Reference Condensed", Impact, sans-serif !important; font-size: max(16px, calc(37 * var(--section-unit))) !important; font-weight: 400; line-height: calc(49 * var(--section-unit)); -webkit-text-stroke: 0; }
   body main > section.body-section-163[class] summary, body main > section.body-section-163[class] .body-section-163__question, body main > section.body-section-163[class] .body-section-163__question > span { font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--section-unit))) !important; font-weight: 600; line-height: 1.4; }
   .body-section-163__toggle i { font-size: max(16px, calc(14 * var(--section-unit))) !important; line-height: 1; }
   body main > section.body-section-163[class] details > p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(14 * var(--section-unit))) !important; line-height: 1.6; }
 
-  body main > section.body-section-164[class] { --section-unit: calc(100vw / 1920); height: auto !important; min-height: calc(1230 * var(--section-unit)) !important; padding: 0 !important; }
+  body main > section.body-section-164[class] { --section-unit: calc(var(--section-width) / 1920); }
+body main > section.body-section-164[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(1230 * var(--section-unit)) !important; padding: 0 !important; }
   .body-section-164__collage { grid-template-rows: calc(383 * var(--section-unit)) calc(388 * var(--section-unit)); }
   body main > section.body-section-164[class] .body-section-164__category h3 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(56 * var(--section-unit))) !important; font-weight: 700; line-height: 1.2; }
   body main > section.body-section-164.new-body-section[class] .body-section-164__category a { min-height: 0 !important; font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(26 * var(--section-unit))) !important; font-weight: 700; line-height: 1.2; }
@@ -2057,22 +2116,25 @@
   body main > section.body-section-164[class] .body-section-164__metrics strong { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(88 * var(--section-unit))) !important; font-weight: 900; font-style: normal; line-height: calc(108 * var(--section-unit)); }
   body main > section.body-section-164[class] .body-section-164__metrics p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(30 * var(--section-unit))) !important; font-weight: 300; line-height: 1.4; }
 
-  body main > section.body-section-165[class] { --section-unit: calc(100vw / 2925); height: auto !important; min-height: calc(1689 * var(--section-unit)) !important; padding: calc(109 * var(--section-unit)) 0 calc(180 * var(--section-unit)) !important; }
+  body main > section.body-section-165[class] { --section-unit: calc(var(--section-width) / 2925); }
+body main > section.body-section-165[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(1689 * var(--section-unit)) !important; padding: calc(109 * var(--section-unit)) 0 calc(180 * var(--section-unit)) !important; }
   body main > section.body-section-165[class] h2 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(82 * var(--section-unit))) !important; font-weight: 300; line-height: calc(108 * var(--section-unit)); }
   body main > section.body-section-165[class] .body-section-165__intro p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(34 * var(--section-unit))) !important; font-weight: 400; line-height: calc(48 * var(--section-unit)); }
   body main > section.body-section-165.new-body-section[class] .body-section-165__navigation button { min-width: 0 !important; min-height: 0 !important; font-size: max(16px, calc(40 * var(--section-unit))) !important; line-height: 1; }
   body main > section.body-section-165[class] h3 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(44 * var(--section-unit))) !important; font-weight: 400; line-height: calc(53 * var(--section-unit)); }
   body main > section.body-section-165[class] .body-section-165__copy p { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(34 * var(--section-unit))) !important; font-weight: 400; line-height: calc(48 * var(--section-unit)); }
 
-  body main > :is(.body-section-166, .body-section-167, .body-section-168, .body-section-169) > .new-section-container { display: contents; }
+
   body main > section.body-section-166[class] { --section-unit: calc(100vw / 1038); height: calc(142 * var(--section-unit)) !important; min-height: 0 !important; padding: 0 !important; }
 
-  body main > section.body-section-167[class] { --section-unit: calc(100vw / 2277); height: auto !important; min-height: calc(1642 * var(--section-unit)) !important; padding: calc(166 * var(--section-unit)) 0 0 !important; }
+  body main > section.body-section-167[class] { --section-unit: calc(var(--section-width) / 2277); }
+body main > section.body-section-167[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(1642 * var(--section-unit)) !important; padding: calc(166 * var(--section-unit)) 0 0 !important; }
   body main > section.body-section-167[class] .body-section-167__eyebrow { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(24 * var(--section-unit))) !important; font-weight: 500; line-height: calc(34 * var(--section-unit)); }
   body main > section.body-section-167[class] .body-section-167__eyebrow i { font-size: max(16px, calc(24 * var(--section-unit))) !important; line-height: 1; }
   body main > section.body-section-167[class] h2 { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(80 * var(--section-unit))) !important; font-weight: 500; line-height: calc(96 * var(--section-unit)); }
 
-  body main > section.body-section-168[class] { --section-unit: calc(100vw / 1393); height: auto !important; min-height: calc(850 * var(--section-unit)) !important; padding: calc(28 * var(--section-unit)) calc(5 * var(--section-unit)) calc(16 * var(--section-unit)) calc(10 * var(--section-unit)) !important; }
+  body main > section.body-section-168[class] { --section-unit: calc(var(--section-width) / 1393); }
+body main > section.body-section-168[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(850 * var(--section-unit)) !important; padding: calc(28 * var(--section-unit)) calc(5 * var(--section-unit)) calc(16 * var(--section-unit)) calc(10 * var(--section-unit)) !important; }
   body main > section.body-section-168[class] .body-section-168__eyebrow { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(12 * var(--section-unit))) !important; font-weight: 500; line-height: calc(16 * var(--section-unit)); }
   body main > section.body-section-168[class] .body-section-168__eyebrow i { font-size: max(16px, calc(6 * var(--section-unit))) !important; line-height: 1; }
   body main > section.body-section-168[class] h2, body main > section.body-section-168[class] h2 span { font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(44 * var(--section-unit))) !important; font-weight: 700; line-height: calc(52 * var(--section-unit)); letter-spacing: calc(-1.6 * var(--section-unit)); }
@@ -2085,7 +2147,8 @@
   body main > section.body-section-168.new-body-section[class] .body-section-168__caption > a { min-height: 0 !important; }
   body main > section.body-section-168[class] .body-section-168__caption > a i { font-size: max(16px, calc(12 * var(--section-unit))) !important; line-height: 1; }
 
-  body main > section.body-section-169[class] { --section-unit: calc(100vw / 678); height: auto !important; min-height: calc(500 * var(--section-unit)) !important; padding: calc(39 * var(--section-unit)) 0 calc(24 * var(--section-unit)) calc(17 * var(--section-unit)) !important; background-image: linear-gradient(to bottom, #fafafa 0 calc(329 * var(--section-unit)), #1768e5 calc(329 * var(--section-unit)) 100%); }
+  body main > section.body-section-169[class] { --section-unit: calc(var(--section-width) / 678); background-image: linear-gradient(to bottom, #fafafa 0 calc(329 * var(--section-unit)), #1768e5 calc(329 * var(--section-unit)) 100%); }
+body main > section.body-section-169[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(500 * var(--section-unit)) !important; padding: calc(39 * var(--section-unit)) 0 calc(24 * var(--section-unit)) calc(17 * var(--section-unit)) !important; }
   body main > section.body-section-169[class] .body-section-169__label { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(6 * var(--section-unit))) !important; font-weight: 400; line-height: max(20px, calc(12 * var(--section-unit))); }
   body main > section.body-section-169[class] h2 { font-family: "Manrope", Arial, sans-serif !important; font-size: max(16px, calc(22 * var(--section-unit))) !important; font-weight: 600; line-height: calc(27 * var(--section-unit)); }
   body main > section.body-section-169[class] figcaption { font-family: "Heavu Reference Text", Arial, sans-serif !important; font-size: max(16px, calc(11 * var(--section-unit))) !important; font-weight: 400; line-height: 1.4; }
