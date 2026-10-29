@@ -31,3 +31,8 @@ body main > section.layout-section[data-reference-id="144"] > .reference-control
 .body-section-96__track, .body-section-112__rail, .body-section-118__rail { clip-path: inset(0); }
 .hero-reference .section-content { overflow: visible; }
 .footer-section > .section-container > .section-row > .section-column > .section-content { overflow: visible; }
+
+/* Inner content wrappers preserve existing flex and grid item geometry. */
+.column-content { display: contents; }
+/* The heading retains its original span in this essential mosaic. */
+.section-grid-18-0 > .column-shell { grid-column: 1 / 3; }
