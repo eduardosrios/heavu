@@ -89,7 +89,8 @@
     const $button = $(this);
     const $feature = $button.closest(".body-section-18__feature");
 
-    $button.addClass("is-active").attr("aria-selected", "true").siblings().removeClass("is-active").attr("aria-selected", "false");
+    $feature.find(".body-section-18__tabs button").removeClass("is-active").attr("aria-selected", "false");
+    $button.addClass("is-active").attr("aria-selected", "true");
     $feature.find(".body-section-18__panel h3").text($button.data("title"));
     $feature.find(".body-section-18__panel p").text($button.data("copy"));
   });
