@@ -26,11 +26,23 @@ body {
   color: var(--heavu-ink);
   font-family: var(--heavu-body);
   letter-spacing: 0.02em;
+  --heavu-text-line-height: 1.8;
 }
 
 a {
   text-decoration: none;
 }
+
+/* Shared text rhythm overrides the older section-specific line heights.
+   Unitless values follow each element's font size, including heading children. */
+body,
+body :where(*):not(:where(.fa, .fas, .far, .fab, .fal, .fat, .fad, .fass, .fasr, .fasl, .fast, .fa-solid, .fa-regular, .fa-brands, .fa-light, .fa-thin, .fa-duotone)) {
+  line-height: var(--heavu-text-line-height) !important;
+}
+
+h1 { --heavu-text-line-height: 1.1; }
+h2 { --heavu-text-line-height: 1.2; }
+h3 { --heavu-text-line-height: 1.3; }
 
 /* Resolve em tracking on each text element instead of inheriting a parent's pixel value. */
 body :where(*),
