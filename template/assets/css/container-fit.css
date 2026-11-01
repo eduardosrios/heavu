@@ -1,0 +1,246 @@
+/* Desktop content follows Bootstrap's container bounds. Keep vendor row gutters. */
+@media (min-width: 992px) {
+  body main > section.layout-section:is(.body-section-26, .body-section-29, .body-section-53, .body-section-62, .body-section-74, .body-section-76, .body-section-78, .body-section-82, .body-section-83, .body-section-91, .body-section-95, .body-section-98, .body-section-100, .body-section-101, .body-section-103, .body-section-106, .body-section-108, .body-section-111, .body-section-112, .body-section-114, .body-section-120, .body-section-121, .body-section-123, .body-section-126, .body-section-131, .body-section-134, .body-section-135, .body-section-136, .body-section-137) > .section-container > .section-row > .section-column > .section-content {
+    width: auto;
+    max-width: none;
+    padding-inline: 0;
+  }
+
+  body main > section.layout-section:is(.body-section-26, .body-section-29, .body-section-53, .body-section-62, .body-section-74, .body-section-76, .body-section-78, .body-section-91, .body-section-95, .body-section-98, .body-section-100, .body-section-101, .body-section-106, .body-section-108, .body-section-111, .body-section-112, .body-section-114, .body-section-123, .body-section-126, .body-section-134, .body-section-135, .body-section-136, .body-section-137) > .section-container > .section-row > .section-column > .section-content:not(.row) {
+    margin-inline: 0;
+  }
+
+  /* 26: anchor the caption to the content edge and contain the existing artwork. */
+  body .body-section-26__eyebrow { left: 0; }
+  body .body-section-26__robot { bottom: 0; }
+  body .body-section-26 > .section-container > .section-row > .section-column > .section-content { padding-bottom: 3rem; }
+  body .body-section-26 article { position: relative; left: auto; bottom: auto; margin: 3rem 0 0 calc(335 * var(--reference-unit)); }
+
+  /* 29: product headers and footer share the full card-row width. */
+  body .body-section-29 > .section-container > .section-row > .section-column > .section-content > header { margin-inline: 0; }
+
+  /* 62: the spanning testimonial mosaic may grow with its text. */
+  body .body-section-62__grid { grid-template-rows: minmax(calc(685 * var(--reference-unit)), auto) auto; }
+  body .body-section-62__headline { padding-inline: 12px; padding-bottom: 2rem; }
+  body .body-section-62__headline h2 { width: auto; max-width: 72%; }
+  body .body-section-62__headline p { right: 12px; bottom: 2rem; }
+  body .body-section-62__grid > img { position: static; grid-column: 1; grid-row: 2; width: 100%; height: 100%; }
+
+  /* 74: the CTA occupies a real Bootstrap column instead of overlapping copy. */
+  body .body-section-74__panel { padding-inline: 1.5rem; }
+  body .body-section-74__cta { position: static; margin-inline: auto; }
+
+  /* 76: nested bands use the same content bounds, without a second inset. */
+  body .body-section-76__partner-head,
+  body .body-section-76__partner-grid,
+  body .body-section-76__systems,
+  body .body-section-76__how { width: auto; margin-inline: 0; }
+  body .body-section-76__partner-head,
+  body .body-section-76__systems { padding-inline: 0; }
+  body .body-section-76__photo-foot h3 { white-space: normal; }
+  body .body-section-76__systems article { left: 33.333333%; width: 33.333333%; }
+  body .body-section-76__how { padding-inline: 3%; }
+  body .body-section-76__how h2 { width: auto; max-width: 80%; margin-inline: auto; }
+  body .body-section-76__how > div { left: 15%; width: 65%; }
+
+  /* 78: metric cards expand naturally if the prescribed line height needs room. */
+  body .body-section-78__metrics article { height: auto; min-height: calc(545 * var(--reference-unit)); }
+
+  /* 82: image columns and copy end at the Bootstrap column edges. */
+  body .body-section-82__copy { padding-inline: 0; }
+  body .body-section-82__copy p { max-width: none; }
+  body .body-section-82__mosaic { margin-right: 0; }
+
+  /* These formerly fixed screenshots need room for real text and Bootstrap gutters. */
+  body main > section.layout-section:is(.body-section-95, .body-section-101, .body-section-103, .body-section-106, .body-section-108, .body-section-111, .body-section-112) > .section-container > .section-row > .section-column > .section-content {
+    height: auto;
+    padding-bottom: 3rem;
+  }
+
+  /* 95: retain both navigation arrows and all four client marks. */
+  body .body-section-95__logos { margin-top: 5rem; }
+
+  /* 101: gallery navigation stays inside the usable content area. */
+  body .body-section-101__controls { left: 1.5rem; bottom: 50%; transform: translateY(50%); }
+  body .body-section-101__copy p { max-width: none; }
+
+  /* 103: pricing actions belong inside the cards at every text length. */
+  body .body-section-103__plans article { height: auto; min-height: calc(357 * var(--reference-unit)); }
+  body .body-section-103__plans a { width: max-content; min-width: calc(151 * var(--reference-unit)); padding-inline: .75rem; }
+  body .body-section-103__intro a { display: inline-flex; align-items: center; justify-content: center; width: max-content; height: auto; min-height: 44px; padding: .5rem 1.25rem; white-space: nowrap; }
+
+  /* 106: two genuine columns; card copy and images determine their height. */
+  body .body-section-106__hero { height: auto; min-height: calc(740 * var(--reference-unit)); padding-left: 0; padding-bottom: 3rem; }
+  body .body-section-106__hero > div { width: 50%; }
+  body .body-section-106__cards a { display: flex; flex-direction: column; width: 100%; height: 100%; }
+  body .body-section-106__cards strong { padding: 1rem; }
+  body .body-section-106__cards img { height: 5rem; margin-top: auto; }
+  body .body-section-106__cards i { bottom: 4rem; }
+  body .body-section-106__impact { height: auto; }
+
+  /* 108: preserve the portrait overlap while allowing the lower content to grow. */
+  body .body-section-108__dark { height: auto; padding-inline: 0; }
+  body .body-section-108__dark header { position: static; margin: 4rem 0 2rem; }
+  body .body-section-108__people { position: relative; inset: auto; transform: translateY(35%); }
+  body .body-section-108__lower { height: auto; padding: calc(149 * var(--reference-unit) + 3rem) 0 0; }
+  body .body-section-108__cta a { padding-bottom: 3.5rem; }
+
+  /* 111: all three contacts fit below the values banner rather than overlapping it. */
+  body .body-section-111__statement { height: auto; min-height: calc(61 * var(--reference-unit)); padding-block: 1rem; }
+  body .body-section-111__contacts { height: auto; min-height: calc(53 * var(--reference-unit)); padding-bottom: 1rem; }
+
+  /* 112: show four complete cards within the Bootstrap container. */
+  body .body-section-112__rail { transform: none; }
+  body .body-section-112__rail h3 { white-space: normal; padding: 1rem .75rem; }
+
+  body .body-section-101__controls { top: auto; }
+  body .body-section-101__controls a { flex-shrink: 0; }
+  body .body-section-111__statement { padding-block: 1.5rem; min-height: 8rem; }
+
+  /* 114: alternate image order without positioning text over images. */
+  body main > section.layout-section:is(.body-section-114, .body-section-120, .body-section-123, .body-section-126, .body-section-131, .body-section-135) > .section-container > .section-row > .section-column > .section-content { height: auto; padding-bottom: 3rem; }
+  body .body-section-114__grid { height: auto; }
+  body .body-section-114 article { min-height: calc(447 * var(--reference-unit)); padding: 1.5rem .75rem; justify-content: flex-start; }
+  body .body-section-114 :is(h3, p, img) { position: static; }
+  body .body-section-114 h3 { order: 0; }
+  body .body-section-114 p { order: 1; margin: 1rem 0; max-width: none; }
+  body .body-section-114 img { order: 2; margin-top: auto; max-width: 100%; }
+  body .body-section-114 .layout-column:nth-child(even) > .column-content > article img { order: 0; margin: 0 0 1.5rem; }
+  body .body-section-114 .layout-column:nth-child(even) > .column-content > article h3 { order: 1; }
+  body .body-section-114 .layout-column:nth-child(even) > .column-content > article p { order: 2; }
+  body .body-section-120__intro p { max-width: none; }
+  body .body-section-121__faq details[open] { padding-bottom: 1.25rem; }
+
+  /* 123: title crosses the photograph; cards keep separate title/link areas. */
+  body .body-section-123__header { height: auto; min-height: 6rem; padding-bottom: 1.5rem; }
+  body .body-section-123__intro { height: calc(191 * var(--reference-unit) + 3rem); }
+  body .body-section-123__intro h2 span { color: #fff; }
+  body .body-section-123__intro p { max-width: none; }
+  body .body-section-123__cards { height: auto; }
+  body .body-section-123__cards article { min-height: calc(240 * var(--reference-unit)); }
+  body .body-section-123__cards h3 { top: auto; bottom: 4rem; right: 1.5rem; }
+  body .body-section-123__cards a { bottom: 1.5rem; }
+  body .body-section-123__about { height: auto; padding-bottom: 2rem; }
+  body .body-section-123__port { padding-inline: 0; }
+
+  /* 126: keep the reference overlap while text determines panel height. */
+  body .body-section-126__video { position: relative; top: auto; left: auto; width: 65%; height: auto; aspect-ratio: 1125 / 770; margin-top: 3rem; }
+  body .body-section-126 article { position: relative; top: auto; left: auto; width: 45%; margin: -30% 0 0 55%; }
+  body .body-section-126__clients { position: relative; inset: auto; margin: 3rem 0 0; }
+  body .body-section-126__iso { top: 0; right: 0; }
+
+  body .body-section-131 .section-content > .layout-column { height: auto !important; }
+  body .body-section-131__video { min-height: calc(450 * var(--reference-unit)); }
+  body .body-section-131__list { height: auto !important; }
+  body .body-section-131__list a { min-height: calc(77 * var(--reference-unit)); }
+  body .body-section-134__grid article { height: auto; min-height: calc(547 * var(--reference-unit)); }
+  body .body-section-134__grid :is(h3, p) { width: auto; max-width: none; }
+  body .body-section-134__grid img { flex: auto; height: calc(300 * var(--reference-unit)); }
+  body .body-section-135__industries > div { height: auto; }
+  body .body-section-135__cta { height: auto; min-height: calc(140 * var(--reference-unit)); padding-bottom: 1.5rem; }
+
+  body main > section.layout-section:is(.body-section-136, .body-section-137) > .section-container > .section-row > .section-column > .section-content { height: auto !important; padding-inline: 0 !important; padding-bottom: 3rem !important; }
+  body .body-section-136__metrics article { height: auto; min-height: calc(111 * var(--section-unit)); }
+  body .body-section-136__metrics article > div { height: auto; min-height: 100%; }
+
+  /* Desktop cards retain one height, independent of each image's intrinsic ratio. */
+  body .body-section-123__cards > .layout-column { height: auto !important; }
+  body .body-section-123__cards article { height: calc(240 * var(--reference-unit)) !important; }
+  body .body-section-123__cards img { position: absolute; inset: 0; }
+
+  body main > section.layout-section:is(.body-section-138, .body-section-140, .body-section-141, .body-section-142, .body-section-143, .body-section-146, .body-section-147, .body-section-148, .body-section-149, .body-section-150) > .section-container > .section-row > .section-column > .section-content {
+    width: auto;
+    max-width: none;
+    height: auto !important;
+    padding-inline: 0 !important;
+    margin-inline: 0;
+  }
+
+  body .body-section-138__cards .column-content { height: 100%; }
+  body .body-section-138__cards article { height: 100%; }
+  body .body-section-140__benefits { left: 0; }
+  body .body-section-140__cta { left: 0; }
+  body main > section.body-section-140.layout-section > .section-container > .section-row > .section-column > .section-content { min-height: calc(967 * var(--section-unit)) !important; }
+
+  /* 141: the masked image and copy use independent Bootstrap columns. */
+  body .body-section-141__letter { position: relative; inset: auto; width: 100%; margin-top: calc(33 * var(--section-unit)); }
+  body .body-section-141__content { width: auto; margin-left: 0; }
+  body .body-section-141__description { width: auto; }
+  body .body-section-141__description br { display: none; }
+
+  /* A stretched square link must never exceed the column's available width. */
+  body .body-section-142__card { width: 100%; height: auto !important; }
+  body .body-section-142__solution { height: 100%; }
+  body .body-section-143__content { padding-inline: 0; }
+  body .body-section-143__benefits { height: auto; }
+  body .body-section-143__benefits p { white-space: normal; }
+  body .body-section-143__fields label { display: block; width: 100%; }
+  body .body-section-143__fields button { width: 100%; }
+
+  body main > section.body-section-146.layout-section > .section-container > .section-row > .section-column > .section-content { min-height: calc(470 * var(--section-unit)) !important; }
+  body .body-section-146__frame, body .body-section-146 .body-section-146__quote { left: 0; }
+  body .body-section-146__badge { left: calc(24 * var(--section-unit)); }
+  body .body-section-146 h2 { left: calc(27 * var(--section-unit)); }
+  body .body-section-146 .body-section-146__subtitle { left: calc(28 * var(--section-unit)); top: calc(325 * var(--section-unit)); }
+
+  /* 147: normal document flow keeps the description above the freight cards. */
+  body main > section.body-section-147.layout-section > .section-container > .section-row > .section-column > .section-content { padding-block: 3rem !important; }
+  body main > section.body-section-147[class] :is(.body-section-147__heading, .body-section-147__description, .body-section-147__quality, .body-section-147__arrow, .body-section-147__cards) { position: relative; inset: auto; width: auto; }
+  body .body-section-147__cards { margin-top: 2rem; }
+  body .body-section-147__aside { position: relative; padding-top: 13rem; }
+  body main > section.body-section-147[class] .body-section-147__arrow { width: calc(197 * var(--section-unit)); height: auto; margin-top: 8rem; }
+  body .body-section-147__heading br { display: none; }
+
+  body main > section.body-section-149.layout-section h2 { font-size: clamp(3rem, calc(72 * var(--section-unit)), 6.25rem) !important; }
+  body .body-section-149__summary p { max-width: 75%; }
+  body .body-section-149__grid article { height: auto; min-height: calc(268 * var(--section-unit)); padding-bottom: 6rem; }
+  body .body-section-149 .body-section-149__grid .body-section-149__testimonial { height: auto; min-height: calc(268 * var(--section-unit)); }
+  body .body-section-150__header p { max-width: 100%; }
+
+  body main > section.layout-section:is(.body-section-151, .body-section-153, .body-section-154, .body-section-156, .body-section-157, .body-section-159, .body-section-161, .body-section-163, .body-section-165, .body-section-169) > .section-container > .section-row > .section-column > .section-content {
+    width: auto;
+    max-width: none;
+    height: auto !important;
+    padding-inline: 0 !important;
+    margin-inline: 0;
+  }
+
+  body .body-section-151__partners { height: auto; }
+  body .body-section-151__partners img { position: static; width: auto; max-width: 100%; max-height: 3rem; }
+  body .body-section-153__name { height: auto; min-height: calc(104 * var(--section-unit)); padding-block: .75rem; }
+  body .body-section-154 .body-section-154__more { width: max-content; height: auto; padding: .75rem 1.25rem; white-space: nowrap; flex-shrink: 0; }
+  body .body-section-154__list article { height: auto; padding-block: 1rem; }
+  body .body-section-154__list article img { height: calc(199 * var(--section-unit)); }
+  body main > section.body-section-154[class] .body-section-154__meta { flex-wrap: wrap; }
+  body .body-section-154__feature { min-height: calc(740 * var(--section-unit)); }
+
+  body .body-section-156__band { height: auto; min-height: calc(135 * var(--section-unit)); padding-bottom: 1.5rem; }
+  body .body-section-157__panel { height: auto; padding-block: 3rem; }
+  body .body-section-157 :is(h2, p) { position: static; width: auto; }
+  body .body-section-157__preview { position: relative; inset: auto; width: 100%; height: auto; aspect-ratio: 179 / 114; }
+
+  body .body-section-159__header p { width: auto; }
+  body .body-section-159__photos { height: auto; }
+  body .body-section-159__photos > .layout-column { height: auto !important; }
+  body .body-section-159__team,
+  body .body-section-159__photos > .layout-column > .column-content > img { height: calc(416 * var(--section-unit)) !important; }
+  body .body-section-159 h3 br { display: none; }
+
+  body .body-section-161__band { height: auto; padding: 2rem 0; }
+  body .body-section-161__content { width: 100%; transform: none; }
+  body .body-section-161__intro p { width: auto; }
+  body .body-section-161__form > .layout-column > .mw-100 { display: flex; }
+  body .body-section-161__social { margin-left: 0; }
+  body .body-section-163 details:nth-child(n) summary { height: auto; min-height: calc(56 * var(--section-unit)); padding-block: 1rem; }
+
+  body .body-section-165__intro { padding-inline: 0; }
+  body .body-section-165__navigation { right: 0; }
+  body .body-section-165__rail article { display: flex; flex-direction: column; height: 100%; }
+  body .body-section-165__copy { flex: 1; }
+  body .body-section-165__copy br { display: none; }
+
+  body .body-section-169__photos { height: auto; }
+  body .body-section-169__photos figure { height: calc(228 * var(--section-unit)) !important; }
+  body .body-section-169__photos img { position: absolute; inset: 0; }
+  body .body-section-169__partner { padding-block: 2rem; }
+}
