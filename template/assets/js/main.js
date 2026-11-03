@@ -411,6 +411,67 @@
     $(".hero-reference__menu-item").removeClass("is-open").find(".hero-reference__submenu-toggle").attr("aria-expanded", "false").find("i").attr("class", "fa-solid fa-chevron-down");
   });
 
+  function initPartnerCarousel() {
+    const section = document.querySelector(".body-section-76");
+    const viewport = section && section.querySelector(".body-section-76__carousel");
+    if (!viewport) {
+      return;
+    }
+
+    const slides = Array.from(viewport.querySelectorAll(".body-section-76__slide"));
+    const buttons = Array.from(section.querySelectorAll(".body-section-76__carousel-nav button"));
+    let current = 0;
+    let busy = false;
+
+    buttons.forEach(function (button) {
+      button.addEventListener("click", async function () {
+        if (busy || slides.length < 2) {
+          return;
+        }
+
+        busy = true;
+        viewport.setAttribute("aria-busy", "true");
+        buttons.forEach(function (control) { control.disabled = true; });
+        const direction = button.classList.contains("body-section-76__carousel-next") ? 1 : -1;
+        const next = (current + direction + slides.length) % slides.length;
+        const outgoing = slides[current];
+        const incoming = slides[next];
+        outgoing.inert = true;
+        outgoing.setAttribute("aria-hidden", "true");
+        incoming.inert = false;
+        incoming.removeAttribute("aria-hidden");
+        incoming.classList.add("is-active");
+
+        const options = {
+          duration: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 550,
+          easing: "cubic-bezier(.22,.61,.36,1)"
+        };
+        const animations = [
+          outgoing.animate([
+            { transform: "translateX(0)" },
+            { transform: "translateX(" + (-direction * 100) + "%)" }
+          ], options),
+          incoming.animate([
+            { transform: "translateX(" + (direction * 100) + "%)" },
+            { transform: "translateX(0)" }
+          ], options)
+        ];
+
+        try {
+          await Promise.all(animations.map(function (animation) { return animation.finished; }));
+        } finally {
+          outgoing.classList.remove("is-active");
+          animations.forEach(function (animation) { animation.cancel(); });
+          current = next;
+          viewport.setAttribute("aria-busy", "false");
+          buttons.forEach(function (control) { control.disabled = false; });
+          busy = false;
+        }
+      });
+    });
+  }
+
+  initPartnerCarousel();
   addReferenceControls();
   $(".footer-section-2__brand i").replaceWith('<img src="assets/images/heavu-factory-symbol.png" alt="">');
   addFixedTopbar();
