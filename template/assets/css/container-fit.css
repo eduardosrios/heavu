@@ -229,11 +229,6 @@
   body .body-section-159__photos > .layout-column > .column-content > img { height: calc(416 * var(--section-unit)) !important; }
   body .body-section-159 h3 br { display: none; }
 
-  body .body-section-161__band { height: auto; padding: 2rem 0; }
-  body .body-section-161__content { width: 100%; transform: none; }
-  body .body-section-161__intro p { width: auto; }
-  body .body-section-161__form > .layout-column > .mw-100 { display: flex; }
-  body .body-section-161__social { margin-left: 0; }
   body .body-section-163 details:nth-child(n) summary { height: auto; min-height: calc(56 * var(--section-unit)); padding-block: 1rem; }
 
   body .body-section-165__intro { padding-inline: 0; }
