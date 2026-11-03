@@ -77,6 +77,34 @@
   padding: 11px 17px;
 }
 
+@media (min-width: 992px) {
+  .hero-reference__header .layout-column:first-child {
+    align-self: stretch;
+  }
+
+  .hero-reference__header .hero-reference__nav {
+    height: 100%;
+    margin-right: calc(-1 * var(--bs-gutter-x));
+    padding: 0 24px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-reference__header .hero-reference__brand {
+    flex: 0 0 64px;
+    align-self: flex-start;
+  }
+
+  .hero-reference__header .hero-reference__brand .h4 {
+    margin-bottom: 0;
+  }
+
+  .hero-reference__header .hero-reference__links {
+    flex: 1;
+    padding: 8px 0 12px;
+  }
+}
+
 @media (min-width: 992px) and (max-width: 1399.98px) {
   .hero-reference > .section-container > .section-row > .section-column > .section-content {
     min-height: 760px;
