@@ -1009,8 +1009,7 @@ body .body-section-74 > .section-container > .section-row > .section-column > .s
   body .body-section-74 h2 { margin: 0 0 calc(40 * var(--reference-unit)); font-family: var(--heavu-body) !important;  font-weight: 500;  letter-spacing: 0.02em; }
   body .body-section-74 p { font-family: var(--heavu-body) !important;   letter-spacing: 0.02em; }
   body .body-section-74__cta { right: calc(636 * var(--reference-unit)); top: calc(68 * var(--reference-unit)); display: flex; flex-direction: column; justify-content: center; width: calc(360 * var(--reference-unit)); height: calc(360 * var(--reference-unit)); padding-top: calc(24 * var(--reference-unit)); font-family: var(--heavu-body) !important;  font-weight: 500;  }
-  .body-section-74__cta i { margin-top: calc(24 * var(--reference-unit)); font-size: calc(46 * var(--reference-unit)); font-weight: 900; transform: rotate(-45deg); }
-  .body-section-74__cta i::before { content: '\f061'; }
+  .body-section-74__cta i { margin-top: calc(24 * var(--reference-unit)); }
 
   body .body-section-75 { --reference-unit: calc(100vw / 2175); grid-template-columns: calc(380 * var(--reference-unit)) 1fr; height: calc(1536 * var(--reference-unit)); }
   .body-section-75 > .section-container > .section-row > .section-column > .section-content > aside { padding: calc(25 * var(--reference-unit)) calc(56 * var(--reference-unit)) calc(55 * var(--reference-unit)); }
