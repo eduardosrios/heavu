@@ -80,19 +80,24 @@
 }
 
 @media (min-width: 992px) {
+  .hero-reference__header {
+    top: 0;
+    right: 0;
+    left: 0;
+  }
+
   .hero-reference__header .layout-column:first-child {
     align-self: stretch;
   }
 
   .hero-reference__header .hero-reference__nav {
     height: 100%;
-    padding: 0 24px;
     flex-direction: column;
     align-items: stretch;
   }
 
   .hero-reference__header .hero-reference__brand {
-    flex: 0 0 64px;
+    flex: 0 0 auto;
     align-self: flex-start;
   }
 
@@ -102,7 +107,17 @@
 
   .hero-reference__header .hero-reference__links {
     flex: 1;
-    padding: 8px 0 12px;
+    padding: 0;
+  }
+
+  .hero-reference__header .hero-reference__secondary {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+  }
+
+  .hero-reference__header .hero-reference__secondary-bottom {
+    flex: 1;
   }
 }
 
