@@ -471,6 +471,154 @@
     });
   }
 
+  function initCareerSlideshows() {
+    const mosaic = document.querySelector(".body-section-82__mosaic");
+    if (!mosaic) {
+      return;
+    }
+
+    const buttons = Array.from(mosaic.querySelectorAll(".body-section-82__slide-control"));
+    const states = Array.from(mosaic.querySelectorAll(".body-section-82__slider")).map(function (slider) {
+      const track = slider.querySelector(".body-section-82__slide-track");
+      const original = track.firstElementChild;
+      const clone = original.cloneNode(true);
+      clone.setAttribute("aria-hidden", "true");
+      clone.querySelectorAll("img").forEach(function (image) { image.alt = ""; });
+      track.prepend(clone);
+      slider.dataset.currentIndex = "1";
+      return { slider: slider, track: track, count: original.children.length, index: 1,
+        direction: slider.classList.contains("body-section-82__slider--down") ? -1 : 1 };
+    });
+    let timer;
+    let animations = [];
+    let generation = 0;
+    let visible = false;
+    let busy = false;
+    let manual = false;
+    let centered = false;
+
+    function paused() {
+      return !visible || document.hidden || mosaic.matches(":hover") || mosaic.contains(document.activeElement);
+    }
+
+    function position(state, index) {
+      const image = state.track.querySelectorAll("img")[index];
+      const imageBounds = image.getBoundingClientRect();
+      const trackBounds = state.track.getBoundingClientRect();
+      return state.slider.getBoundingClientRect().height / 2 - (imageBounds.top - trackBounds.top) - imageBounds.height / 2;
+    }
+
+    function translate(state, value) {
+      state.track.style.transform = "translateY(" + value + "px)";
+    }
+
+    function schedule(delay) {
+      clearTimeout(timer);
+      if (!busy && !paused()) {
+        timer = window.setTimeout(function () { move(1, false); }, delay);
+      }
+    }
+
+    function cancelMotion() {
+      generation += 1;
+      const offsets = states.map(function (state) {
+        return new DOMMatrixReadOnly(getComputedStyle(state.track).transform).m42;
+      });
+      animations.forEach(function (animation) { animation.cancel(); });
+      states.forEach(function (state, index) { translate(state, offsets[index]); });
+      animations = [];
+      busy = false;
+    }
+
+    function move(step, byButton) {
+      if (busy && !byButton) {
+        return;
+      }
+      clearTimeout(timer);
+      if (busy) {
+        cancelMotion();
+      }
+      const token = ++generation;
+      const duration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650;
+      busy = true;
+      manual = byButton;
+      buttons.forEach(function (button) { button.disabled = byButton; });
+      mosaic.setAttribute("aria-busy", "true");
+      animations = states.map(function (state) {
+        const next = state.index + state.direction * step;
+        return state.track.animate([
+          { transform: getComputedStyle(state.track).transform },
+          { transform: "translateY(" + position(state, state.count + next) + "px)" }
+        ], { duration: duration,
+          easing: "cubic-bezier(.22,.61,.36,1)", fill: "forwards" });
+      });
+      Promise.all(animations.map(function (animation) { return animation.finished; })).then(function () {
+        if (token !== generation) {
+          return;
+        }
+        states.forEach(function (state) {
+          state.index = (state.index + state.direction * step + state.count) % state.count;
+          state.slider.dataset.currentIndex = state.index;
+          translate(state, position(state, state.count + state.index));
+        });
+        animations.forEach(function (animation) { animation.cancel(); });
+        animations = [];
+        busy = false;
+        manual = false;
+        centered = true;
+        mosaic.setAttribute("aria-busy", "false");
+        buttons.forEach(function (button) { button.disabled = false; });
+        schedule(3000 - duration);
+      }).catch(function () { /* Superseded by a manual navigation or resize. */ });
+    }
+
+    function updatePlayback() {
+      clearTimeout(timer);
+      mosaic.dataset.paused = paused();
+      if (busy) {
+        animations.forEach(function (animation) {
+          if (paused() && !manual) {
+            animation.pause();
+          } else {
+            animation.play();
+          }
+        });
+      } else {
+        schedule(3000);
+      }
+    }
+
+    function layout() {
+      if (busy) {
+        cancelMotion();
+      }
+      states.forEach(function (state) {
+        translate(state, centered ? position(state, state.count + state.index) : -state.track.children[1].offsetTop);
+      });
+      mosaic.setAttribute("aria-busy", "false");
+      buttons.forEach(function (button) { button.disabled = false; });
+      updatePlayback();
+    }
+
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        move(button.classList.contains("body-section-82__slide-control--prev") ? -1 : 1, true);
+      });
+    });
+    mosaic.addEventListener("pointerenter", updatePlayback);
+    mosaic.addEventListener("pointerleave", updatePlayback);
+    mosaic.addEventListener("focusin", updatePlayback);
+    mosaic.addEventListener("focusout", function () { queueMicrotask(updatePlayback); });
+    document.addEventListener("visibilitychange", updatePlayback);
+    new ResizeObserver(layout).observe(mosaic);
+    new IntersectionObserver(function (entries) {
+      visible = entries[0].isIntersecting;
+      updatePlayback();
+    }).observe(mosaic);
+    layout();
+  }
+
+  initCareerSlideshows();
   initPartnerCarousel();
   addReferenceControls();
   $(".footer-section-2__brand i").replaceWith('<img src="assets/images/heavu-factory-symbol.png" alt="">');
