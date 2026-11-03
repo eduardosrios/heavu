@@ -12,11 +12,13 @@
 }
 
 .hero-reference__secondary {
-  background: #ff5b13;
+  background: #151617;
   color: #fff;
 }
 
 .hero-reference__utility {
+  background: #fff;
+  color: #000;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -84,7 +86,6 @@
 
   .hero-reference__header .hero-reference__nav {
     height: 100%;
-    margin-right: calc(-1 * var(--bs-gutter-x));
     padding: 0 24px;
     flex-direction: column;
     align-items: stretch;
