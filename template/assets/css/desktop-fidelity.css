@@ -1924,7 +1924,7 @@ body main > section.body-section-142[class] > .section-container > .section-row 
   body main > section.body-section-142[class] .body-section-142__intro > p { font-family: var(--heavu-body) !important;  font-weight: 500;  }
   body main > section.body-section-142[class] h2 { font-family: var(--heavu-body) !important;  font-weight: 700;  letter-spacing: 0.02em; }
   body main > section.body-section-142[class] .body-section-142__card h3 { font-family: var(--heavu-body) !important;  font-weight: 500;  }
-  body main > section.body-section-142[class] .body-section-142__card i { font-size: max(16px, calc(21 * var(--section-unit))) !important; font-weight: 900; }
+  body main > section.body-section-142[class] .body-section-142__card i { font-size: 16px !important; font-weight: 900; }
   body main > section.body-section-142[class] .body-section-142__worldwide { font-family: var(--heavu-body) !important;  font-weight: 500;  }
   body main > section.body-section-142[class] .body-section-142__solution h3 { font-family: var(--heavu-body) !important;  font-weight: 500;  }
   body main > section.body-section-142[class] .body-section-142__solution a { font-family: var(--heavu-body) !important;  font-weight: 700;  white-space: nowrap; }
