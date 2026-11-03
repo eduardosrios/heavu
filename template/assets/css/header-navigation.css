@@ -1,0 +1,84 @@
+/* The existing primary menu and the menu moved from section 73 share the header. */
+.hero-reference__header {
+  z-index: 20;
+}
+
+:is(.hero-reference__header, .fixed-sitebar) .hero-reference__nav {
+  flex-wrap: wrap;
+}
+
+:is(.hero-reference__header, .fixed-sitebar) .hero-reference__links {
+  flex-wrap: wrap;
+}
+
+.hero-reference__secondary {
+  background: #ff5b13;
+  color: #fff;
+}
+
+.hero-reference__utility {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 64px;
+  padding: 12px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, .14);
+}
+
+.hero-reference__utility p {
+  margin: 0;
+}
+
+.hero-reference__utility label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0 0 140px;
+}
+
+.hero-reference__secondary-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  min-height: 72px;
+  padding: 8px 24px 12px;
+}
+
+.hero-reference__secondary nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.hero-reference__secondary a {
+  color: #fff;
+  font-weight: 700;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.hero-reference__secondary-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: auto;
+}
+
+.hero-reference__secondary-actions a:last-child {
+  padding: 12px 15px;
+  border: 2px solid #fff;
+}
+
+.fixed-sitebar {
+  padding: 11px 17px;
+}
+
+@media (min-width: 992px) and (max-width: 1399.98px) {
+  .hero-reference > .section-container > .section-row > .section-column > .section-content {
+    min-height: 760px;
+  }
+}
