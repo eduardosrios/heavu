@@ -356,6 +356,12 @@ body .body-section-159 .body-section-159__team > a { position: absolute; z-index
 .body-section-159__team > a i { transform: rotate(-45deg); }
 body .body-section-159 h3 { position: absolute; z-index: 1; left: calc(35 * var(--section-unit)); right: calc(28 * var(--section-unit)); bottom: calc(28 * var(--section-unit)); margin: 0; color: #fff;  font-weight: 400;  letter-spacing: 0.02em; }
 .body-section-159__team h3 span { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.body-section-159__service { display: flex; align-items: flex-end; height: calc((416 * var(--section-unit) - var(--bs-gutter-y)) / 2); padding: 16px; border-radius: 0; background-image: linear-gradient(0deg, #000c, transparent 70%), var(--service-image); background-position: center; background-size: cover; }
+.body-section-159__service--freight { --service-image: url('../images/hero-port.webp'); }
+.body-section-159__service--office { --service-image: url('../images/architectural-night.webp'); }
+.body-section-159__service--industrial { --service-image: url('../images/factory-floor.webp'); }
+.body-section-159__service--support { --service-image: url('../images/architectural-tower.webp'); }
+body .body-section-159__service h3 { position: static; margin: 0; font-size: 16px; line-height: 1.3; }
 @media (max-width: 1100px) {
   .new-body-section.body-section-159 { --section-unit: 1px; }
 .new-body-section.body-section-159 > .section-container > .section-row > .section-column > .section-content { padding: 90px 24px 48px; }
