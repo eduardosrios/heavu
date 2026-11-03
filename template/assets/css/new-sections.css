@@ -383,11 +383,12 @@ body .body-section-159__service h3 { position: static; margin: 0; font-size: 16p
 .body-section-159__photos > img:not(.layout-column) {  height: 390px; }
 }
 .new-body-section.body-section-158 { --section-unit: calc(var(--section-width) / 1349); background: #1768e5; color: #fff; }
-.new-body-section.body-section-158 > .section-container > .section-row > .section-column > .section-content { min-height: calc(227 * var(--section-unit)); padding-top: calc(83 * var(--section-unit)); padding-bottom: calc(80 * var(--section-unit)); }
+.new-body-section.body-section-158 > .section-container > .section-row > .section-column > .section-content { min-height: calc(227 * var(--section-unit)); padding-top: calc(64 * var(--section-unit)); padding-bottom: calc(64 * var(--section-unit)); }
 .body-section-158 > .reference-controls { top: 8px; transform: none; grid-template-columns: repeat(3, 52px) !important; }
 body .body-section-158 > .reference-controls > :is(a, button) { width: 52px; height: 52px; min-height: 52px; max-width: 52px; max-height: 52px; }
-body .body-section-158 h2 { position: relative; top: calc(-2 * var(--section-unit)); margin: 0; font-family: var(--heavu-body) !important;  font-weight: 700;  }
-body .body-section-158 > .section-container > .section-row > .section-column > .section-content > a { display: grid; place-items: center; width: calc(213 * var(--section-unit)); height: calc(64 * var(--section-unit)); flex-shrink: 0; border-radius: 0; background: #292929; color: #fff; font-family: var(--heavu-body) !important;  font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; text-decoration: none; }
+body .body-section-158 h2 { position: relative; top: 0; margin: 0; font-family: var(--heavu-body) !important;  font-weight: 700;  }
+body .body-section-158__button { display: grid; place-items: center; width: calc(213 * var(--section-unit)); height: calc(64 * var(--section-unit)); border: 1px solid transparent; border-radius: 0; background: #292929; color: #fff; font-family: var(--heavu-body) !important; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; text-decoration: none; }
+body .body-section-158__button--outline { border-color: #fff; background: transparent; }
 @media (max-width: 900px) {
   .new-body-section.body-section-158 { --section-unit: 1px; }
 .new-body-section.body-section-158 > .section-container > .section-row > .section-column > .section-content { padding-top: 90px; padding-bottom: 40px; }
