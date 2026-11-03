@@ -6259,13 +6259,10 @@ body .body-section-114b .layout-column:nth-child(even) article > img {
   position: absolute;
   z-index: 1;
   top: 0;
-  bottom: 0;
+  right: 0;
   left: 0;
-  width: 10px;
+  height: 10px;
   background: #fff;
-}
-.body-section-118__rail .body-section-118__feature::before {
-  background: #e18a94;
 }
 .body-section-118 .body-section-118__card-content {
   position: absolute;
@@ -6307,7 +6304,7 @@ body .body-section-114b .layout-column:nth-child(even) article > img {
   flex: 0 0 46px;
   place-items: center;
   margin: 0;
-  border-radius: 50%;
+  border-radius: 0;
   background: #fff;
   color: #e18a94;
   font-size: 18px !important;
