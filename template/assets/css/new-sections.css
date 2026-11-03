@@ -240,6 +240,7 @@ body .body-section-163 .body-section-163__toggle { display: grid; place-items: c
 .body-section-163__toggle .fa-minus, .body-section-163 details[open] .fa-plus { display: none; }
 .body-section-163 details[open] .fa-minus { display: inline-block; }
 body .body-section-163 details > p { margin: 0; padding: 0 calc(14 * var(--section-unit)) calc(18 * var(--section-unit)); color: #555;   }
+.body-section-163__contact { --reference-unit: calc(var(--section-width) / 1428); color: #171717; }
 @media (max-width: 700px) {
   .new-body-section.body-section-163 { --section-unit: 1px; }
 .new-body-section.body-section-163 > .section-container > .section-row > .section-column > .section-content { padding: 90px 24px 48px; }
