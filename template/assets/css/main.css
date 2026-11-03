@@ -6085,7 +6085,7 @@ body :where(.fa, .fas, .far, .fab, .fal, .fat, .fad, .fass, .fasr, .fasl, .fast,
 .body-section-98__grid .layout-column:nth-child(4) > :where(.column-content) > article,
 .body-section-98__grid .layout-column:nth-child(4) > article:not(:where(.column-content)) {  border-top: 0; }
 .body-section-98__grid .layout-column:nth-child(5) > :where(.column-content) > article,
-.body-section-98__grid .layout-column:nth-child(5) > article:not(:where(.column-content)) {  border-top: 0; }.body-section-98__grid h3 { margin: 0 0 27px; font-family: var(--heavu-body);  font-weight: 700; letter-spacing: 0.02em; }.body-section-98__grid p { max-width: 340px; margin: 0; color: #898990;   }.body-section-98__grid article > i { display: block; margin-top: 30px; color: #18cbd1; font-size: 2.2rem; }
+.body-section-98__grid .layout-column:nth-child(5) > article:not(:where(.column-content)) {  border-top: 0; }.body-section-98__grid h3 { margin: 0 0 27px; font-family: var(--heavu-body);  font-weight: 700; letter-spacing: 0.02em; }.body-section-98__grid p { max-width: 340px; margin: 0; color: #898990;   }.body-section-98__icon { display: block; width: 2.2rem; height: 2.2rem; margin-top: 30px; object-fit: contain; }
 .body-section-98__grid > .layout-column > :where(.column-content) > a,
 .body-section-98__grid > .layout-column > a:not(:where(.column-content)),
 .body-section-98__grid > a:not(.layout-column) {  display: flex; align-items: center; justify-content: center; gap: 18px; min-height: 302px; color: #333238;  text-decoration: none; }

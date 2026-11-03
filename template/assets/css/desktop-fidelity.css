@@ -1323,7 +1323,7 @@ body .body-section-98 > .section-container > .section-row > .section-column > .s
 .body-section-98__grid .layout-column:nth-child(5) > article:not(:where(.column-content)) {  border-right: 1px solid #ddd; }
   body .body-section-98__grid h3 { margin: 0 0 calc(23 * var(--reference-unit)); font-family: var(--heavu-body) !important;  font-weight: 700; letter-spacing: 0.02em;  }
   body .body-section-98__grid p { max-width: none; font-family: var(--heavu-body) !important;   }
-  .body-section-98__grid article > i { position: absolute; bottom: calc(48 * var(--reference-unit)); left: calc(48 * var(--reference-unit)); margin: 0; font-size: calc(40 * var(--reference-unit)); }
+  .body-section-98__icon { position: absolute; bottom: calc(48 * var(--reference-unit)); left: calc(48 * var(--reference-unit)); width: calc(40 * var(--reference-unit)); height: calc(40 * var(--reference-unit)); margin: 0; }
 body .body-section-98__grid > .layout-column > :where(.column-content) > a,
 body .body-section-98__grid > .layout-column > a:not(:where(.column-content)),
 body .body-section-98__grid > a:not(.layout-column) {  gap: calc(11 * var(--reference-unit)); min-height: calc(302 * var(--reference-unit)); font-family: var(--heavu-body) !important;   }
