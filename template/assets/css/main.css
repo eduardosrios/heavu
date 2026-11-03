@@ -6102,6 +6102,14 @@ body .body-section-76__partner-grid > .body-section-76__carousel { display: grid
 
 .body-section-98 { box-sizing: border-box; overflow: hidden; background: #fff; color: #38383d; }
 .body-section-98 > .section-container > .section-row > .section-column > .section-content { height: 987px; padding: 119px 5.1% 0; }.body-section-98 h2 { margin: 0 0 81px; font-family: var(--heavu-body);  font-weight: 700; letter-spacing: 0.02em;  }.body-section-98__grid article { min-height: 302px; padding: 48px; border: 1px solid #000; }
+/* Adjacent desktop cards share one border along each seam. */
+@media (min-width: 992px) {
+  .body-section-98__grid > .layout-column:nth-child(2) article,
+  .body-section-98__grid > .layout-column:nth-child(3) article,
+  .body-section-98__grid > .layout-column:nth-child(5) article { border-left-width: 0; }
+  .body-section-98__grid > .layout-column:nth-child(4) article,
+  .body-section-98__grid > .layout-column:nth-child(5) article { border-top-width: 0; }
+}
 .body-section-98__grid h3 { margin: 0 0 27px; font-family: var(--heavu-body);  font-weight: 700; letter-spacing: 0.02em; }.body-section-98__grid p { max-width: 340px; margin: 0; color: #898990;   }.body-section-98__icon { display: block; width: 2.2rem; height: 2.2rem; margin-top: 30px; object-fit: contain; }
 .body-section-98__grid > .layout-column > :where(.column-content) > a,
 .body-section-98__grid > .layout-column > a:not(:where(.column-content)),
