@@ -6031,7 +6031,8 @@ body .body-section-76__partner-grid > .body-section-76__carousel { display: grid
 
 .body-section-82__slide-control--prev { top: 12px; }
 .body-section-82__slide-control--next { bottom: 12px; }
-.body-section-82__mosaic:is(:hover, :focus-within) .body-section-82__slide-control {
+.body-section-82__slider:hover .body-section-82__slide-control,
+.body-section-82__mosaic:not(:hover) .body-section-82__slider:has(:focus-visible) .body-section-82__slide-control {
   opacity: 1;
   pointer-events: auto;
 }

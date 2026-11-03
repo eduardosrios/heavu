@@ -478,6 +478,7 @@
     }
 
     const buttons = Array.from(mosaic.querySelectorAll(".body-section-82__slide-control"));
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const states = Array.from(mosaic.querySelectorAll(".body-section-82__slider")).map(function (slider) {
       const track = slider.querySelector(".body-section-82__slide-track");
       const original = track.firstElementChild;
@@ -487,18 +488,26 @@
       track.prepend(clone);
       slider.dataset.currentIndex = "1";
       return { slider: slider, track: track, count: original.children.length, index: 1,
-        direction: slider.classList.contains("body-section-82__slider--down") ? -1 : 1 };
+        direction: slider.classList.contains("body-section-82__slider--down") ? -1 : 1,
+        animation: null, period: 0 };
     });
-    let timer;
-    let animations = [];
-    let generation = 0;
     let visible = false;
-    let busy = false;
     let manual = false;
-    let centered = false;
+    let generation = 0;
+    let rate = 0;
+    let ramp = 0;
 
     function paused() {
-      return !visible || document.hidden || mosaic.matches(":hover") || mosaic.contains(document.activeElement);
+      return !visible || document.hidden || reducedMotion.matches ||
+        mosaic.matches(":hover") || Boolean(mosaic.querySelector(".body-section-82__slide-control:focus-visible"));
+    }
+
+    function offset(state) {
+      return new DOMMatrixReadOnly(getComputedStyle(state.track).transform).m42;
+    }
+
+    function translate(state, value) {
+      state.track.style.transform = "translateY(" + value + "px)";
     }
 
     function position(state, index) {
@@ -508,92 +517,134 @@
       return state.slider.getBoundingClientRect().height / 2 - (imageBounds.top - trackBounds.top) - imageBounds.height / 2;
     }
 
-    function translate(state, value) {
-      state.track.style.transform = "translateY(" + value + "px)";
+    function phase(state, value) {
+      const distance = state.direction === -1 ? value + state.period : -value - state.period;
+      return ((distance % state.period) + state.period) % state.period / state.period;
     }
 
-    function schedule(delay) {
-      clearTimeout(timer);
-      if (!busy && !paused()) {
-        timer = window.setTimeout(function () { move(1, false); }, delay);
+    function startContinuous(state, value) {
+      state.period = state.track.children[1].getBoundingClientRect().height;
+      const duration = state.period / 32 * 1000;
+      state.animation = state.track.animate([
+        { transform: "translateY(" + -state.period + "px)" },
+        { transform: "translateY(" + (-state.period - state.direction * state.period) + "px)" }
+      ], { duration: duration, iterations: Infinity, easing: "linear" });
+      state.animation.currentTime = phase(state, value) * duration;
+      state.animation.playbackRate = rate;
+      if (rate === 0) {
+        state.animation.pause();
       }
+    }
+
+    function setRate(value) {
+      rate = value;
+      states.forEach(function (state) {
+        if (!state.animation) {
+          return;
+        }
+        state.animation.playbackRate = value;
+        if (value === 0) {
+          state.animation.pause();
+        } else if (state.animation.playState === "paused") {
+          state.animation.play();
+        }
+      });
     }
 
     function cancelMotion() {
       generation += 1;
-      const offsets = states.map(function (state) {
-        return new DOMMatrixReadOnly(getComputedStyle(state.track).transform).m42;
+      cancelAnimationFrame(ramp);
+      ramp = 0;
+      states.forEach(function (state) {
+        const value = offset(state);
+        if (state.animation) {
+          state.animation.cancel();
+          state.animation = null;
+        }
+        translate(state, value);
       });
-      animations.forEach(function (animation) { animation.cancel(); });
-      states.forEach(function (state, index) { translate(state, offsets[index]); });
-      animations = [];
-      busy = false;
     }
 
-    function move(step, byButton) {
-      if (busy && !byButton) {
+    function updatePlayback() {
+      mosaic.dataset.paused = paused();
+      cancelAnimationFrame(ramp);
+      ramp = 0;
+      if (manual) {
         return;
       }
-      clearTimeout(timer);
-      if (busy) {
-        cancelMotion();
+      const target = paused() ? 0 : 1;
+      if (!visible || document.hidden || reducedMotion.matches) {
+        setRate(0);
+        return;
       }
-      const token = ++generation;
-      const duration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650;
-      busy = true;
-      manual = byButton;
-      buttons.forEach(function (button) { button.disabled = byButton; });
+      if (rate === target) {
+        return;
+      }
+      const from = rate;
+      const start = performance.now();
+      function easeSpeed(now) {
+        const progress = Math.max(0, Math.min((now - start) / 220, 1));
+        setRate(progress === 1 ? target : from + (target - from) * (1 - Math.pow(1 - progress, 2)));
+        ramp = progress < 1 ? requestAnimationFrame(easeSpeed) : 0;
+      }
+      ramp = requestAnimationFrame(easeSpeed);
+    }
+
+    function move(step) {
+      if (manual) {
+        return;
+      }
+      cancelMotion();
+      rate = 0;
+      manual = true;
+      const token = generation;
+      buttons.forEach(function (button) { button.disabled = true; });
       mosaic.setAttribute("aria-busy", "true");
-      animations = states.map(function (state) {
-        const next = state.index + state.direction * step;
-        return state.track.animate([
-          { transform: getComputedStyle(state.track).transform },
-          { transform: "translateY(" + position(state, state.count + next) + "px)" }
-        ], { duration: duration,
+      states.forEach(function (state) {
+        const from = offset(state);
+        const direction = -state.direction * step;
+        const candidates = Array.from(state.track.querySelectorAll("img")).map(function (image, index) {
+          return { index: index, value: position(state, index) };
+        }).filter(function (candidate) {
+          return (candidate.value - from) * direction > 0.5;
+        }).sort(function (a, b) {
+          return Math.abs(a.value - from) - Math.abs(b.value - from);
+        });
+        const next = candidates[0];
+        state.index = next.index % state.count;
+        state.animation = state.track.animate([
+          { transform: "translateY(" + from + "px)" },
+          { transform: "translateY(" + next.value + "px)" }
+        ], { duration: reducedMotion.matches ? 0 : 650,
           easing: "cubic-bezier(.22,.61,.36,1)", fill: "forwards" });
       });
-      Promise.all(animations.map(function (animation) { return animation.finished; })).then(function () {
+      Promise.all(states.map(function (state) { return state.animation.finished; })).then(function () {
         if (token !== generation) {
           return;
         }
         states.forEach(function (state) {
-          state.index = (state.index + state.direction * step + state.count) % state.count;
+          const value = position(state, state.count + state.index);
+          state.animation.cancel();
+          translate(state, value);
           state.slider.dataset.currentIndex = state.index;
-          translate(state, position(state, state.count + state.index));
+          startContinuous(state, value);
         });
-        animations.forEach(function (animation) { animation.cancel(); });
-        animations = [];
-        busy = false;
         manual = false;
-        centered = true;
         mosaic.setAttribute("aria-busy", "false");
         buttons.forEach(function (button) { button.disabled = false; });
-        schedule(3000 - duration);
-      }).catch(function () { /* Superseded by a manual navigation or resize. */ });
-    }
-
-    function updatePlayback() {
-      clearTimeout(timer);
-      mosaic.dataset.paused = paused();
-      if (busy) {
-        animations.forEach(function (animation) {
-          if (paused() && !manual) {
-            animation.pause();
-          } else {
-            animation.play();
-          }
-        });
-      } else {
-        schedule(3000);
-      }
+        updatePlayback();
+      }).catch(function () { /* A resize superseded manual navigation. */ });
     }
 
     function layout() {
-      if (busy) {
-        cancelMotion();
-      }
-      states.forEach(function (state) {
-        translate(state, centered ? position(state, state.count + state.index) : -state.track.children[1].offsetTop);
+      const phases = states.map(function (state) {
+        return state.period ? phase(state, offset(state)) : 0;
+      });
+      cancelMotion();
+      manual = false;
+      states.forEach(function (state, index) {
+        const period = state.track.children[1].getBoundingClientRect().height;
+        startContinuous(state, -period - state.direction * period * phases[index]);
       });
       mosaic.setAttribute("aria-busy", "false");
       buttons.forEach(function (button) { button.disabled = false; });
@@ -602,7 +653,7 @@
 
     buttons.forEach(function (button) {
       button.addEventListener("click", function () {
-        move(button.classList.contains("body-section-82__slide-control--prev") ? -1 : 1, true);
+        move(button.classList.contains("body-section-82__slide-control--prev") ? -1 : 1);
       });
     });
     mosaic.addEventListener("pointerenter", updatePlayback);
@@ -610,6 +661,7 @@
     mosaic.addEventListener("focusin", updatePlayback);
     mosaic.addEventListener("focusout", function () { queueMicrotask(updatePlayback); });
     document.addEventListener("visibilitychange", updatePlayback);
+    reducedMotion.addEventListener("change", updatePlayback);
     new ResizeObserver(layout).observe(mosaic);
     new IntersectionObserver(function (entries) {
       visible = entries[0].isIntersecting;
