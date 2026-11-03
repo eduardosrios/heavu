@@ -124,9 +124,10 @@
   body .body-section-123__port { padding-inline: 0; }
 
   /* 126: keep the reference overlap while text determines panel height. */
+  body .body-section-126 > .section-container > .section-row > .section-column > .section-content { display: flex; flex-wrap: wrap; align-items: center; }
   body .body-section-126__video { position: relative; top: auto; left: auto; width: 65%; height: auto; aspect-ratio: 1125 / 770; margin-top: 3rem; }
-  body .body-section-126 article { position: relative; top: auto; left: auto; width: 45%; margin: -30% 0 0 55%; }
-  body .body-section-126__clients { position: relative; inset: auto; margin: 3rem 0 0; }
+  body .body-section-126 article { position: relative; top: auto; left: auto; width: 45%; margin: 3rem 0 0 -10%; }
+  body .body-section-126__clients { position: relative; inset: auto; width: 100%; margin: 3rem 0 0; }
   body .body-section-126__iso { top: 0; right: 0; }
 
   body .body-section-131 .section-content > .layout-column { height: auto !important; }
