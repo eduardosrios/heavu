@@ -1054,7 +1054,7 @@ body .body-section-76 > .section-container > .section-row > .section-column > .s
   .body-section-76__partner-grid img { position: absolute; top: 0; left: 0; width: 25%; height: 100%; padding: 0; }
   .body-section-76__partner-grid blockquote { grid-column: 2; }
   .body-section-76__partner-grid blockquote { position: relative; }
-  .body-section-76__testimonial-link { position: absolute; top: 0; right: 0; display: grid; width: max(44px, calc(60 * var(--reference-unit))); height: max(44px, calc(60 * var(--reference-unit))); place-items: center; background: #f4ff00; color: #000; text-decoration: none; }
+  .body-section-76__testimonial-link { position: absolute; top: 0; right: 0; display: grid; width: var(--partner-icon-size); height: var(--partner-icon-size); place-items: center; background: #f4ff00; color: #fff; text-decoration: none; }
   body .body-section-76__partner-grid blockquote b { margin-bottom: calc(95 * var(--reference-unit)); font-family: var(--heavu-body) !important;  font-weight: 700;  letter-spacing: 0.02em; }
   body .body-section-76__partner-grid blockquote p { margin: 0 0 calc(24 * var(--reference-unit)); font-family: var(--heavu-body) !important;   letter-spacing: 0.02em; }
   body .body-section-76__partner-grid cite { font-family: var(--heavu-body) !important;   letter-spacing: 0.02em; }
