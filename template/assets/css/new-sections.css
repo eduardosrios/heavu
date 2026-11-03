@@ -976,7 +976,7 @@ body .body-section-136 h2 { margin: calc(10 * var(--section-unit)) 0 0;  font-we
 .body-section-136 mark { padding: 0; background: #1768e5; color: #fff; font-weight: 700; }
 .body-section-136__metrics { margin-top: calc(31 * var(--section-unit)); }
 .body-section-136__metrics article { height: calc(111 * var(--section-unit)); padding: calc(7 * var(--section-unit)); border-radius: 0; background: linear-gradient(40deg, #1768e5, #deeafb 53%, #1768e5); }
-.body-section-136__metrics article > div { height: 100%; padding: calc(17 * var(--section-unit)) calc(15 * var(--section-unit)); border: calc(1 * var(--section-unit)) solid #c8c0c6; border-radius: 0; background: #fff; }
+.body-section-136__metrics article > div { height: 100%; padding: calc(17 * var(--section-unit)) calc(15 * var(--section-unit)); border: 0; border-radius: 0; background: #fff; }
 body .body-section-136 strong { display: block;  font-weight: 500;  }
 body .body-section-136 .body-section-136__metrics p { margin: calc(13 * var(--section-unit)) 0 0;   }
 @media (max-width: 700px) {
