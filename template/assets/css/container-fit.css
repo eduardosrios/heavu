@@ -123,12 +123,14 @@
   body .body-section-123__about { height: auto; padding-bottom: 2rem; }
   body .body-section-123__port { padding-inline: 0; }
 
-  /* 126: keep the reference overlap while text determines panel height. */
+  /* 126: restore the reference proportions and expose the lettering at right. */
   body .body-section-126 > .section-container > .section-row > .section-column > .section-content { display: flex; flex-wrap: wrap; align-items: center; }
-  body .body-section-126__video { position: relative; top: auto; left: auto; width: 65%; height: auto; aspect-ratio: 1125 / 770; margin-top: 3rem; }
-  body .body-section-126 article { position: relative; top: auto; left: auto; width: 45%; margin: 3rem 0 0 -10%; }
+  body .body-section-126__video { position: relative; top: auto; left: auto; width: 57.2%; height: auto; aspect-ratio: 1125 / 770; margin-top: calc(115 * var(--reference-unit)); }
+  body .body-section-126 article { position: relative; top: auto; left: auto; width: 38.8%; margin: calc(115 * var(--reference-unit)) 0 0 -18.6%; padding: calc(36 * var(--reference-unit)) calc(48 * var(--reference-unit)); }
+  body .body-section-126__brand { margin-bottom: 12px; }
+  body .body-section-126 h2 { top: auto; margin-bottom: 24px; font-size: max(28px, calc(38 * var(--reference-unit))); }
   body .body-section-126__clients { position: relative; inset: auto; width: 100%; margin: 3rem 0 0; }
-  body .body-section-126__iso { top: 0; right: 0; }
+  body .body-section-126__iso { top: calc(180 * var(--reference-unit)); right: 0; }
 
   body .body-section-131 .section-content > .layout-column { height: auto !important; }
   body .body-section-131__video { min-height: calc(450 * var(--reference-unit)); }
