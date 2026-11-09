@@ -136,6 +136,18 @@
     align-content: center;
     padding: 24px;
   }
+
+  .hero-reference__header :is(
+    .hero-reference__links > a,
+    .hero-reference__menu-item > a,
+    .hero-reference__secondary-bottom nav > a,
+    .hero-reference__secondary-actions > a:first-child
+  ) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    gap: .25em;
+  }
 }
 
 @media (min-width: 992px) and (max-width: 1399.98px) {
