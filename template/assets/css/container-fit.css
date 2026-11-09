@@ -124,13 +124,15 @@
   body .body-section-123__port { padding-inline: 0; }
 
   /* 126: restore the reference proportions and expose the lettering at right. */
+  body .body-section-126 { --reference-unit: calc(var(--section-width) / 1967); }
   body .body-section-126 > .section-container > .section-row > .section-column > .section-content { display: flex; flex-wrap: wrap; align-items: center; }
-  body .body-section-126__video { position: relative; top: auto; left: auto; width: 57.2%; height: auto; aspect-ratio: 1125 / 960; margin-top: calc(115 * var(--reference-unit)); }
-  body .body-section-126 article { position: relative; top: auto; left: auto; width: 38.8%; margin: calc(115 * var(--reference-unit)) 0 0 -18.6%; padding: calc(36 * var(--reference-unit)) calc(48 * var(--reference-unit)); }
+  body .body-section-126__video { position: relative; top: auto; left: auto; width: 57.2%; height: auto; aspect-ratio: 3 / 2; margin-top: calc(115 * var(--reference-unit)); }
+  body .body-section-126 article { position: relative; top: auto; left: auto; width: 48%; min-height: 0; margin: calc(115 * var(--reference-unit)) 0 0 -18.6%; padding: calc(36 * var(--reference-unit)) calc(48 * var(--reference-unit)); }
+  body .body-section-126 .body-section-126__media a { min-height: calc(60 * var(--reference-unit)); }
   body .body-section-126__brand { margin-bottom: 12px; }
   body .body-section-126 h2 { top: auto; margin-bottom: 24px; font-size: max(28px, calc(38 * var(--reference-unit))); }
   body .body-section-126__clients { position: relative; inset: auto; width: 100%; margin: 3rem 0 0; }
-  body .body-section-126__iso { top: calc(115 * var(--reference-unit)); right: 0; display: flex; align-items: center; justify-content: flex-end; max-width: 100%; height: calc(900 * var(--reference-unit)); overflow-x: clip; font-size: max(16px, calc(1200 * var(--reference-unit))) !important; }
+  body .body-section-126__iso { top: calc(32 * var(--reference-unit)); right: 0; display: flex; align-items: center; justify-content: flex-end; max-width: 100%; height: calc(900 * var(--reference-unit)); overflow-x: clip; font-size: max(16px, calc(1200 * var(--reference-unit))) !important; }
 
   body .body-section-131 .section-content > .layout-column { height: auto !important; }
   body .body-section-131__video { min-height: calc(450 * var(--reference-unit)); }
@@ -241,6 +243,37 @@
   body .body-section-169__photos figure { height: calc(228 * var(--section-unit)) !important; }
   body .body-section-169__photos img { position: absolute; inset: 0; }
   body .body-section-169__partner { padding-block: 2rem; }
+}
+@media (max-width: 991.98px) {
+  body .body-section-126 > .section-container > .section-row > .section-column > .section-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
+    padding-bottom: 48px;
+  }
+  body .body-section-126__video {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    margin-top: 48px;
+  }
+  body .body-section-126 article {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 92%;
+    min-height: 0;
+    margin: -32px auto 0;
+    padding: 24px;
+  }
+  body .body-section-126__brand { margin-bottom: 12px; }
+  body .body-section-126 h2 { margin-bottom: 20px; font-size: 28px; }
+  body .body-section-126 .body-section-126__media a { min-height: 48px; }
+  body .body-section-126__clients { position: relative; inset: auto; margin: 32px 0 0; }
 }
 /* Let shared typography determine content height and wrapping. */
 body .body-section-51 article { min-height: 280px; height: auto; }
