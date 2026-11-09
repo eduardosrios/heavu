@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="assets/css/new-sections.css?v=section-140-svg-badge-20261109">
   <link rel="stylesheet" href="assets/css/desktop-fidelity.css?v=section-161-connected-newsletter-20261103">
   <link rel="stylesheet" href="assets/css/bootstrap-layout.css?v=column-wrappers-20261029">
-  <link rel="stylesheet" href="assets/css/container-fit.css?v=section-140-right-badge-20261109">
+  <link rel="stylesheet" href="assets/css/container-fit.css?v=section-151-bootstrap-spacing-20261109">
   <link rel="stylesheet" href="assets/css/header-navigation.css?v=hero-title-spacing-20261109">
   <link rel="stylesheet" href="assets/css/typography.css?v=global-type-scale-20261101">
 </head>
@@ -587,14 +587,14 @@
       <div class="container section-container"><div class="row g-4 section-row"><div class="col-12 section-column"><div class="section-content">
 
       <div class="body-section-151__banner">
-        <form class="body-section-151__form">
-          <div class="body-section-151__form-header"><img src="assets/images/estimate151/estimate-badge.webp" alt="" width="66" height="67"><h2 id="section-151-title" class="h6">Get Instant Estimate</h2></div>
-          <div class="body-section-151__fields row g-4 new-bootstrap-row bootstrap-grid section-grid-151-0 align-items-end row-cols-lg-5">
-            <div class="layout-column col"><div class="w-100"><label for="estimate-151-from">From Location</label><div class="body-section-151__input"><img src="assets/images/estimate151/location.webp" alt="" width="57" height="59"><input id="estimate-151-from" name="from" type="text" placeholder="Present" autocomplete="address-level2" required></div></div></div>
-            <div class="layout-column col"><div class="w-100"><label for="estimate-151-to">To Location</label><div class="body-section-151__input"><img src="assets/images/estimate151/location.webp" alt="" width="57" height="59"><input id="estimate-151-to" name="to" type="text" placeholder="Destination" required></div></div></div>
-            <div class="layout-column col"><div class="w-100"><label for="estimate-151-date">Moving Date</label><div class="body-section-151__input body-section-151__input--date"><img src="assets/images/estimate151/calendar.webp" alt="" width="57" height="59"><input id="estimate-151-date" name="date" type="date" lang="en-US" required><span class="body-section-151__date-placeholder" aria-hidden="true">mm/dd/yyyy</span></div></div></div>
-            <div class="layout-column col"><div class="w-100"><label for="estimate-151-price">Price Range</label><div class="body-section-151__input body-section-151__input--price"><img src="assets/images/estimate151/currency.webp" alt="" width="57" height="59"><input id="estimate-151-price" name="price" type="number" min="0" step="100" placeholder="00.00" required><div class="body-section-151__price-steps"><button type="button" data-estimate-step="100" aria-label="Increase budget by 100"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></button><button type="button" data-estimate-step="-100" aria-label="Decrease budget by 100"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button></div></div></div></div>
-            <div class="layout-column col"><div class="column-content"><button class="body-section-151__submit w-100" type="submit">Get Quote</button></div></div>
+        <form class="body-section-151__form d-flex flex-column gap-4 p-4">
+          <div class="body-section-151__form-header gap-4 pb-4"><img src="assets/images/estimate151/estimate-badge.webp" alt="" width="66" height="67"><h2 id="section-151-title" class="h6">Get Instant Estimate</h2></div>
+          <div class="body-section-151__fields row g-4 new-bootstrap-row bootstrap-grid section-grid-151-0 align-items-end row-cols-1 row-cols-md-2 row-cols-xl-5">
+            <div class="layout-column col"><div class="w-100"><label for="estimate-151-from">From Location</label><div class="body-section-151__input d-flex align-items-center gap-4 p-4"><img src="assets/images/estimate151/location.webp" alt="" width="57" height="59"><input id="estimate-151-from" name="from" type="text" placeholder="Present" autocomplete="address-level2" required></div></div></div>
+            <div class="layout-column col"><div class="w-100"><label for="estimate-151-to">To Location</label><div class="body-section-151__input d-flex align-items-center gap-4 p-4"><img src="assets/images/estimate151/location.webp" alt="" width="57" height="59"><input id="estimate-151-to" name="to" type="text" placeholder="Destination" required></div></div></div>
+            <div class="layout-column col"><div class="w-100"><label for="estimate-151-date">Moving Date</label><div class="body-section-151__input body-section-151__input--date d-flex align-items-center gap-4 p-4"><img src="assets/images/estimate151/calendar.webp" alt="" width="57" height="59"><input id="estimate-151-date" name="date" type="date" lang="en-US" required><span class="body-section-151__date-placeholder" aria-hidden="true">mm/dd/yyyy</span></div></div></div>
+            <div class="layout-column col"><div class="w-100"><label for="estimate-151-price">Price Range</label><div class="body-section-151__input body-section-151__input--price d-flex align-items-center gap-4 p-4"><img src="assets/images/estimate151/currency.webp" alt="" width="57" height="59"><input id="estimate-151-price" name="price" type="number" min="0" step="100" placeholder="00.00" required><div class="body-section-151__price-steps"><button type="button" data-estimate-step="100" aria-label="Increase budget by 100"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></button><button type="button" data-estimate-step="-100" aria-label="Decrease budget by 100"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button></div></div></div></div>
+            <div class="layout-column col"><div class="column-content"><button class="body-section-151__submit w-100 p-4" type="submit">Get Quote</button></div></div>
           </div>
           <p class="body-section-151__result" role="status" hidden></p>
         </form>
