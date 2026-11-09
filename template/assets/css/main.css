@@ -6338,6 +6338,42 @@ body .body-section-114b article > a:is(:hover, :focus-visible) .body-section-114
 @media (max-width: 800px) { .body-section-117 { grid-template-columns: 1fr; gap: 25px; height: auto; padding: 50px 7%; }.body-section-117__left { gap: 25px; padding: 0; }.body-section-117__center { height: 420px; }.body-section-117__right { gap: 25px; padding: 0; }.body-section-117__right img { height: 270px; } }
 
 .body-section-118 { box-sizing: border-box; overflow: hidden; background: #f3f3f3; color: #fff; font-family: var(--heavu-body); }
+body .body-section-118.layout-section > .section-container > .section-row > .section-column > .section-content {
+  height: auto;
+  padding-bottom: var(--bs-gutter-y, 1.5rem);
+}
+body .body-section-118__rail > .layout-column {
+  display: flex;
+}
+body .body-section-118__rail article {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: auto;
+  min-height: 377px;
+  padding: var(--bs-gutter-y, 1.5rem) var(--bs-gutter-x, 1.5rem);
+}
+body .body-section-118__rail article > img {
+  position: absolute;
+  inset: 0;
+}
+@media (min-width: 1200px) {
+  /* Preserve the header overlap while the card row sizes the section. */
+  body .body-section-118 .body-section-118__rail {
+    position: relative;
+    top: auto;
+    width: calc(100% + 24px - 60 * var(--reference-unit));
+    margin-top: calc(-260 * var(--reference-unit));
+  }
+  body .body-section-118__rail article {
+    min-height: calc(377 * var(--reference-unit));
+  }
+}
+@media (max-width: 800px) {
+  body .body-section-118__rail article {
+    min-height: 350px;
+  }
+}
 .body-section-118__rail article::before {
   content: "";
   position: absolute;
@@ -6357,15 +6393,20 @@ body .body-section-114b article > a:is(:hover, :focus-visible) .body-section-114
   pointer-events: none;
 }
 .body-section-118 .body-section-118__card-content {
-  position: absolute;
+  position: relative;
   z-index: 2;
-  right: calc(20 * var(--reference-unit, 1px));
-  bottom: calc(14 * var(--reference-unit, 1px));
-  left: calc(20 * var(--reference-unit, 1px));
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--bs-gutter-y, 1.5rem);
+  width: 100%;
 }
 .body-section-118 .body-section-118__card-content h3 {
   position: static;
-  margin: 0 0 calc(20 * var(--reference-unit, 1px));
+  margin: 0;
+}
+body .body-section-118 .body-section-118__card-content p {
+  margin: 0;
 }
 .body-section-118 .body-section-118__card-button {
   display: flex;
@@ -6373,8 +6414,9 @@ body .body-section-114b article > a:is(:hover, :focus-visible) .body-section-114
   height: 70px;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 4px;
-  padding: 0 14px 0 24px;
+  gap: var(--bs-gutter-x, 1.5rem);
+  margin: 0;
+  padding: 0 var(--bs-gutter-x, 1.5rem);
   border: 1px solid currentColor;
   background: transparent;
   color: #fff;
