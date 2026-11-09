@@ -899,7 +899,26 @@ body .body-section-142__solution a { display: flex; align-items: center; justify
 .new-body-section.body-section-141 { --section-unit: calc(var(--section-width) / 698); background: #000; color: #fff; }
 .new-body-section.body-section-141 > .section-container > .section-row > .section-column > .section-content { min-height: calc(457 * var(--section-unit)); }
 .body-section-141 > .reference-controls { top: 8px; transform: none; }
-.body-section-141__letter { position: absolute; top: calc(33 * var(--section-unit)); left: calc(88 * var(--section-unit)); width: calc(233 * var(--section-unit)); height: calc(372 * var(--section-unit)); background: url("../images/factory-floor.webp") center / cover; mask: url("../images/hauling/letter-s-mask.svg") center / contain no-repeat; }
+.body-section-141__letter { position: absolute; top: calc(33 * var(--section-unit)); left: calc(88 * var(--section-unit)); width: calc(233 * var(--section-unit)); height: calc(372 * var(--section-unit)); container-type: inline-size; }
+body .body-section-141.layout-section .body-section-141__letter-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding-bottom: .07225em;
+  background: url("../images/factory-floor.webp") center / cover;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-family: Arial, sans-serif !important;
+  font-size: 150.5457cqw;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
 .body-section-141__content { width: calc(276 * var(--section-unit)); margin-left: calc(348 * var(--section-unit)); padding-top: calc(40 * var(--section-unit)); }
 body .body-section-141 h2 { margin: 0; font-family: var(--heavu-body) !important;  font-weight: 700;  text-transform: uppercase; letter-spacing: 0.02em; word-spacing: calc(4 * var(--section-unit)); }
 body .body-section-141 .body-section-141__description { width: calc(276 * var(--section-unit)); margin: calc(9 * var(--section-unit)) 0 0; font-family: var(--heavu-body) !important;  font-weight: 300;  }
