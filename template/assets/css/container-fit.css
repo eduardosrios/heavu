@@ -274,6 +274,19 @@
   body .body-section-126__clients { position: relative; inset: auto; margin: 32px 0 0; }
 }
 /* Let shared typography determine content height and wrapping. */
+/* 154: one padded panel, with Bootstrap g-4 gaps throughout its article list. */
+body .body-section-154__list { margin: 0; background: #f4f4f4; }
+body .body-section-154__list article { height: auto; margin: 0; padding: 0; background: transparent; }
+body .body-section-154__list article > .body-section-154__thumbnail { position: relative; display: block; flex: 0 0 calc((100% - 1.5rem) / 4); min-height: calc(199 * var(--section-unit)); padding: 0; }
+body .body-section-154__list .body-section-154__thumbnail > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+body .body-section-154__list article > .body-section-154__copy { flex: 1; min-width: 0; justify-content: flex-start; padding: 0; }
+@media (max-width: 1000px) {
+  body .body-section-154__list article > .body-section-154__thumbnail { min-height: 148px; }
+}
+@media (max-width: 600px) {
+  body .body-section-154__list article { flex-direction: column; }
+  body .body-section-154__list article > .body-section-154__thumbnail { flex: 0 0 auto; height: 185px; min-height: 0; }
+}
 /* 152: two identical groups form one continuous right-to-left marquee. */
 body .body-section-152__marquee { --marquee-gap: clamp(32px, 4.2vw, 64px); position: absolute; top: 0; bottom: 0; left: 50%; display: flex; align-items: center; width: 100vw; overflow: hidden; transform: translateX(-50%); }
 .body-section-152__track { display: flex; width: max-content; flex: 0 0 auto; animation: section-152-marquee 90s linear infinite; will-change: transform; }
