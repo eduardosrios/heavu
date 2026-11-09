@@ -274,6 +274,10 @@
   body .body-section-126__clients { position: relative; inset: auto; margin: 32px 0 0; }
 }
 /* Let shared typography determine content height and wrapping. */
+/* 156: equal panel insets without adding nested column gutters. */
+body main > section.body-section-156.layout-section > .section-container > .section-row > .section-column > .section-content { height: auto !important; }
+body .body-section-156__band { height: auto; min-height: calc(135 * var(--section-unit)); }
+body .body-section-156__band > .layout-column { margin-top: 0; padding: 0; min-width: 0; }
 /* 154: one padded panel, with Bootstrap g-4 gaps throughout its article list. */
 body .body-section-154__list { margin: 0; background: #f4f4f4; }
 body .body-section-154__list article { height: auto; margin: 0; padding: 0; background: transparent; }
