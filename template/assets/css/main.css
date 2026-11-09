@@ -6053,16 +6053,45 @@ body .body-section-76__partner-grid > .body-section-76__carousel { display: grid
   object-fit: cover;
 }
 
-.body-section-82__slide-group img:first-child {
+.body-section-82__image-card:first-child img {
   height: calc(312 * var(--reference-unit, 1px));
 }
 
-.body-section-82__slider--up .body-section-82__slide-group img:first-child {
+.body-section-82__slider--up .body-section-82__image-card:first-child img {
   height: calc(187 * var(--reference-unit, 1px));
 }
 
-.body-section-82__slide-group img:nth-child(2) {
+.body-section-82__image-card:nth-child(2) img {
   height: calc(570 * var(--reference-unit, 1px));
+}
+
+.body-section-82__image-card {
+  position: relative;
+  display: block;
+  flex: none;
+  color: #000;
+}
+
+.body-section-82__image-zoom {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  background: #fff;
+  color: #000;
+  font-size: 18px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: opacity 150ms ease;
+}
+
+.body-section-82__image-card:hover .body-section-82__image-zoom,
+.body-section-82__image-card:focus-visible .body-section-82__image-zoom {
+  opacity: 1;
 }
 
 @media (prefers-reduced-motion: reduce) {
