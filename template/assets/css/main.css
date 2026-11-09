@@ -6230,6 +6230,55 @@ body .body-section-114b article > img {
 body .body-section-114b .layout-column:nth-child(even) article > img {
   clip-path: polygon(0 0, 100% 0, 50% 100%);
 }
+body .body-section-114b article {
+  --capability-shift: -24px;
+}
+body .body-section-114b .layout-column:nth-child(even) article {
+  --capability-shift: 24px;
+}
+body .body-section-114b article > a {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: block;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: transparent;
+  opacity: 1;
+}
+body .body-section-114b article > a:focus-visible {
+  outline: 2px solid #151515;
+  outline-offset: -2px;
+}
+.body-section-114b__hover-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #151515;
+  background: #fff url("../images/service-metal-stock-icon.webp") center / 30px 30px no-repeat;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(.85);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+body .body-section-114b article > img,
+body .body-section-114b article h3,
+body .body-section-114b article p {
+  transition: transform 300ms ease;
+}
+body .body-section-114b article:has(> a:hover, > a:focus-visible) h3,
+body .body-section-114b article:has(> a:hover, > a:focus-visible) p {
+  transform: translateY(var(--capability-shift));
+}
+body .body-section-114b article:has(> a:hover, > a:focus-visible) > img {
+  transform: translateY(calc(-1 * var(--capability-shift)));
+}
+body .body-section-114b article > a:is(:hover, :focus-visible) .body-section-114b__hover-icon {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
 .body-section-114 > .section-container > .section-row > .section-column > .section-content { height: 832px; padding: 93px 4.2% 0; }.body-section-114 > .section-container > .section-row > .section-column > .section-content > h2 { margin: 0 0 82px;  font-weight: 400; text-align: center; }
 .body-section-114__grid { min-height: 449px; }.body-section-114 article { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-width: 0; padding: 40px 25px; border-right: 1px solid #d9d9d9; text-align: center; }
 .body-section-114 .layout-column:last-child > :where(.column-content) > article,
