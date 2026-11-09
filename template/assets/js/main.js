@@ -478,7 +478,6 @@
     }
 
     const buttons = Array.from(mosaic.querySelectorAll(".body-section-82__slide-control"));
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const states = Array.from(mosaic.querySelectorAll(".body-section-82__slider")).map(function (slider) {
       const track = slider.querySelector(".body-section-82__slide-track");
       const original = track.firstElementChild;
@@ -612,10 +611,13 @@
         });
         const next = candidates[0];
         state.index = next.index % state.count;
+        const to = position(state, state.count + state.index);
+        const start = from + to - next.value;
+        translate(state, start);
         state.animation = state.track.animate([
-          { transform: "translateY(" + from + "px)" },
-          { transform: "translateY(" + next.value + "px)" }
-        ], { duration: reducedMotion.matches ? 0 : 650,
+          { transform: "translateY(" + start + "px)" },
+          { transform: "translateY(" + to + "px)" }
+        ], { duration: 650,
           easing: "cubic-bezier(.22,.61,.36,1)", fill: "forwards" });
       });
       Promise.all(states.map(function (state) { return state.animation.finished; })).then(function () {
@@ -663,7 +665,6 @@
     mosaic.addEventListener("focusin", updatePlayback);
     mosaic.addEventListener("focusout", function () { queueMicrotask(updatePlayback); });
     document.addEventListener("visibilitychange", updatePlayback);
-    reducedMotion.addEventListener("change", updatePlayback);
     new ResizeObserver(layout).observe(mosaic);
     new IntersectionObserver(function (entries) {
       visible = entries[0].isIntersecting;
