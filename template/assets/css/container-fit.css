@@ -334,6 +334,23 @@ body main > section.body-section-151.layout-section .body-section-151__result { 
   body main > section.body-section-151.layout-section .body-section-151__banner { height: auto; padding: 220px 1.5rem 1.5rem; }
   body main > section.body-section-151.layout-section .body-section-151__form { position: relative; inset: auto; }
 }
+/* 76: keep the company carousel and a full-width process band. */
+body .body-section-76__partners { padding-top: .5rem; margin-bottom: clamp(48px, 5.65vw, 86px); }
+body .body-section-76 > .body-section-76__how { width: 100%; max-width: none; margin: 0; }
+@media (max-width: 991.98px) {
+  body .body-section-76 > .section-container > .section-row > .section-column > .section-content { padding-left: 0; }
+  body .body-section-76__partner-head { display: block; padding: 48px 0 68px; }
+  body .body-section-76__partner-head > p { width: auto; margin-top: 24px; text-align: left; }
+  body .body-section-76__carousel-nav { z-index: 1; }
+  body .body-section-76__partner-grid { --bs-gutter-x: 0; --bs-gutter-y: 0; display: grid; grid-template-columns: 1fr; margin: 0; }
+  body .body-section-76__partner-grid > img { position: static; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+  body .body-section-76__partner-grid > .body-section-76__carousel { grid-column: 1; }
+  body .body-section-76__carousel > .body-section-76__slide { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  body .body-section-76__slide > blockquote { grid-column: 1 / -1; width: 100%; padding: 24px; }
+  body .body-section-76__testimonial-link { width: var(--partner-icon-size); height: var(--partner-icon-size); place-items: center; background: #f4ff00; color: #fff; text-decoration: none; }
+  body .body-section-76__slide > .column-shell { width: 100%; }
+  body .body-section-76__slide > .column-shell > .column-content > b { min-height: 180px; padding: 24px; border-top: 1px solid #313131; }
+}
 body .body-section-51 article { min-height: 280px; height: auto; }
 body .body-section-51 article > img { position: absolute; inset: 0; }
 body .body-section-51 article > div { position: relative; inset: auto; padding: 70px 24px 24px; }
