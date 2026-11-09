@@ -102,14 +102,39 @@
 
 .hero-reference__secondary-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: flex-end;
   gap: 24px;
   margin-left: auto;
 }
 
 .hero-reference__secondary-actions a:last-child {
-  padding: 12px 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  height: 56px;
+  padding: 0 0 0 15px;
   border: 2px solid #fff;
+}
+
+.hero-reference__secondary-actions a:last-child > i {
+  display: grid;
+  align-self: stretch;
+  place-items: center;
+  width: 52px;
+  flex: 0 0 52px;
+  background: #fff;
+  color: #151617;
+}
+
+@media (max-width: 359.98px) {
+  .hero-reference__title-wrap { top: 56%; }
+  .hero-reference > .reference-controls {
+    top: calc(56% + 90px);
+    transform: none;
+  }
 }
 
 .fixed-sitebar {
