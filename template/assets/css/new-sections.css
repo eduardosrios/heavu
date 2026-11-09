@@ -969,7 +969,7 @@ body .new-body-section :where(h1, h2, h3, h4, p, a, button, label, li, small, sp
 .body-section-136 > .reference-controls { top: 10px; transform: none; }
 body .body-section-136 .body-section-136__eyebrow { display: inline-block; padding: calc(6 * var(--section-unit)) calc(10 * var(--section-unit)); border-radius: 0; background: #f5f8fe; color: #1768e5;   }
 body .body-section-136 h2 { margin: calc(10 * var(--section-unit)) 0 0;  font-weight: 500;  letter-spacing: 0.02em; }
-.body-section-136 mark { padding: 0; background: #1768e5; color: #fff; font-weight: 700; }
+.body-section-136 mark { display: inline-block; padding: .2em; background: #1768e5; color: #fff; font-weight: 700; white-space: nowrap; }
 .body-section-136__metrics { margin-top: calc(31 * var(--section-unit)); }
 .body-section-136__metrics article { height: calc(111 * var(--section-unit)); padding: calc(7 * var(--section-unit)); border-radius: 0; background: linear-gradient(40deg, #1768e5, #deeafb 53%, #1768e5); }
 .body-section-136__metrics article > div { height: 100%; padding: calc(17 * var(--section-unit)) calc(15 * var(--section-unit)); border: 0; border-radius: 0; background: #fff; }
