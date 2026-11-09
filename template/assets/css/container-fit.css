@@ -315,19 +315,19 @@ body .body-section-152 .body-section-152__group :is(h2, span) { margin: 0; color
 body main > section.body-section-152.layout-section .body-section-152__cta { width: clamp(56px, 7.03vw, 108px); height: auto; aspect-ratio: 1; margin: 0; }
 .body-section-152__marquee:focus-within .body-section-152__track { animation-play-state: paused; }
 @keyframes section-152-marquee { to { transform: translateX(-50%); } }
-/* 151: one Bootstrap g-4 rhythm across the estimate panel and its controls. */
+/* 151: compact controls with Bootstrap g-4 horizontal spacing. */
 body main > section.body-section-151.layout-section .body-section-151__form { left: 1.5rem; right: 1.5rem; bottom: 1.5rem; }
-body main > section.body-section-151.layout-section .body-section-151__form-header { height: auto; border-bottom: 1px solid #dedede; }
+body main > section.body-section-151.layout-section .body-section-151__form-header { height: auto; margin-inline: -1.5rem; padding-inline: 1.5rem; border-bottom: 1px solid #dedede; }
 body main > section.body-section-151.layout-section .body-section-151__fields { margin-top: -1.5rem; padding-top: 0; border-top: 0; }
-body main > section.body-section-151.layout-section .body-section-151__input { height: 82px; min-height: 82px; margin-top: 1.5rem; border: 1px solid #d6d6d6; background: #fff; }
+body main > section.body-section-151.layout-section .body-section-151__input { height: 58px; min-height: 58px; margin-top: .5rem; padding-block: .75rem; border: 1px solid #d6d6d6; background: #fff; }
 body main > section.body-section-151.layout-section .body-section-151__input > img { position: static; flex: 0 0 20px; width: 20px; height: auto; margin: 0; transform: none; }
-body main > section.body-section-151.layout-section .body-section-151__input input { position: absolute; inset: 0; width: 100%; min-width: 0; min-height: 0 !important; height: 100% !important; padding: 1.5rem 1.5rem 1.5rem calc(1.5rem + 20px + 1.5rem); border: 0; background: transparent; }
+body main > section.body-section-151.layout-section .body-section-151__input input { position: absolute; inset: 0; width: 100%; min-width: 0; min-height: 0 !important; height: 100% !important; padding: .75rem 1.5rem .75rem calc(1.5rem + 20px + 1.5rem); border: 0; background: transparent; }
 body main > section.body-section-151.new-body-section.layout-section .body-section-151__input input[type=number] { padding-right: calc(1.5rem + 16px + 1.5rem); }
 body main > section.body-section-151.layout-section .body-section-151__date-placeholder { left: calc(1px + 1.5rem + 20px + 1.5rem); }
 body main > section.body-section-151.layout-section input[type=date]::-webkit-calendar-picker-indicator { left: 1.5rem; width: 20px; height: 21px; }
 body main > section.body-section-151.layout-section .body-section-151__price-steps { position: relative; z-index: 1; top: auto; right: auto; flex: 0 0 16px; margin-left: auto; transform: none; }
 body main > section.body-section-151.new-body-section.layout-section .body-section-151__price-steps button { width: 16px; height: 16px; min-width: 0 !important; min-height: 0 !important; }
-body main > section.body-section-151.new-body-section.layout-section .body-section-151__submit { height: 82px; }
+body main > section.body-section-151.new-body-section.layout-section .body-section-151__submit { height: 58px; padding-block: .75rem; }
 body main > section.body-section-151.layout-section .body-section-151__result { margin: 0; }
 @media (max-width: 1199.98px) {
   body main > section.body-section-151.layout-section > .section-container > .section-row > .section-column > .section-content { padding-inline: 0; }
