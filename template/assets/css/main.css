@@ -5958,7 +5958,7 @@ body .body-section-76__partner-grid blockquote b { display: flex; align-items: c
 .body-section-76__partner-link i { color: #000; }
 .body-section-76__partner-head { position: relative; }
 body .body-section-76 .body-section-76__partner-head > p { transform: none; }
-.body-section-76__carousel-nav { position: absolute; right: 0; bottom: 0; display: flex; }
+.body-section-76__carousel-nav { position: absolute; right: 0; bottom: -1px; display: flex; }
 body .body-section-76__carousel-nav button { display: grid; width: 44px; height: 44px; min-height: 44px !important; padding: 0; place-items: center; border: 1px solid #353535; border-radius: 0; background: #000; color: #fff; }
 .body-section-76__carousel-nav button + button { border-left: 0; }
 .body-section-76__carousel-nav button:disabled { cursor: wait; }
