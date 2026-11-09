@@ -24,7 +24,7 @@
 }
 
 .hero-reference__title-wrap {
-  --hero-square-size: clamp(24px, 10vw, 150px);
+  --hero-square-size: clamp(76px, 10vw, 150px);
   display: flex;
   align-items: center;
   gap: 24px;
@@ -37,14 +37,21 @@
 }
 
 .hero-reference__title-square {
+  display: grid;
+  place-items: center;
   width: var(--hero-square-size);
   aspect-ratio: 1;
   flex: 0 0 auto;
-  border: 1px solid #fff;
+  border: 0;
+  border-left: 7px solid #fff;
+  background: #151617;
 }
 
-.hero-reference__title-square + .hero-reference__title-square {
-  margin-left: -1px;
+.hero-reference__title-square img {
+  width: 60px;
+  max-width: 70%;
+  height: auto;
+  filter: invert(1);
 }
 
 @media (max-width: 767.98px) {
