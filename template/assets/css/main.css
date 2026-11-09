@@ -6658,7 +6658,7 @@ body .reference-controls > .reference-controls__multi.is-active { background: #1
 .footer-section__brand,
 .footer-section-2__brand { font-family: var(--heavu-body);   }
 .hero-reference__brand-mark,
-.hero-section-2__brand-icon { width: 46px !important; height: 46px !important; overflow: hidden; border: 0 !important; background: transparent !important; }
+.hero-section-2__brand-icon { width: 46px !important; height: 46px !important; flex: 0 0 46px; border: 0 !important; background: transparent !important; margin-right: 16px; }
 .hero-reference__brand-mark img,
 .hero-section-2__brand-icon img,
 .footer-section__brand img,
@@ -6668,7 +6668,8 @@ body .reference-controls > .reference-controls__multi.is-active { background: #1
 .footer-section__brand span { display: inline !important; }
 .footer-section-2__brand { letter-spacing: 0.02em !important; text-transform: none; }
 .footer-section-2__brand img { filter: invert(1); }
-@media (max-width: 800px) { .hero-reference__brand, .hero-section-2__brand, .footer-section__brand, .footer-section-2__brand {  }.hero-reference__brand-mark, .hero-section-2__brand-icon, .hero-reference__brand-mark img, .hero-section-2__brand-icon img, .footer-section__brand img, .footer-section-2__brand img { width: 42px !important; height: 42px !important; flex-basis: 42px; } }
+@media (max-width: 800px) { .footer-section__brand img, .footer-section-2__brand img { width: 42px !important; height: 42px !important; flex-basis: 42px; } }
+.hero-reference__brand-mark img { transition: none !important; }
 
 /* Stage 04 readability and form baseline. Icon glyphs keep their supplied Font Awesome face. */
 body :where(h1, h2, h3, h4, h5, h6, p, a, button, input, select, textarea, label, li, small, summary, address, time, span, strong, b, em, cite, figcaption, blockquote, dt, dd, code, kbd, div, sup):not(:where(.column-content)) { font-family: var(--heavu-body) !important;  }
