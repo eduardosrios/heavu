@@ -89,7 +89,7 @@
   .hero-reference__header > .container-fluid > .row {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: minmax(64px, auto) minmax(112px, auto);
+    grid-template-rows: minmax(64px, auto) auto;
   }
 
   .hero-reference__header > .container-fluid > .row > .layout-column {
@@ -136,6 +136,7 @@
 
   .hero-reference__header .hero-reference__secondary-bottom {
     align-content: center;
+    gap: 1.5rem;
     padding: 24px;
   }
 
