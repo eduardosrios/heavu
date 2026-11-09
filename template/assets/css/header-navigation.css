@@ -23,6 +23,11 @@
   line-height: 2.08;
 }
 
+.hero-reference__brand .hero-reference__brand-text::after {
+  content: "";
+  margin-left: -.56em;
+}
+
 .hero-reference__title-wrap {
   right: 24px;
 }
