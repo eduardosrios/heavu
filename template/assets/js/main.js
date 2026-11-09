@@ -670,6 +670,14 @@
     layout();
   }
 
+  document.querySelectorAll(".body-section-152__track").forEach(function (track) {
+    const duplicate = track.firstElementChild.cloneNode(true);
+    duplicate.setAttribute("aria-hidden", "true");
+    duplicate.querySelectorAll("[id]").forEach(function (element) { element.removeAttribute("id"); });
+    duplicate.querySelectorAll("a").forEach(function (link) { link.tabIndex = -1; });
+    track.appendChild(duplicate);
+  });
+
   initCareerSlideshows();
   initPartnerCarousel();
   addReferenceControls();

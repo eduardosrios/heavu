@@ -274,6 +274,15 @@
   body .body-section-126__clients { position: relative; inset: auto; margin: 32px 0 0; }
 }
 /* Let shared typography determine content height and wrapping. */
+/* 152: two identical groups form one continuous right-to-left marquee. */
+body .body-section-152__marquee { --marquee-gap: clamp(32px, 4.2vw, 64px); position: absolute; top: 0; bottom: 0; left: 50%; display: flex; align-items: center; width: 100vw; overflow: hidden; transform: translateX(-50%); }
+.body-section-152__track { display: flex; width: max-content; flex: 0 0 auto; animation: section-152-marquee 90s linear infinite; will-change: transform; }
+.body-section-152__group { display: flex; align-items: center; flex: 0 0 auto; gap: var(--marquee-gap); margin: 0; padding: 0 var(--marquee-gap) 0 0; list-style: none; }
+.body-section-152__group > li { display: flex; align-items: center; flex: 0 0 auto; gap: var(--marquee-gap); }
+body .body-section-152 .body-section-152__group :is(h2, span) { margin: 0; color: #747474; font-family: var(--heavu-body); font-weight: 800; letter-spacing: .02em; white-space: nowrap; }
+body main > section.body-section-152.layout-section .body-section-152__cta { width: clamp(56px, 7.03vw, 108px); height: auto; aspect-ratio: 1; margin: 0; }
+.body-section-152__marquee:focus-within .body-section-152__track { animation-play-state: paused; }
+@keyframes section-152-marquee { to { transform: translateX(-50%); } }
 /* 151: one Bootstrap g-4 rhythm across the estimate panel and its controls. */
 body main > section.body-section-151.layout-section .body-section-151__form { left: 1.5rem; right: 1.5rem; bottom: 1.5rem; }
 body main > section.body-section-151.layout-section .body-section-151__form-header { height: auto; border-bottom: 1px solid #dedede; }
