@@ -126,7 +126,8 @@
   /* 126: restore the reference proportions and expose the lettering at right. */
   body .body-section-126 { --reference-unit: calc(var(--section-width) / 1967); }
   body .body-section-126 > .section-container > .section-row > .section-column > .section-content { display: flex; flex-wrap: wrap; align-items: center; }
-  body .body-section-126__video { position: relative; top: auto; left: auto; width: 57.2%; height: auto; aspect-ratio: 3 / 2; margin-top: calc(115 * var(--reference-unit)); }
+  body .body-section-126__video { position: relative; top: auto; left: auto; box-sizing: content-box; width: 57.2%; height: auto; aspect-ratio: 3 / 2; margin: calc(115 * var(--reference-unit) - 15px) 0 -15px; padding-block: 15px; }
+  body .body-section-126__video img { position: absolute; inset: 0; }
   body .body-section-126 article { position: relative; top: auto; left: auto; width: 48%; min-height: 0; margin: calc(115 * var(--reference-unit)) 0 0 -18.6%; padding: calc(36 * var(--reference-unit)) calc(48 * var(--reference-unit)); }
   body .body-section-126 .body-section-126__media a { min-height: calc(60 * var(--reference-unit)); }
   body .body-section-126 h2 { top: auto; margin-bottom: 24px; font-size: max(36px, calc(76 * var(--reference-unit))); line-height: 1.12; }
@@ -255,11 +256,15 @@
     position: relative;
     top: auto;
     left: auto;
+    box-sizing: content-box;
     width: 100%;
     height: auto;
     aspect-ratio: 3 / 2;
-    margin-top: 48px;
+    margin-top: 33px;
+    margin-bottom: -15px;
+    padding-block: 15px;
   }
+  body .body-section-126__video img { position: absolute; inset: 0; }
   body .body-section-126 article {
     position: relative;
     top: auto;
@@ -269,7 +274,7 @@
     margin: -32px auto 0;
     padding: 24px;
   }
-  body .body-section-126 h2 { margin-bottom: 20px; font-size: clamp(28px, 7vw, 54px); line-height: 1.12; }
+  body .body-section-126 h2 { margin-bottom: 20px; font-size: clamp(24px, 7vw, 54px); line-height: 1.12; }
   body .body-section-126 .body-section-126__media a { min-height: 48px; }
   body .body-section-126__clients { position: relative; inset: auto; margin: 32px 0 0; }
 }
