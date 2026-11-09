@@ -498,7 +498,7 @@
     let ramp = 0;
 
     function paused() {
-      return !visible || document.hidden || reducedMotion.matches ||
+      return !visible || document.hidden ||
         mosaic.matches(":hover") || Boolean(mosaic.querySelector(".body-section-82__slide-control:focus-visible"));
     }
 
@@ -573,7 +573,7 @@
         return;
       }
       const target = paused() ? 0 : 1;
-      if (!visible || document.hidden || reducedMotion.matches) {
+      if (!visible || document.hidden) {
         setRate(0);
         return;
       }
