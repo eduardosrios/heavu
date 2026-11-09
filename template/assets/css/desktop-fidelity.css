@@ -363,7 +363,7 @@ body .body-section-26 > .section-container > .section-row > .section-column > .s
   .body-section-26__eyebrow span { width: calc(16 * var(--reference-unit)); height: calc(16 * var(--reference-unit)); }
   body .body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 { font-family: var(--heavu-body) !important;  font-weight: 500;  letter-spacing: 0.02em; }
   body .body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 span { font-family: var(--heavu-body) !important;  }
-  .body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 .body-section-26__opening { display: block; margin-left: calc(790 * var(--reference-unit)); color: inherit; text-align-last: justify; }
+  .body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 .body-section-26__opening { display: block; margin-left: calc(790 * var(--reference-unit)); color: inherit; text-align-last: left; }
   .body-section-26__robot { right: calc(360 * var(--reference-unit)); bottom: calc(-80 * var(--reference-unit)); font-size: calc(900 * var(--reference-unit)); line-height: 1; }
   .body-section-26 article { left: calc(335 * var(--reference-unit)); bottom: calc(90 * var(--reference-unit)); width: calc(610 * var(--reference-unit)); min-height: calc(340 * var(--reference-unit)); padding: calc(36 * var(--reference-unit)); }
   body .body-section-26 article small { margin-bottom: calc(110 * var(--reference-unit)); font-family: var(--heavu-body) !important;   }

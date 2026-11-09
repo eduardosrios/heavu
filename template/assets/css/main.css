@@ -2878,7 +2878,7 @@ body :where(.fa, .fas, .far, .fab, .fal, .fat, .fad, .fass, .fasr, .fasl, .fast,
   background: #ff3131;
 }
 
-.body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 { position: relative; z-index: 1; margin: 0;  font-weight: 500;  letter-spacing: 0.02em; text-align: justify; }
+.body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 { position: relative; z-index: 1; margin: 0;  font-weight: 500;  letter-spacing: 0.02em; text-align: left; }
 
 .body-section-26 > .section-container > .section-row > .section-column > .section-content > h2 span { color: #c6c6c6; }
 
