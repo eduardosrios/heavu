@@ -274,6 +274,16 @@
   body .body-section-126__clients { position: relative; inset: auto; margin: 32px 0 0; }
 }
 /* Let shared typography determine content height and wrapping. */
+/* 159: add 48px to the full card and 24px to each half-height service card. */
+body .body-section-159 { --card-grid-height: calc(416 * var(--section-unit) + 48px); }
+body .body-section-159__photos { height: auto; }
+body .body-section-159__photos > .layout-column { height: auto !important; }
+body .body-section-159 .body-section-159__team { height: var(--card-grid-height) !important; }
+body .body-section-159 .body-section-159__service { height: calc((var(--card-grid-height) - var(--bs-gutter-y)) / 2); }
+body .body-section-159.layout-section .body-section-159__team > a { top: 50%; transform: translate(-50%, -50%); }
+@media (max-width: 650px) {
+  body .body-section-159.layout-section .body-section-159__team > a { top: 104px; transform: translateX(-50%); }
+}
 /* 156: equal panel insets without adding nested column gutters. */
 body main > section.body-section-156.layout-section > .section-container > .section-row > .section-column > .section-content { height: auto !important; }
 body .body-section-156__band { height: auto; min-height: calc(135 * var(--section-unit)); }
