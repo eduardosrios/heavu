@@ -3,6 +3,26 @@
   z-index: 20;
 }
 
+.hero-reference__brand-wordmark {
+  --hero-brand-rule-width: 100%;
+  flex: 0 0 auto;
+}
+
+.hero-reference__brand-rule {
+  width: var(--hero-brand-rule-width);
+  border-top: 5.5px solid #fff;
+}
+
+.hero-reference__brand .hero-reference__brand-text {
+  display: block;
+  margin: 0;
+  border-bottom: 4px solid transparent;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .56em;
+  line-height: 2.08;
+}
+
 :is(.hero-reference__header, .fixed-sitebar) .hero-reference__nav {
   flex-wrap: wrap;
 }
