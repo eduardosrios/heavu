@@ -6474,11 +6474,16 @@ body .body-section-123__intro {
   position: relative;
 }
 body .body-section-123__intro h2 {
-  font-size: calc(var(--type-h2) + 4px);
+  font-size: calc(var(--type-h2) + 8px);
+  line-height: 1.28;
 }
 body .body-section-123__intro h2 span {
   max-width: calc(66.666667% - 24px);
   color: #fff;
+  line-height: 1.32;
+}
+body .body-section-123__hero {
+  min-height: calc(3 * 1.32 * (var(--type-h2) + 8px) + 220px);
 }
 @media (max-width: 991.98px) {
   body .body-section-123__intro h2 span {
@@ -6487,7 +6492,7 @@ body .body-section-123__intro h2 span {
 }
 @media (max-width: 575.98px) {
   body .body-section-123__hero {
-    min-height: 420px;
+    min-height: calc(6 * 1.32 * (var(--type-h2) + 8px) + 220px);
   }
 }
 .body-section-123 > .section-container > .section-row > .section-column > .section-content { height: 1305px; }
