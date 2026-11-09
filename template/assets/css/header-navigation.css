@@ -152,8 +152,20 @@
   }
 }
 
+@media (min-width: 992px) {
+  .hero-reference > .section-container > .section-row > .section-column > .section-content {
+    height: 820px;
+    min-height: 820px;
+  }
+}
+
 @media (min-width: 992px) and (max-width: 1399.98px) {
   .hero-reference > .section-container > .section-row > .section-column > .section-content {
-    min-height: 760px;
+    height: 900px;
+    min-height: 900px;
+  }
+
+  .hero-reference__title-wrap {
+    top: 38%;
   }
 }
