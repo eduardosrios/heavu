@@ -123,6 +123,7 @@
     align-items: center;
     align-self: stretch;
     padding: 0 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, .14);
   }
 
   .hero-reference__header .hero-reference__brand .h4 {
