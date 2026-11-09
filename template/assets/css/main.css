@@ -6314,6 +6314,14 @@ body .body-section-114b article > a:is(:hover, :focus-visible) .body-section-114
   height: 10px;
   background: #fff;
 }
+.body-section-118__rail article::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 50% 0 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, .78), transparent);
+  pointer-events: none;
+}
 .body-section-118 .body-section-118__card-content {
   position: absolute;
   z-index: 2;
