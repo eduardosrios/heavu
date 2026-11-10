@@ -6286,10 +6286,10 @@ body .body-section-114b article > a:focus-visible {
   position: absolute;
   top: var(--capability-icon-y, 50%);
   left: 50%;
-  width: 48px;
-  height: 48px;
-  border: 1px solid #151515;
-  background: #fff url("../images/service-metal-stock-icon.webp") center / 30px 30px no-repeat;
+  width: 64px;
+  height: 64px;
+  border: 0;
+  background: #fff url("../images/service-metal-stock-icon.webp") center / 48px 48px no-repeat;
   opacity: 0;
   transform: translate(-50%, -50%) scale(.7);
   transition: opacity 300ms ease, transform 300ms ease;
