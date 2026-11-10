@@ -70,6 +70,8 @@
 .hero-reference__sale { display: inline-block; padding: 15px 20px; background: #eeee00; color: #000; font-size: 15px; font-weight: 600; line-height: 1; text-transform: uppercase; vertical-align: middle; }
 .hero-reference__sale--discount {
   margin-right: 12px;
+  border: 1px solid #EEEE00;
+  padding: 14px 20px;
   background: #111111;
   color: #fff;
   box-shadow: 5px -5px 30px rgba(255, 255, 255, .04);
