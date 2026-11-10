@@ -81,7 +81,9 @@ body :where(.fa, .fas, .far, .fab, .fal, .fat, .fad, .fass, .fasr, .fasl, .fast,
 
 .hero-reference__overlay {
   z-index: -2;
-  background: linear-gradient(180deg, rgba(17, 14, 12, .12) 0%, rgba(17, 17, 17, .24) 43%, rgba(15, 16, 16, .96) 87%, #111212 100%);
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, .65) 0%, rgba(0, 0, 0, .3) 45%, transparent 85%),
+    linear-gradient(180deg, rgba(17, 14, 12, .12) 0%, rgba(17, 17, 17, .24) 43%, rgba(15, 16, 16, .96) 87%, #111212 100%);
 }
 .hero-reference__header { position: absolute; top: 11px; right: 17px; left: 17px; }
 
