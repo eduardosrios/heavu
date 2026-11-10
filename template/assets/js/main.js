@@ -708,6 +708,32 @@
 
   const hero = document.querySelector(".hero-reference");
   if (hero) {
+    const slides = Array.from(hero.querySelectorAll(".hero-reference__slide"));
+    Promise.all(slides.map(function (slide) {
+      const image = new Image();
+      image.src = slide.style.backgroundImage.slice(5, -2);
+      return image.decode().then(function () { return slide; }, function () { return null; });
+    })).then(function (loaded) {
+      const ready = loaded.filter(Boolean);
+      if (!ready.length) { return; }
+      slides.forEach(function (slide) { slide.classList.remove("is-active"); });
+      let current = 0;
+      let timer;
+      ready[current].classList.add("is-active");
+      if (ready.length < 2) { return; }
+      function startSlideshow() {
+        clearInterval(timer);
+        if (document.hidden) { return; }
+        timer = setInterval(function () {
+          slides.forEach(function (slide) { slide.classList.remove("is-previous"); });
+          ready[current].classList.replace("is-active", "is-previous");
+          current = (current + 1) % ready.length;
+          ready[current].classList.add("is-active");
+        }, 3000);
+      }
+      document.addEventListener("visibilitychange", startSlideshow);
+      startSlideshow();
+    });
     const content = hero.querySelector(".section-content");
     const header = hero.querySelector(".hero-reference__header");
     const footer = hero.querySelector(".hero-reference__footer");
