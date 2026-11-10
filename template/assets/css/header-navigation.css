@@ -113,10 +113,10 @@
 .hero-reference__secondary-actions a:last-child {
   display: inline-flex;
   align-items: center;
-  gap: 15px;
+  gap: 21px;
   box-sizing: border-box;
   height: 56px;
-  padding: 0 0 0 15px;
+  padding: 0 0 0 21px;
   border: 2px solid #eeee00;
 }
 
