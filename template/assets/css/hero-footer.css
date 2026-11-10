@@ -1,9 +1,13 @@
+.hero-reference {
+  container-type: inline-size;
+}
+
 .hero-reference__footer {
   position: absolute;
   bottom: 0;
-  left: calc((100% - 100vw) / 2);
+  left: calc((100% - 100cqw) / 2);
   z-index: 1;
-  width: 100vw;
+  width: 100cqw;
   padding: 0 24px;
   border-top: 1px solid rgba(255, 255, 255, .45);
   color: #fff;
