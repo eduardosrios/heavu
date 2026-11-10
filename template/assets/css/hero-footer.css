@@ -119,3 +119,8 @@
   .hero-reference__title-wrap { top: 39%; }
   .hero-reference > .reference-controls { top: 46%; }
 }
+
+.hero-reference__title-wrap {
+  top: var(--hero-title-center, 50%);
+  transform: translateY(-50%);
+}

@@ -55,7 +55,11 @@ h3, .h3 { font-size: var(--type-h3); line-height: var(--type-line-h3); }
 h4, .h4 { font-size: var(--type-h4); line-height: var(--type-line-body); }
 h5, .h5 { font-size: var(--type-h5); line-height: var(--type-line-body); }
 h6, .h6 { font-size: var(--type-h6); line-height: var(--type-line-body); }
-.hero-heading { font-size: var(--type-hero); line-height: var(--type-line-h1); }
+.hero-heading { font-size: var(--type-hero); line-height: var(--type-line-h1); padding-left: 130px; }
+
+@media (max-width: 991.98px) {
+  .hero-reference .hero-heading { padding-left: 0; }
+}
 
 p, blockquote, address, figcaption, label, legend, small, .small,
 input, select, textarea, button, .btn, [role="button"], summary, nav {

@@ -706,6 +706,20 @@
     track.appendChild(duplicate);
   });
 
+  const hero = document.querySelector(".hero-reference");
+  if (hero) {
+    const content = hero.querySelector(".section-content");
+    const header = hero.querySelector(".hero-reference__header");
+    const footer = hero.querySelector(".hero-reference__footer");
+    const positionHeroTitle = function () {
+      const center = (header.getBoundingClientRect().bottom + footer.getBoundingClientRect().top) / 2;
+      content.style.setProperty("--hero-title-center", (center - content.getBoundingClientRect().top) + "px");
+    };
+    const heroLayoutObserver = new ResizeObserver(positionHeroTitle);
+    [content, header, footer].forEach(function (element) { heroLayoutObserver.observe(element); });
+    positionHeroTitle();
+  }
+
   initCapabilityHoverIcons();
   initCareerSlideshows();
   initPartnerCarousel();
