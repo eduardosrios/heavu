@@ -190,37 +190,6 @@ body :where(.fa, .fas, .far, .fab, .fal, .fat, .fad, .fass, .fasr, .fasl, .fast,
   transform: none;
 }
 
-.hero-reference__title > .hero-reference__title-solution {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px;
-}
-
-.hero-reference__title .hero-reference__iso {
-  display: grid;
-  flex: 0 0 auto;
-  width: 64px;
-  height: 64px;
-  place-content: center;
-  border-radius: 50%;
-  background: #eeee00;
-  color: #000;
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.15;
-  text-align: center;
-  text-shadow: none;
-}
-
-@media (max-width: 767.98px) {
-  .hero-reference__title .hero-reference__iso {
-    width: 44px;
-    height: 44px;
-    font-size: 12px;
-  }
-}
-
 .hero-reference__divider {
   position: absolute;
   right: 1.84%;
