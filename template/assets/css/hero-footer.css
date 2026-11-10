@@ -80,8 +80,8 @@
 .hero-reference__footer-actions { display: flex; justify-content: flex-end; gap: 24px; }
 .hero-reference__footer-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 28px; height: 56px; padding: 0 16px 0 24px; background: #eeee00; color: #000; font-size: 16px; font-weight: 700; white-space: nowrap; }
 .hero-reference__footer-button > i { display: grid; flex: 0 0 32px; width: 32px; height: 32px; place-items: center; background: #fff; color: #000; font-size: 18px; }
-.hero-reference__footer-button--outline { border: 1px solid #fff; background: rgba(0, 0, 0, .1); color: #fff; }
-.hero-reference__footer-button--outline > i { border: 1px solid #fff; background: transparent; color: #fff; font-size: 20px; }
+.hero-reference__footer-button--outline { padding-right: 0; border: 1px solid #fff; background: rgba(0, 0, 0, .1); color: #fff; }
+.hero-reference__footer-button--outline > i { align-self: stretch; flex-basis: 48px; width: 48px; height: auto; border: 0; border-left: 1px solid #fff; background: transparent; color: #fff; font-size: 20px; }
 .hero-reference__footer a:hover, .hero-reference__footer a:focus-visible { color: inherit; }
 .hero-reference__footer-button:not(.hero-reference__footer-button--outline):hover, .hero-reference__footer-button:not(.hero-reference__footer-button--outline):focus-visible { color: #000; }
 .hero-reference__footer a:focus-visible { outline: 2px solid #eeee00; outline-offset: 3px; }
@@ -108,6 +108,8 @@
   .hero-reference__footer-actions { gap: 16px; }
   .hero-reference__footer-button { flex: 1; gap: 12px; height: 56px; padding: 0 10px; font-size: 14px; }
   .hero-reference__footer-button > i { flex-basis: 32px; width: 32px; height: 32px; font-size: 16px; }
+  .hero-reference__footer-button--outline { padding-right: 0; }
+  .hero-reference__footer-button--outline > i { flex-basis: 42px; width: 42px; height: auto; }
   .hero-reference__product-category > span, .hero-reference__product-cart { font-size: 14px; }
   .hero-reference > .reference-controls { top: 49%; transform: none; }
 }
