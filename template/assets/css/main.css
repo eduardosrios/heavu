@@ -72,8 +72,10 @@ body :where(.fa, .fas, .far, .fab, .fal, .fat, .fad, .fass, .fasr, .fasl, .fast,
 
 .hero-reference__image {
   z-index: -3;
-  object-fit: cover;
-  object-position: 50% 44%;
+  background-image: url("../images/hero-port.webp");
+  background-size: cover;
+  background-position: 50% 44%;
+  background-repeat: no-repeat;
   filter: saturate(.62) contrast(.95) sepia(.08);
 }
 
