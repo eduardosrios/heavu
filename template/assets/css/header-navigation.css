@@ -113,7 +113,7 @@
 .hero-reference__secondary-actions a:last-child {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 15px;
   box-sizing: border-box;
   height: 56px;
   padding: 0 0 0 15px;
@@ -215,8 +215,7 @@
   .hero-reference__header :is(
     .hero-reference__links > a,
     .hero-reference__menu-item > a,
-    .hero-reference__secondary-bottom nav > a,
-    .hero-reference__secondary-actions > a:first-child
+    .hero-reference__secondary-bottom nav > a
   ) {
     display: inline-flex;
     align-items: center;
