@@ -78,8 +78,8 @@
 .hero-reference__product-copy > p { margin: 0; font-size: 17px; line-height: 1.65; }
 .hero-reference__footer-details > p { margin: 0 0 12px; font-size: 20px; line-height: 1.65; }
 .hero-reference__footer-actions { display: flex; justify-content: flex-end; gap: 24px; }
-.hero-reference__footer-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 28px; height: 70px; padding: 0 16px 0 24px; background: #eeee00; color: #000; font-size: 16px; font-weight: 700; white-space: nowrap; }
-.hero-reference__footer-button > i { display: grid; flex: 0 0 46px; width: 46px; height: 46px; place-items: center; background: #fff; color: #000; font-size: 18px; }
+.hero-reference__footer-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 28px; height: 56px; padding: 0 16px 0 24px; background: #eeee00; color: #000; font-size: 16px; font-weight: 700; white-space: nowrap; }
+.hero-reference__footer-button > i { display: grid; flex: 0 0 32px; width: 32px; height: 32px; place-items: center; background: #fff; color: #000; font-size: 18px; }
 .hero-reference__footer-button--outline { border: 1px solid #fff; background: rgba(0, 0, 0, .1); color: #fff; }
 .hero-reference__footer-button--outline > i { border: 1px solid #fff; background: transparent; color: #fff; font-size: 20px; }
 .hero-reference__footer a:hover, .hero-reference__footer a:focus-visible { color: inherit; }
