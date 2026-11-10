@@ -48,8 +48,9 @@
   flex-wrap: wrap;
 }
 
+.hero-reference__header .hero-reference__nav,
 .hero-reference__secondary {
-  background: #151617;
+  background: #111;
   color: #fff;
 }
 
