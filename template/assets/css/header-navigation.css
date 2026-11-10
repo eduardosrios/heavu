@@ -120,7 +120,7 @@
   border: 2px solid #eeee00;
 }
 
-.hero-reference__secondary-actions a:last-child > i {
+.hero-reference__secondary-actions .hero-reference__quote-icon {
   display: grid;
   align-self: stretch;
   place-items: center;
@@ -128,6 +128,13 @@
   flex: 0 0 52px;
   background: #eeee00;
   color: #151617;
+}
+
+.hero-reference__quote-icon > img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
 }
 
 @media (max-width: 359.98px) {
