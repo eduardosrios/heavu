@@ -61,7 +61,12 @@
 
 .hero-reference__product-copy > h2 { margin: 0 0 12px; font-size: 20px; font-weight: 500; line-height: 1.4; }
 .hero-reference__sale { display: inline-block; padding: 15px 20px; background: #eeee00; color: #000; font-size: 15px; font-weight: 600; line-height: 1; text-transform: uppercase; vertical-align: middle; }
-.hero-reference__sale--discount { margin-right: 12px; background: #111111; color: #fff; }
+.hero-reference__sale--discount {
+  margin-right: 12px;
+  background: #111111;
+  color: #fff;
+  box-shadow: 5px -5px 30px rgba(255, 255, 255, .04);
+}
 .hero-reference__product-view { display: inline-grid; width: 36px; height: 36px; margin-left: 8px; place-items: center; border: 1px dashed #fff; border-radius: 50%; color: #fff; font-size: 16px; vertical-align: middle; }
 .hero-reference__product-copy > p { margin: 0; font-size: 17px; line-height: 1.65; }
 .hero-reference__footer-details > p { margin: 0 0 12px; font-size: 20px; line-height: 1.65; }
