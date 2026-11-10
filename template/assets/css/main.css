@@ -166,7 +166,7 @@ body :where(.fa, .fas, .far, .fab, .fal, .fat, .fad, .fass, .fasr, .fasl, .fast,
   left: 1.84%;
 }
 
-.hero-reference__title { display: flex; flex-direction: column; margin: 0; font-family: var(--heavu-body);  font-weight: 300;  letter-spacing: 0.02em; text-transform: uppercase; }
+.hero-reference__title { display: flex; flex-direction: column; margin: 0; font-family: var(--heavu-body); font-weight: 500; letter-spacing: 0.02em; text-transform: uppercase; text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.4); }
 
 .hero-reference__title em {
   font-weight: 300;
