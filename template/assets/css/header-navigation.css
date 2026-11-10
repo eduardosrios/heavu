@@ -117,7 +117,7 @@
   box-sizing: border-box;
   height: 56px;
   padding: 0 0 0 21px;
-  border: 2px solid #eeee00;
+  border: 1px solid #fff;
 }
 
 .hero-reference__secondary-actions .hero-reference__quote-icon {
