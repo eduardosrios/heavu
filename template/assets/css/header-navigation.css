@@ -10,7 +10,7 @@
 
 .hero-reference__brand-rule {
   width: var(--hero-brand-rule-width);
-  border-top: 5.5px solid #fff;
+  border-top: 5.5px solid #eeee00;
 }
 
 .hero-reference__brand .hero-reference__brand-text {
@@ -54,7 +54,7 @@
 }
 
 .hero-reference__utility {
-  background: #fff;
+  background: #eeee00;
   color: #000;
   display: flex;
   align-items: center;
@@ -116,7 +116,7 @@
   box-sizing: border-box;
   height: 56px;
   padding: 0 0 0 15px;
-  border: 2px solid #fff;
+  border: 2px solid #eeee00;
 }
 
 .hero-reference__secondary-actions a:last-child > i {
@@ -125,7 +125,7 @@
   place-items: center;
   width: 52px;
   flex: 0 0 52px;
-  background: #fff;
+  background: #eeee00;
   color: #151617;
 }
 
