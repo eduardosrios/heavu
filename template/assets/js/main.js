@@ -726,9 +726,12 @@
         if (document.hidden) { return; }
         timer = setInterval(function () {
           slides.forEach(function (slide) { slide.classList.remove("is-previous"); });
-          ready[current].classList.replace("is-active", "is-previous");
+          const outgoing = ready[current];
+          outgoing.classList.replace("is-active", "is-previous");
           current = (current + 1) % ready.length;
           ready[current].classList.add("is-active");
+          // Reset the outgoing layer before it becomes incoming again in a two-slide loop.
+          setTimeout(function () { outgoing.classList.remove("is-previous"); }, 1400);
         }, 3000);
       }
       document.addEventListener("visibilitychange", startSlideshow);
