@@ -471,6 +471,44 @@
     });
   }
 
+  function initPanelPathText() {
+    document.querySelectorAll(".body-section-126b").forEach(function (section) {
+      const content = section.querySelector(".section-content");
+      const panel = content.querySelector("article");
+      const svg = content.querySelector(".body-section-126b__path-text");
+      if (!svg) { return; }
+      const path = svg.querySelector("path");
+      const text = svg.querySelector("textPath");
+
+      function positionPath() {
+        const card = panel.getBoundingClientRect();
+        const origin = content.getBoundingClientRect();
+        const fontSize = parseFloat(getComputedStyle(svg).fontSize);
+        const padding = fontSize;
+        const inset = fontSize * .3;
+        const width = card.width + padding * 2;
+        const height = card.height + padding * 2;
+        svg.style.left = (card.left - origin.left - padding) + "px";
+        svg.style.top = (card.top - origin.top - padding) + "px";
+        svg.setAttribute("width", width);
+        svg.setAttribute("height", height);
+        svg.setAttribute("viewBox", "0 0 " + width + " " + height);
+        path.setAttribute("d", "M " + (padding + 16) + " " + (padding + inset) +
+          " H " + (padding + card.width - inset) +
+          " V " + (padding + card.height - inset) +
+          " H " + (padding + 16));
+        text.setAttribute("textLength", path.getTotalLength());
+        svg.classList.add("is-positioned");
+      }
+
+      const observer = new ResizeObserver(positionPath);
+      observer.observe(content);
+      observer.observe(panel);
+      document.fonts.ready.then(positionPath);
+      positionPath();
+    });
+  }
+
   function initCapabilityHoverIcons() {
     const cards = Array.from(document.querySelectorAll(".body-section-114b article"));
     if (!cards.length) {
@@ -749,6 +787,7 @@
     positionHeroTitle();
   }
 
+  initPanelPathText();
   initCapabilityHoverIcons();
   initCareerSlideshows();
   initPartnerCarousel();

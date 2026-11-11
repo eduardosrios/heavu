@@ -6560,6 +6560,20 @@ body .body-section-123__hero {
 @media (max-width: 800px) { .body-section-125 { grid-template-columns: 1fr; height: auto; padding: 55px 8%; }.body-section-125__intro h2 {  }.body-section-125__coil { display: none; }.body-section-125__stats { gap: 45px; padding: 65px 0; }.body-section-125__stats strong {  } }
 
 .body-section-126 { position: relative; box-sizing: border-box; overflow: hidden; background: #fbf8f7; color: #1d1b1b; font-family: var(--heavu-body); }
+body .body-section-126b article { z-index: 2; }
+.body-section-126b__path-text {
+  position: absolute;
+  z-index: 1;
+  overflow: visible;
+  visibility: hidden;
+  fill: #eeee00;
+  font-family: var(--heavu-body);
+  font-size: clamp(24px, 3.7vw, 56px);
+  font-weight: 700;
+  pointer-events: none;
+}
+.body-section-126b__path-text.is-positioned { visibility: visible; }
+.body-section-126b__path-text text { font: inherit; }
 .body-section-126__media { --reference-unit: calc(var(--section-width) / 1436); }
 body .body-section-126__media a { min-height: calc(77 * var(--reference-unit)); }
 .body-section-126 > .section-container > .section-row > .section-column > .section-content { height: 1077px; }.body-section-126__iso { position: absolute; top: 140px; right: -58px; color: #38454c; font-size: 46rem; font-weight: 900; letter-spacing: 0.02em; line-height: .72; }.body-section-126__video { position: absolute; top: 115px; left: 3.3%; width: 57.3%; height: 770px; overflow: hidden; border-radius: 0; }.body-section-126__video img { width: 100%; height: 100%; object-fit: cover; filter: brightness(.7); }.body-section-126__video span { position: absolute; top: 50%; left: 50%; display: grid; width: 154px; height: 154px; place-items: center; border-radius: 50%; background: #fff; color: #e51d29;  transform: translate(-50%, -50%); }.body-section-126__video span i { margin-left: 8px; }.body-section-126 article { position: absolute; z-index: 1; top: 244px; left: 41.7%; box-sizing: border-box; width: 38.8%; min-height: 511px; padding: 39px 57px; border-top: 5px solid #e8212c; border-radius: 0; background: #fff; }.body-section-126__brand, .body-section-126__clients { margin: 0 0 37px;  text-transform: uppercase; }.body-section-126__brand::before, .body-section-126__clients::before { margin-right: 12px; color: #e8212c; content: '↔'; }.body-section-126 h2 { margin: 0 0 70px;  font-weight: 400;  }.body-section-126 article > p:not(.body-section-126__brand) { margin: 0 0 21px; color: #666;   }.body-section-126__clients { position: absolute; bottom: 73px; left: 14.3%; margin: 0; }
