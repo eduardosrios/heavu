@@ -369,7 +369,14 @@ body .body-section-134__grid article { height: 100%; }
 body .body-section-134__grid h3 { min-height: 86.4px; }
 body .body-section-134__grid img { margin-top: auto; }
 @media (min-width: 1001px) {
-  body .body-section-140b .body-section-140__media { right: -8vw; }
+  body :is(.body-section-140b, .body-section-140c) .body-section-140__media { right: -8vw; }
+  body .body-section-140c { --assurance-media-offset: 8vw; }
+}
+body .body-section-140c .body-section-140__media > .body-section-140__cta {
+  top: 50%;
+  right: calc(var(--assurance-media-offset, 0px) + max(12px, (100vw - var(--section-width)) / 2 + 12px));
+  left: auto;
+  transform: translateY(-50%);
 }
 /* 135: match Bootstrap g-4 spacing inside the production CTA. */
 body .body-section-135__cta {
