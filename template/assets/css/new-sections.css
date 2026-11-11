@@ -941,7 +941,7 @@ body .body-section-141__mission span { position: relative; font-family: var(--he
   body .body-section-141__metrics p {  }
   body .body-section-141__mission span {  }
 }
-.new-body-section.body-section-140 { --section-unit: calc(var(--section-width) / 1077); background: linear-gradient(90deg, #111313 0%, #111313 28%, #11131366 53%, transparent 78%), url("../images/factory-floor.webp") center / cover no-repeat; color: #fff; }
+.new-body-section.body-section-140 { --section-unit: calc(var(--section-width) / 1077); background: #111313; color: #fff; }
 .new-body-section.body-section-140 > .section-container > .section-row > .section-column > .section-content { height: calc(967 * var(--section-unit)); }
 .body-section-140 > .reference-controls { top: 8px; transform: none; }
 .body-section-140__benefits { position: absolute; top: calc(243 * var(--section-unit)); left: calc(60 * var(--section-unit)); width: calc(244 * var(--section-unit)); margin: 0; padding: 0 0 calc(38 * var(--section-unit)); list-style: none; border-bottom: calc(1 * var(--section-unit)) solid #1768e570; }
@@ -957,6 +957,12 @@ body .body-section-140__benefits span { font-family: var(--heavu-body) !importan
 .body-section-140__cta svg { display: block; width: 100%; height: 100%; }
 .body-section-140__cta text, .body-section-140__cta textPath { fill: #fff; font-family: var(--heavu-body); font-size: 15px; font-weight: 600; letter-spacing: 5px; }
 .body-section-140__cta-arrow { fill: none; stroke: #1768e5; stroke-width: 1.5; }
+.body-section-140__media { position: absolute; z-index: 2; top: calc(95 * var(--section-unit)); right: 0; width: 50vw; height: calc(540 * var(--section-unit)); background: url("../images/factory-floor.webp") 75% center / cover no-repeat; }
+.body-section-140__media > .body-section-140__cta { position: absolute; top: 50%; right: auto; left: 0; margin: 0; transform: translate(-50%, -50%); }
+@media (max-width: 1000px) {
+  .body-section-140__media { position: relative; top: auto; right: auto; width: 100%; height: min(65vw, 320px); }
+  .body-section-140__media > .body-section-140__cta { top: 0; right: auto; left: 50%; transform: translate(-50%, -50%); }
+}
 @media (max-width: 700px) {
   .new-body-section.body-section-140 { --section-unit: 1px; background-position: 58% center; }
 .new-body-section.body-section-140 > .section-container > .section-row > .section-column > .section-content { height: 760px; }
