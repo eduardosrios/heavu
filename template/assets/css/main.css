@@ -6283,10 +6283,17 @@ body .body-section-76__partner-grid > .body-section-76__carousel { display: grid
 .body-section-114 { box-sizing: border-box; overflow: hidden; background: #fff; color: #151515; font-family: var(--heavu-body); }
 body .body-section-114b article > img {
   width: 100%;
+  box-sizing: border-box;
+  border-bottom: 10px solid #eeee00;
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
 body .body-section-114b .layout-column:nth-child(even) article > img {
+  border-top: 10px solid #eeee00;
+  border-bottom: 0;
   clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+body .body-section-114b .body-section-114__grid:has(article:hover) article:not(:hover) > img {
+  border-color: transparent;
 }
 body .body-section-114b article {
   --capability-shift: -24px;
