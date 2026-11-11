@@ -6418,7 +6418,7 @@ body .body-section-118__rail article > img {
   right: 0;
   left: 0;
   height: 10px;
-  background: #fff;
+  background: #eeee00;
 }
 .body-section-118__rail article::after {
   content: "";
@@ -6463,10 +6463,12 @@ body .body-section-118 .body-section-118__card-content p {
   text-decoration: none;
   text-transform: none;
 }
-.body-section-118__feature .body-section-118__card-button {
-  border-color: #263136;
-  background: #263136;
+body .body-section-118 .body-section-118__feature .body-section-118__card-button {
+  border-color: #eeee00;
+  background: #eeee00;
+  color: #111;
 }
+body .body-section-118 header a { background: #eeee00; }
 .body-section-118 .body-section-118__card-button i {
   display: grid;
   width: 46px;
