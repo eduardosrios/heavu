@@ -336,7 +336,8 @@ body main > section.body-section-151.layout-section .body-section-151__result { 
 }
 /* 76: keep the company carousel and a full-width process band. */
 body .body-section-76__partners { padding-top: .5rem; margin-bottom: clamp(48px, 5.65vw, 86px); }
-body .body-section-76 > .body-section-76__how { width: 100%; max-width: none; margin: 0; }
+body .body-section-76 > .body-section-76__how { width: 100%; max-width: none; min-height: 0; margin: 0; padding-bottom: clamp(48px, 5.65vw, 86px); }
+body .body-section-76 > .body-section-76__how h2 { margin-block: 0; }
 @media (max-width: 991.98px) {
   body .body-section-76 > .section-container > .section-row > .section-column > .section-content { padding-left: 0; }
   body .body-section-76__partner-head { display: block; padding: 48px 0 68px; }
