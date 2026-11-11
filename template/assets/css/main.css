@@ -6512,7 +6512,7 @@ body .body-section-123__intro {
   position: relative;
 }
 body .body-section-123__intro h2 {
-  font-size: calc(var(--type-h2) + 8px);
+  font-size: calc(var(--type-h2) + 24px);
   line-height: 1.28;
 }
 body .body-section-123__intro h2 span {
