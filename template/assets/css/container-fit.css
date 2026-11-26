@@ -1,4 +1,8 @@
 /* Desktop content follows Bootstrap's container bounds. Keep vendor row gutters. */
+@media (max-width: 991.98px) {
+  .body-section-118__rail { flex-wrap: wrap !important; }
+  body .body-section-118 header { height: auto; padding: 48px 24px 24px; }
+}
 @media (min-width: 992px) {
   body main > section.layout-section:is(.body-section-26, .body-section-29, .body-section-53, .body-section-62, .body-section-74, .body-section-76, .body-section-78, .body-section-82, .body-section-83, .body-section-91, .body-section-95, .body-section-98, .body-section-100, .body-section-101, .body-section-103, .body-section-106, .body-section-108, .body-section-111, .body-section-112, .body-section-114, .body-section-120, .body-section-121, .body-section-123, .body-section-126, .body-section-131, .body-section-134, .body-section-135, .body-section-136, .body-section-137) > .section-container > .section-row > .section-column > .section-content {
     width: auto;
@@ -419,9 +423,9 @@ body .body-section-135__cta {
 body .body-section-135__cta > .layout-column:last-child { display: flex; justify-content: flex-end; }
 body .body-section-135__cta a { width: auto; height: auto; min-height: 44px; padding: .75rem 1rem; }
 @media (min-width: 1200px) {
-  body .body-section-135__cta > .layout-column:first-child { width: 53%; }
+  body .body-section-135__cta > .layout-column:first-child { flex: 1; width: auto; min-width: 0; }
   body .body-section-135__cta > .layout-column:nth-child(2) { width: 31%; }
-  body .body-section-135__cta > .layout-column:last-child { width: 16%; }
+  body .body-section-135__cta > .layout-column:last-child { flex: 0 0 auto; width: auto; }
 }
 @media (min-width: 992px) and (max-width: 1199px) {
   body .body-section-135__cta > .layout-column:nth-child(-n+2) { width: 50%; }

@@ -1,0 +1,315 @@
+/* Portable action buttons: copy the complete button, including its variant class. */
+button.template-button {
+  --button-background: transparent;
+  --button-color: #fff;
+  --button-border: #fff;
+  --button-icon-background: #fff;
+  --button-icon-color: #111;
+  --button-height: 56px;
+  --button-icon-width: 52px;
+  --button-gap: 21px;
+  --button-padding: 0 0 0 21px;
+  --button-font-size: 16px;
+  --button-font-weight: 500;
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: var(--button-gap) !important;
+  height: var(--button-height) !important;
+  min-height: var(--button-height) !important;
+  padding: var(--button-padding) !important;
+  border: 1px solid var(--button-border) !important;
+  border-radius: 0 !important;
+  background: var(--button-background) !important;
+  color: var(--button-color) !important;
+  font-family: var(--heavu-body, Manrope, sans-serif) !important;
+  font-size: var(--button-font-size) !important;
+  font-weight: var(--button-font-weight) !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  text-transform: none !important;
+  white-space: nowrap !important;
+  appearance: none;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background-color 300ms ease, color 300ms ease, border-color 300ms ease;
+}
+
+button.template-button > .template-button__icon {
+  box-sizing: border-box !important;
+  display: grid !important;
+  align-self: stretch !important;
+  flex: 0 0 var(--button-icon-width) !important;
+  width: var(--button-icon-width) !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  place-items: center !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: var(--button-icon-background) !important;
+  color: var(--button-icon-color) !important;
+  font-size: 20px !important;
+  line-height: 1 !important;
+}
+
+button.template-button > .template-button__icon > img {
+  display: block !important;
+  width: 24px !important;
+  height: 24px !important;
+  object-fit: contain !important;
+  filter: none !important;
+}
+
+button.template-button.template-button--departments {
+  --button-padding: 0 12px 0 15px;
+  --button-height: 56px;
+  background: #fff !important;
+  color: #111 !important;
+  gap: 12px !important;
+  padding-left: 15px !important;
+  padding-right: 12px !important;
+  height: 56px !important;
+  font-weight: 500 !important;
+  border: 0 !important;
+}
+
+button.template-button.template-button--quote {
+  --button-color: #111;
+  --button-border: #111;
+  --button-icon-background: #111;
+  --button-icon-color: #fff;
+}
+
+button.template-button--quote > .template-button__icon > img {
+  filter: invert(1) !important;
+}
+
+button.template-button.template-button--quote-inverted {
+  filter: invert(1);
+}
+
+button.template-button.template-button--wholesale {
+  --button-height: 32px;
+  --button-icon-width: 50px;
+  --button-icon-background: transparent;
+  --button-gap: 12px;
+  --button-padding: 0;
+  border: 0 !important;
+}
+
+button.template-button--wholesale > .template-button__icon {
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+
+button.template-button--wholesale > .template-button__icon > img {
+  width: 50px !important;
+  height: 50px !important;
+  filter: none !important;
+}
+
+.template-button__rotating-label {
+  display: grid;
+  align-items: center;
+  text-align: left;
+}
+
+.template-button__rotating-label > span {
+  grid-area: 1 / 1;
+  animation: template-button-label-cycle 4s ease-in-out infinite;
+}
+
+.template-button__rotating-label > span + span {
+  animation-delay: -2s;
+}
+
+@keyframes template-button-label-cycle {
+  0%, 40%, 100% { opacity: 1; transform: translateY(0); }
+  50% { opacity: 0; transform: translateY(-8px); }
+  51%, 90% { opacity: 0; transform: translateY(8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @keyframes template-button-label-cycle {
+    0%, 40%, 100% { opacity: 1; }
+    50%, 90% { opacity: 0; }
+  }
+}
+
+button.template-button.template-button--yellow,
+button.template-button.template-button--departments {
+  --button-background: #eeee00;
+  --button-color: #000;
+  --button-border: #eeee00;
+  --button-icon-width: 32px;
+  --button-font-weight: 600;
+}
+
+button.template-button.template-button--yellow {
+  --button-padding: 0 16px 0 24px;
+  --button-gap: 28px;
+}
+
+button.template-button--yellow > .template-button__icon,
+button.template-button--departments > .template-button__icon {
+  align-self: center !important;
+  height: 32px !important;
+  font-size: 18px !important;
+}
+
+button.template-button.template-button--shop {
+  --button-background: rgba(0, 0, 0, .1);
+  --button-icon-background: transparent;
+  --button-icon-color: #fff;
+  --button-gap: 28px;
+  --button-padding: 0 0 0 24px;
+  --button-font-weight: 600;
+}
+
+button.template-button--shop > .template-button__icon {
+  border-left: 1px solid #fff !important;
+}
+
+button.template-button:focus-visible {
+  outline: 2px solid #eeee00;
+  outline-offset: 3px;
+}
+
+button.template-button.template-button--cart {
+  --button-background: #111;
+  --button-color: #fff;
+  --button-border: #111;
+  --button-padding: 0;
+  --button-gap: 0;
+  position: relative;
+  flex: 0 0 56px;
+  width: 56px;
+  justify-content: center !important;
+  background: none !important;
+  background-image: url("https://cdn-icons-png.flaticon.com/512/17119/17119883.png") !important;
+  background-size: cover !important;
+  border-radius: 0 !important;
+  border: 0 !important;
+  overflow: visible;
+}
+
+button.template-button--cart > img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  filter: invert(1);
+}
+
+.template-button__cart-count {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  display: grid;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 4px;
+  place-items: center;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background: #fff;
+  color: #111;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+button.template-button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+/* Standard hero-sized actions. Variants travel with the button when copied. */
+button.template-button.template-button--action {
+  --button-height: 56px;
+  --button-gap: 24px;
+  --button-padding: 0 24px;
+  --button-font-size: 16px;
+  --button-font-weight: 600;
+  --button-icon-width: 32px;
+  flex-shrink: 0;
+  width: max-content !important;
+  min-width: max-content;
+  max-width: 100%;
+  justify-content: center !important;
+}
+
+button.template-button.template-button--block {
+  width: 100% !important;
+}
+
+button.template-button.template-button--own-row {
+  display: flex !important;
+}
+
+button.template-button.template-button--accent {
+  --button-background: #eeee00;
+  --button-color: #111;
+  --button-border: #eeee00;
+}
+
+button.template-button.template-button--dark {
+  --button-background: #111;
+  --button-color: #fff;
+  --button-border: #111;
+}
+
+button.template-button.template-button--light {
+  --button-background: #fff;
+  --button-color: #111;
+  --button-border: #fff;
+  --button-icon-background: #111;
+  --button-icon-color: #fff;
+}
+
+button.template-button.template-button--outline-dark {
+  --button-background: transparent;
+  --button-color: #111;
+  --button-border: #111;
+}
+
+button.template-button.template-button--outline-light {
+  --button-background: transparent;
+  --button-color: #fff;
+  --button-border: #fff;
+}
+
+button.template-button.template-button--text-light {
+  --button-background: transparent;
+  --button-color: #fff;
+  --button-border: transparent;
+}
+
+button.template-button.template-button--icon-tile {
+  --button-padding: 0 16px 0 24px;
+  justify-content: space-between !important;
+}
+
+button.template-button--action > .template-button__icon {
+  align-self: center !important;
+  height: 32px !important;
+  font-size: 18px !important;
+}
+
+button.template-button--action > .template-button__arrow {
+  display: grid;
+  flex: 0 0 auto;
+  margin: 0;
+  place-items: center;
+  background: transparent;
+  color: inherit;
+  font-size: 18px !important;
+  line-height: 1;
+}
+
+button.template-button--action:hover {
+  filter: brightness(.94);
+}
