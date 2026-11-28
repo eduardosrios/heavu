@@ -6394,12 +6394,24 @@ body .body-section-118__rail article > img {
   inset: 0;
 }
 @media (min-width: 1200px) {
-  /* Preserve the header overlap while the card row sizes the section. */
+  /* Equal tracks keep the background split at the cards' actual midpoint. */
+  body .body-section-118.layout-section > .section-container > .section-row > .section-column > .section-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: calc(381.5 * var(--reference-unit)) 1fr 1fr;
+  }
+  body .body-section-118 header {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    height: auto;
+  }
   body .body-section-118 .body-section-118__rail {
+    grid-column: 1;
+    grid-row: 2 / 4;
     position: relative;
     top: auto;
     width: calc(100% + 24px - 60 * var(--reference-unit));
-    margin-top: calc(-260 * var(--reference-unit));
+    margin-top: calc(-1 * var(--bs-gutter-y, 1.5rem));
   }
   body .body-section-118__rail article {
     min-height: calc(377 * var(--reference-unit));
