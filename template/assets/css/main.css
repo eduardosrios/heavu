@@ -5891,6 +5891,21 @@ body :where(.fa, .fas, .far, .fab, .fal, .fat, .fad, .fass, .fasr, .fasl, .fast,
 .body-section-53 li { padding: 20px 0; border-bottom: 1px solid #e5e5e5; color: #181818;  }
 .body-section-53 a { display: block; margin: 0 -46px; padding: 21px; border-top: 1px solid #ededed; color: #181818; font-family: var(--heavu-body);  text-align: center; text-decoration: none; }
 .body-section-53 a i { margin-left: 12px; color: #ff2a31; font-size: .8rem; }
+body .body-section-53 article { position: relative; padding-bottom: 84px; }
+body .body-section-53 button.body-section-53__more {
+  --button-height: 60px;
+  --button-padding: 0 12px 0 24px;
+  --button-icon-width: 36px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100% !important;
+  max-width: none;
+  margin: 0;
+  border: 0 !important;
+}
+body .body-section-53 button.body-section-53__more > .template-button__icon { height: 36px !important; }
 
 .body-section-54 { padding: 0 0 20px; background: #fbfaf8; color: #272727; }
 .body-section-54__intro { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: 45px; width: min(100% - 100px, 1370px); margin: 0 auto 29px; }
