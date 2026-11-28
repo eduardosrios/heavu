@@ -6523,6 +6523,14 @@ body .body-section-118 header a { background: #eeee00; }
 body .body-section-123__intro {
   position: relative;
 }
+body .body-section-123__intro > .layout-column + .layout-column > div {
+  padding-bottom: 56px;
+}
+body .body-section-123__read-more {
+  position: absolute;
+  bottom: -28px;
+  z-index: 3;
+}
 body .body-section-123__intro h2 {
   font-size: calc(var(--type-h2) + 24px);
   line-height: 1.28;
