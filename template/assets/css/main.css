@@ -5891,7 +5891,27 @@ body :where(.fa, .fas, .far, .fab, .fal, .fat, .fad, .fass, .fasr, .fasl, .fast,
 .body-section-53 li { padding: 20px 0; border-bottom: 1px solid #e5e5e5; color: #181818;  }
 .body-section-53 a { display: block; margin: 0 -46px; padding: 21px; border-top: 1px solid #ededed; color: #181818; font-family: var(--heavu-body);  text-align: center; text-decoration: none; }
 .body-section-53 a i { margin-left: 12px; color: #ff2a31; font-size: .8rem; }
-body .body-section-53 article { position: relative; padding-bottom: 84px; }
+body .body-section-53 article {
+  position: relative;
+  padding: 24px 24px 84px;
+}
+body .body-section-53 article h2 {
+  min-height: calc(2 * 1.4em + 25px);
+  margin: 0;
+  padding-bottom: 24px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+body .body-section-53 article li {
+  padding: 16px 0;
+  line-height: 1.5;
+}
+body .body-section-53 article li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
 body .body-section-53 button.body-section-53__more {
   --button-height: 60px;
   --button-padding: 0 12px 0 24px;
