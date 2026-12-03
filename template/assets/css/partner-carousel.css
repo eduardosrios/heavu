@@ -1,0 +1,104 @@
+/* Section 76: neighboring cards share the current photo/detail position. */
+body .body-section-76 .body-section-76__partner-motion {
+    display: block;
+    height: var(--partner-height);
+    min-height: 0;
+    overflow: hidden;
+}
+body .body-section-76__partner-motion > .body-section-76__partner-track {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    transform: translateX(-25%);
+}
+body .body-section-76__partner-track > .body-section-76__brand {
+    position: relative;
+    flex: 0 0 auto;
+    width: 25%;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+body .body-section-76__partner-track > .body-section-76__brand.is-current {
+    width: 50%;
+}
+body .body-section-76__brand > .body-section-76__brand-photo,
+body .body-section-76__brand > .body-section-76__brand-details {
+    position: absolute;
+    top: 0;
+    width: var(--partner-column);
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+}
+body .body-section-76__brand > .body-section-76__brand-photo {
+    left: 0;
+    border: 0;
+    padding: 0;
+}
+body .body-section-76__brand > .body-section-76__brand-details {
+    right: 0;
+    box-sizing: border-box;
+    padding: 24px;
+}
+body .body-section-76__brand-details > .column-content {
+    display: flow-root;
+}
+body .body-section-76__brand > .body-section-76__brand-compact {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+body .body-section-76__brand-compact > .column-content {
+    height: 100%;
+}
+body .body-section-76__brand.is-current > .body-section-76__brand-photo,
+body .body-section-76__brand.is-current > .body-section-76__brand-details {
+    opacity: 1;
+}
+body .body-section-76__brand.is-current > .body-section-76__brand-compact {
+    opacity: 0;
+    pointer-events: none;
+}
+@media (max-width: 991.98px) {
+    body .body-section-76__partner-motion > .body-section-76__partner-track {
+        transform: translateX(-100%);
+    }
+    body .body-section-76__partner-track > .body-section-76__brand,
+    body .body-section-76__partner-track > .body-section-76__brand.is-current {
+        width: 100%;
+    }
+    body .body-section-76__brand > .body-section-76__brand-photo {
+        width: 100%;
+        height: var(--partner-photo-height);
+    }
+    body .body-section-76__brand > .body-section-76__brand-details {
+        top: var(--partner-photo-height);
+        width: 100%;
+        height: var(--partner-detail-height);
+    }
+    body .body-section-76__brand > .body-section-76__brand-compact {
+        display: none;
+    }
+    body .body-section-76__brand > .body-section-76__brand-previews {
+        position: absolute;
+        top: calc(var(--partner-photo-height) + var(--partner-detail-height));
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        height: 180px;
+        margin: 0;
+    }
+    body .body-section-76__brand-previews > .column-shell > .column-content {
+        display: block;
+        height: 100%;
+    }
+}
