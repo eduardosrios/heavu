@@ -1,0 +1,54 @@
+/* Careers: a clear reading hierarchy beside the existing image sliders. */
+body .body-section-82 .body-section-82__copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 24px;
+    min-height: calc(1168 * var(--reference-unit, 1px));
+    padding: 64px 48px 64px 0;
+}
+
+body .body-section-82 .body-section-82__title {
+    position: static;
+    max-width: 12ch;
+    margin: 0;
+    font-size: clamp(36px, 3.65vw, 56px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -.025em;
+    text-wrap: balance;
+}
+
+body .body-section-82 .body-section-82__copy .body-section-82__lead {
+    max-width: 34ch;
+    margin: 0;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0;
+}
+
+body .body-section-82 .body-section-82__copy .body-section-82__description {
+    max-width: 46ch;
+    margin: 0;
+    color: #ddd;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.7;
+    letter-spacing: 0;
+}
+
+@media (max-width: 991.98px) {
+    body .body-section-82 .body-section-82__copy {
+        min-height: 0;
+        padding: 56px 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    body .body-section-82 .body-section-82__copy .body-section-82__lead {
+        font-size: 20px;
+    }
+}
