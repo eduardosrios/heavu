@@ -1,0 +1,39 @@
+.body-section-100__carousel {
+    --visible-logos: 6;
+    overflow: hidden;
+}
+
+.body-section-100__logo-track {
+    display: flex;
+    width: 100%;
+    animation: technology-logos-scroll 24s linear infinite;
+    will-change: transform;
+}
+
+.body-section-100__logo {
+    display: grid;
+    flex: 0 0 calc(100% / var(--visible-logos));
+    height: 80px;
+    place-items: center;
+}
+
+.body-section-100__logo img {
+    display: block;
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    filter: grayscale(1);
+    opacity: .2;
+}
+
+@keyframes technology-logos-scroll {
+    to { transform: translateX(calc(-100% * 8 / var(--visible-logos))); }
+}
+
+@media (max-width: 767.98px) {
+    .body-section-100__carousel { --visible-logos: 3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .body-section-100__logo-track { animation-duration: 48s; }
+}
