@@ -1,4 +1,18 @@
 /* Section 76: neighboring cards share the current photo/detail position. */
+body .body-section-76 .body-section-76__partner-grid {
+    --partner-icon-size: 56px;
+}
+body .body-section-76 .body-section-76__partner-icon {
+    position: static;
+    inset: auto;
+    display: block;
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+}
+body .body-section-76 .body-section-76__testimonial-link > .body-section-76__partner-icon {
+    filter: invert(1);
+}
 body .body-section-76 .body-section-76__partner-motion {
     display: block;
     height: var(--partner-height);
