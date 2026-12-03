@@ -1,0 +1,307 @@
+/* Original Barber 159yb styles, isolated from other Industrial sections. */
+#craft-section-159yb > .reference-controls {
+    inset: calc(50% - 63px) 16px auto auto !important;
+    transform: none !important;
+}
+@media (max-width: 650px) {
+    #craft-section-159yb > .reference-controls {
+        inset: auto auto 430px 16px !important;
+    }
+}
+#craft-section-159yb { --type-line-h2: 1.2; --type-h6: 20px; --font-body: Manrope,sans-serif; --section-unit: calc(1320px / 1399); --type-h1: 64px; --card-grid-height: calc(416 * calc(1320px / 1399) + 48px); --heavu-display: "Manrope", sans-serif; --type-lead: 22px; --barbwoo-muted: #DDD; --heavu-blue: #DDD; --barbwoo-ink: #111111; --type-h4: 32px; --barbwoo-yellow: #DDD; --heavu-ink: #111111; --heavu-body: "Manrope", sans-serif; --barbwoo-accent: #DDD; --type-line-h3: 1.3; --heavu-orange: #DDD; --font-heading: Manrope,sans-serif; --heavu-white: #FFFFFF; --barbwoo-orange: #DDD; --barbwoo-deep: #0C0C0C; --type-h5: 24px; --type-body: 16px; --section-width: 1320px; --barbwoo-paper: #FFFFFF; --barbwoo-green: #DDD; --type-line-body: 1.8; --type-hero: 80px; --heavu-paper: #FFFFFF; --type-line-h1: 1.1; --reference-control-columns: 3; --type-h3: 40px; --barbwoo-gold: #DDD; --type-h2: 48px; font-family: Manrope, sans-serif; font-size: 16px; line-height: 1.8; }
+@layer button-sizing {
+:is(button, input[type="button"], input[type="submit"], input[type="reset"], [role="button"], a[class*="button"], a[class*="btn"], a[class*="cta"], a.barbwoo-hit-target:not([href^="mailto:"]):not([href^="tel:"]), a.repair-learn, #team-carousel a[href="#appointment-form"], #pricing-deals a[href="#pricing-deals"], #pricing-deals-94b a[href="#pricing-deals-94b"], :is(#working-hours, #working-hours-76b) a[href="#appointment-form"], .diniz-profile__cta a, a[href="#groom-section-101"], .reference-controls a, .barbwoo-reference-controls a):is(#craft-section-159yb, #craft-section-159yb *) { min-height: 60px !important; }
+button:is(#craft-section-159yb, #craft-section-159yb *) { min-width: 60px !important; }
+:is(.reference-controls, .barbwoo-reference-controls):is(#craft-section-159yb, #craft-section-159yb *) { width: max-content !important; height: auto !important; grid-template-columns: repeat(var(--reference-control-columns, 2), 60px) !important; grid-template-rows: none !important; grid-auto-rows: minmax(60px, auto) !important; }
+:is(.reference-controls, .barbwoo-reference-controls) :is(a, button, .reference-control--group, .reference-controls__group, .barbwoo-reference-controls__group):is(#craft-section-159yb, #craft-section-159yb *) { width: 60px !important; min-width: 60px !important; height: 60px !important; min-height: 60px !important; }
+#craft-section-159yb:is(#craft-section-159yb, #craft-section-159yb *) { --reference-control-columns: 3; }
+}
+*:is(#craft-section-159yb, #craft-section-159yb *) { box-sizing: border-box; }
+.h4:is(#craft-section-159yb, #craft-section-159yb *),
+h2:is(#craft-section-159yb, #craft-section-159yb *),
+h3:is(#craft-section-159yb, #craft-section-159yb *) { margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; color: var(--bs-heading-color); }
+h2:is(#craft-section-159yb, #craft-section-159yb *) { font-size: calc(1.325rem + 0.9vw); }
+@media (min-width: 1200px) {
+h2:is(#craft-section-159yb, #craft-section-159yb *) { font-size: 2rem; }
+}
+h3:is(#craft-section-159yb, #craft-section-159yb *) { font-size: calc(1.3rem + 0.6vw); }
+@media (min-width: 1200px) {
+h3:is(#craft-section-159yb, #craft-section-159yb *) { font-size: 1.75rem; }
+}
+.h4:is(#craft-section-159yb, #craft-section-159yb *) { font-size: calc(1.275rem + 0.3vw); }
+@media (min-width: 1200px) {
+.h4:is(#craft-section-159yb, #craft-section-159yb *) { font-size: 1.5rem; }
+}
+p:is(#craft-section-159yb, #craft-section-159yb *) { margin-top: 0px; margin-bottom: 1rem; }
+a:is(#craft-section-159yb, #craft-section-159yb *) { color: rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1)); text-decoration: underline; }
+a:hover:is(#craft-section-159yb, #craft-section-159yb *) { --bs-link-color-rgb: var(--bs-link-hover-color-rgb); }
+img:is(#craft-section-159yb, #craft-section-159yb *) { vertical-align: middle; }
+button:is(#craft-section-159yb, #craft-section-159yb *) { border-radius: 0px; }
+button:is(#craft-section-159yb, #craft-section-159yb *) { margin: 0px; font-family: inherit; font-size: inherit; line-height: inherit; }
+button:is(#craft-section-159yb, #craft-section-159yb *) { text-transform: none; }
+[type="button"]:is(#craft-section-159yb, #craft-section-159yb *),
+button:is(#craft-section-159yb, #craft-section-159yb *) { appearance: button; }
+[type="button"]:not(:disabled):is(#craft-section-159yb, #craft-section-159yb *),
+button:not(:disabled):is(#craft-section-159yb, #craft-section-159yb *) { cursor: pointer; }
+.lead:is(#craft-section-159yb, #craft-section-159yb *) { font-size: 1.25rem; font-weight: 300; }
+.container:is(#craft-section-159yb, #craft-section-159yb *) { --bs-gutter-x: 1.5rem; --bs-gutter-y: 0; width: 100%; padding-right: calc(var(--bs-gutter-x) * .5); padding-left: calc(var(--bs-gutter-x) * .5); margin-right: auto; margin-left: auto; }
+@media (min-width: 576px) {
+.container:is(#craft-section-159yb, #craft-section-159yb *) { max-width: 540px; }
+}
+@media (min-width: 768px) {
+.container:is(#craft-section-159yb, #craft-section-159yb *) { max-width: 720px; }
+}
+@media (min-width: 992px) {
+.container:is(#craft-section-159yb, #craft-section-159yb *) { max-width: 960px; }
+}
+@media (min-width: 1200px) {
+.container:is(#craft-section-159yb, #craft-section-159yb *) { max-width: 1140px; }
+}
+@media (min-width: 1400px) {
+.container:is(#craft-section-159yb, #craft-section-159yb *) { max-width: 1320px; }
+}
+.row:is(#craft-section-159yb, #craft-section-159yb *) { --bs-gutter-x: 1.5rem; --bs-gutter-y: 0; display: flex; flex-wrap: wrap; margin-top: calc(-1 * var(--bs-gutter-y)); margin-right: calc(-.5 * var(--bs-gutter-x)); margin-left: calc(-.5 * var(--bs-gutter-x)); }
+.row > *:is(#craft-section-159yb, #craft-section-159yb *) { flex-shrink: 0; width: 100%; max-width: 100%; padding-right: calc(var(--bs-gutter-x) * .5); padding-left: calc(var(--bs-gutter-x) * .5); margin-top: var(--bs-gutter-y); }
+.col:is(#craft-section-159yb, #craft-section-159yb *) { flex: 1 0 0px; }
+.col-auto:is(#craft-section-159yb, #craft-section-159yb *) { flex: 0 0 auto; width: auto; }
+.col-6:is(#craft-section-159yb, #craft-section-159yb *) { flex: 0 0 auto; width: 50%; }
+.col-12:is(#craft-section-159yb, #craft-section-159yb *) { flex: 0 0 auto; width: 100%; }
+.g-4:is(#craft-section-159yb, #craft-section-159yb *) { --bs-gutter-x: 1.5rem; }
+.g-4:is(#craft-section-159yb, #craft-section-159yb *) { --bs-gutter-y: 1.5rem; }
+@media (min-width: 992px) {
+.col-lg-6:is(#craft-section-159yb, #craft-section-159yb *) { flex: 0 0 auto; width: 50%; }
+}
+.h-100:is(#craft-section-159yb, #craft-section-159yb *) { height: 100% !important; }
+.flex-nowrap:is(#craft-section-159yb, #craft-section-159yb *) { flex-wrap: nowrap !important; }
+.justify-content-between:is(#craft-section-159yb, #craft-section-159yb *) { justify-content: space-between !important; }
+.align-items-start:is(#craft-section-159yb, #craft-section-159yb *) { align-items: flex-start !important; }
+body *:is(#craft-section-159yb, #craft-section-159yb *) { letter-spacing: 0.02em; }
+@media (prefers-reduced-motion: no-preference) {
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { scroll-behavior: smooth; }
+}
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; font-size: var(--bs-body-font-size); font-weight: var(--bs-body-font-weight); line-height: var(--bs-body-line-height); color: var(--bs-body-color); }
+:is(.h4):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(h2):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(h3):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; color: var(--bs-heading-color); }
+:is(h2):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: calc(1.325rem + 0.9vw); }
+@media (min-width: 1200px) {
+:is(h2):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: 2rem; }
+}
+:is(h3):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: calc(1.3rem + 0.6vw); }
+@media (min-width: 1200px) {
+:is(h3):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: 1.75rem; }
+}
+:is(.h4):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: calc(1.275rem + 0.3vw); }
+@media (min-width: 1200px) {
+:is(.h4):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: 1.5rem; }
+}
+:is(p):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { margin-top: 0px; margin-bottom: 1rem; }
+:is(a):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { color: rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1)); text-decoration: underline; }
+:is(a:hover):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --bs-link-color-rgb: var(--bs-link-hover-color-rgb); }
+:is(img):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { vertical-align: middle; }
+:is(button):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { border-radius: 0px; }
+:is(button):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { margin: 0px; font-family: Manrope, sans-serif; font-size: inherit; line-height: inherit; }
+:is(button):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { text-transform: none; }
+:is([type="button"]):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(button):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { appearance: button; }
+:is([type="button"]:not(:disabled)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(button:not(:disabled)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { cursor: pointer; }
+:is(.lead):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: 1.25rem; font-weight: 300; }
+:is(.container):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --bs-gutter-x: 1.5rem; --bs-gutter-y: 0; width: 100%; padding-right: calc(var(--bs-gutter-x) * .5); padding-left: calc(var(--bs-gutter-x) * .5); margin-right: auto; margin-left: auto; }
+@media (min-width: 576px) {
+:is(.container):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { max-width: 540px; }
+}
+@media (min-width: 768px) {
+:is(.container):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { max-width: 720px; }
+}
+@media (min-width: 992px) {
+:is(.container):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { max-width: 960px; }
+}
+@media (min-width: 1200px) {
+:is(.container):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { max-width: 1140px; }
+}
+@media (min-width: 1400px) {
+:is(.container):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { max-width: 1320px; }
+}
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --bs-breakpoint-xs: 0; --bs-breakpoint-sm: 576px; --bs-breakpoint-md: 768px; --bs-breakpoint-lg: 992px; --bs-breakpoint-xl: 1200px; --bs-breakpoint-xxl: 1400px; }
+:is(.row):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --bs-gutter-x: 1.5rem; --bs-gutter-y: 0; display: flex; flex-wrap: wrap; margin-top: calc(-1 * var(--bs-gutter-y)); margin-right: calc(-.5 * var(--bs-gutter-x)); margin-left: calc(-.5 * var(--bs-gutter-x)); }
+:is(.row > *):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { flex-shrink: 0; width: 100%; max-width: 100%; padding-right: calc(var(--bs-gutter-x) * .5); padding-left: calc(var(--bs-gutter-x) * .5); margin-top: var(--bs-gutter-y); }
+:is(.col):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { flex: 1 0 0px; }
+:is(.col-auto):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { flex: 0 0 auto; width: auto; }
+:is(.col-6):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { flex: 0 0 auto; width: 50%; }
+:is(.col-12):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { flex: 0 0 auto; width: 100%; }
+:is(.g-4):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --bs-gutter-x: 1.5rem; }
+:is(.g-4):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --bs-gutter-y: 1.5rem; }
+@media (min-width: 992px) {
+:is(.col-lg-6):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { flex: 0 0 auto; width: 50%; }
+}
+:is(.h-100):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: 100% !important; }
+:is(.flex-nowrap):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { flex-wrap: nowrap !important; }
+:is(.justify-content-between):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { justify-content: space-between !important; }
+:is(.align-items-start):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { align-items: flex-start !important; }
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --heavu-blue: #DDD; --heavu-orange: #DDD; --heavu-ink: #111111; --heavu-paper: #FFFFFF; --heavu-white: #FFFFFF; --heavu-body: "Manrope", sans-serif; --heavu-display: var(--heavu-body); --bs-font-sans-serif: var(--heavu-body); --bs-font-monospace: var(--heavu-body); --bs-body-font-family: Manrope,sans-serif; --bs-border-radius: 0; --bs-border-radius-sm: 0; --bs-border-radius-lg: 0; --bs-border-radius-xl: 0; --bs-border-radius-xxl: 0; --bs-border-radius-2xl: 0; --bs-border-radius-pill: 0; }
+:is(*):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { box-sizing: border-box; }
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) {  }
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { color: var(--heavu-ink); font-family: Manrope, sans-serif; letter-spacing: 0.02em; }
+:is(a):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { text-decoration: none; }
+:is(body :where(*)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body :where(*)):where(.craft-import, .craft-import *)::before:is(#craft-section-159yb, #craft-section-159yb *),
+:is(body :where(*)):where(.craft-import, .craft-import *)::after:is(#craft-section-159yb, #craft-section-159yb *) { letter-spacing: 0.02em; }
+:is(.body-section):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: relative; }
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *),
+:is(button):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; letter-spacing: 0.02em; }
+:is(body .reference-controls):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: absolute; inset: 50% 10px auto auto; z-index: 9999999; display: grid; gap: 10px; width: max-content; height: auto; min-width: 0px; min-height: 0px; margin: 0px; padding: 0px; border: 0px; background: transparent; align-content: start; transform: translateY(-50%); grid-template-columns: repeat(2, 60px) !important; }
+:is(body .reference-controls > .reference-controls__link):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body .reference-controls > .reference-controls__number):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body .reference-controls > .reference-controls__multi):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { display: grid; width: 60px; height: 60px; min-width: 0px; max-width: 60px; min-height: 60px; max-height: 60px; margin: 0px; padding: 0px; box-sizing: border-box; place-items: center; border: 4px solid rgb(255, 255, 255); border-radius: 50%; background: rgb(17, 17, 17); font-family: Manrope, sans-serif; font-weight: 800; opacity: 0.7; text-align: center; transition: opacity 0.18s, background-color 0.18s, color 0.18s; color: rgb(255, 255, 255) !important; text-decoration: none !important; }
+:is(body .reference-controls > .reference-controls__link:hover):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body .reference-controls > .reference-controls__link:focus-visible):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body .reference-controls > .reference-controls__number:hover):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body .reference-controls > .reference-controls__number:focus-visible):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body .reference-controls > .reference-controls__multi:hover):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body .reference-controls > .reference-controls__multi:focus-visible):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { background: rgb(255, 255, 255); opacity: 1; outline: rgb(17, 17, 17) solid 2px; outline-offset: 2px; color: rgb(17, 17, 17) !important; }
+:is(.reference-controls__number):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { padding: 0px; cursor: pointer; }
+:is(.reference-controls__multi):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { padding: 0px; cursor: pointer; }
+@media (max-width: 800px) {
+:is(body .reference-controls):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { right: 8px; gap: 7px; grid-template-columns: repeat(2, 52px) !important; }
+:is(body .reference-controls > .reference-controls__link):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body .reference-controls > .reference-controls__number):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body .reference-controls > .reference-controls__multi):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { width: 52px; height: 52px; min-height: 52px; max-width: 52px; max-height: 52px; border-width: 3px; }
+:is(.reference-controls__multi):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) {  }
+}
+:is(body :where(h1, h2, h3, h4, h5, h6, p, a, button, input, select, textarea, label, li, small, summary, address, time, span, strong, b, em, cite, figcaption, blockquote, dt, dd, code, kbd, div, sup):not(:where(.column-content))):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; }
+:is(button:focus-visible):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(a:focus-visible):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { outline: rgb(221, 221, 221) solid 3px; outline-offset: 3px; }
+:is(button):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { min-height: 48px !important; }
+@media (prefers-reduced-motion: reduce) {
+:is(*):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
+:is(.new-body-section.body-section-159):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --section-unit: calc(var(--section-width) / 1399); background: rgb(255, 255, 255); color: rgb(17, 17, 17); }
+:is(.new-body-section.body-section-159 > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { min-height: calc(633 * var(--section-unit)); padding: calc(57 * var(--section-unit)) calc(51 * var(--section-unit)) calc(15 * var(--section-unit)) calc(52 * var(--section-unit)); }
+:is(.body-section-159 > .reference-controls):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { top: 8px; transform: none; grid-template-columns: repeat(3, 52px) !important; }
+:is(body .body-section-159 > .reference-controls > :is(a, button)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { width: 52px; height: 52px; min-height: 52px; max-width: 52px; max-height: 52px; }
+:is(body .body-section-159 h2):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { margin: 0px; font-weight: 500; }
+:is(body .body-section-159 .body-section-159__header p):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { margin: calc(3 * var(--section-unit)) 0 0; width: calc(569 * var(--section-unit)); color: rgb(17, 17, 17); font-weight: 300; }
+:is(.body-section-159__photos):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { margin-top: calc(35 * var(--section-unit)); height: calc(416 * var(--section-unit)); }
+:is(.body-section-159__team > img):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { width: 100%; height: 100%; object-fit: cover; }
+:is(.body-section-159__team):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: relative; overflow: hidden; }
+:is(.body-section-159__team > img):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: absolute; inset: 0px; }
+:is(.body-section-159__team):where(.craft-import, .craft-import *)::after:is(#craft-section-159yb, #craft-section-159yb *) { content: ""; position: absolute; inset: 0px; background: linear-gradient(rgba(17, 17, 17, 0.333), rgba(17, 17, 17, 0.667)); }
+:is(body .body-section-159 .body-section-159__team > p):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: absolute; z-index: 1; top: calc(37 * var(--section-unit)); left: calc(36 * var(--section-unit)); margin: 0px; color: rgb(255, 255, 255); font-weight: 600; }
+:is(body .body-section-159 .body-section-159__team > a):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: absolute; z-index: 1; top: calc(165 * var(--section-unit)); left: 50%; transform: translateX(-50%); display: grid; place-items: center; width: calc(87 * var(--section-unit)); height: calc(87 * var(--section-unit)); border-radius: 50%; background: rgb(255, 255, 255); color: rgb(17, 17, 17); }
+:is(body .body-section-159 h3):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: absolute; z-index: 1; left: calc(35 * var(--section-unit)); right: calc(28 * var(--section-unit)); bottom: calc(28 * var(--section-unit)); margin: 0px; color: rgb(255, 255, 255); font-weight: 400; letter-spacing: 0.02em; }
+:is(.body-section-159__team h3 span):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { text-decoration: underline 1px; text-underline-offset: 3px; }
+:is(.body-section-159__service):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { display: flex; align-items: flex-end; height: calc((416 * var(--section-unit) - var(--bs-gutter-y)) / 2); padding: 16px; border-radius: 0px; background-image: linear-gradient(0deg, #0C0C0CCC, transparent 70%), var(--service-image); background-position: center center; background-size: cover; }
+:is(.body-section-159__service--freight):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { background: rgb(221, 221, 221); color: rgb(17, 17, 17); }
+:is(.body-section-159__service--office):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --service-image: url("../images/barber-159yb/barber-portrait-04.jpg"); }
+:is(.body-section-159__service--industrial):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { background: rgb(221, 221, 221); color: rgb(17, 17, 17); }
+:is(body .body-section-159 :is(.body-section-159__service--freight, .body-section-159__service--industrial) h3):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { color: rgb(17, 17, 17); }
+:is(.body-section-159__service--support):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --service-image: url("../images/barber-159yb/barber-portrait-03.jpg"); }
+:is(body .body-section-159__service h3):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: static; margin: 0px; font-size: 18px; line-height: 1.3; }
+@media (max-width: 1100px) {
+:is(.new-body-section.body-section-159):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --section-unit: 1px; }
+:is(.new-body-section.body-section-159 > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { padding: 90px 24px 48px; }
+:is(body .body-section-159 h2):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) {  }
+:is(body .body-section-159 .body-section-159__header p):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { width: auto; }
+:is(.body-section-159__photos):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { margin-top: 30px; height: 390px; }
+:is(body .body-section-159 h3):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { left: 24px; right: 24px; bottom: 24px; }
+:is(body .body-section-159 h3 br):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { display: none; }
+:is(body .body-section-159 .body-section-159__team > p):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { left: 24px; top: 24px; }
+:is(body .body-section-159 .body-section-159__team > a):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { top: 130px; width: 75px; height: 75px; }
+}
+@media (max-width: 650px) {
+:is(body .body-section-159 h2):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) {  }
+:is(.body-section-159__header br):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { display: none; }
+:is(.body-section-159__photos):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: auto; }
+:is(.body-section-159__team):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: 390px; }
+}
+:is(.new-body-section):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: relative; isolation: isolate; --section-unit: calc(var(--section-width) / 917); }
+:is(body .new-body-section :where(h1, h2, h3, h4, p, a, button, label, li, small, span, strong, b, em, div, mark):not(:where(.column-content))):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; }
+:is(body main > section.new-body-section[class] :where(p, a, button, label, li, small, span, strong, b, em, input, select, textarea, summary, figcaption)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; }
+:is(body main > section.new-body-section[class]):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; }
+:is(body main > section.new-body-section[class] :is(p, a, button, label, li, small, span, strong, b, em, input, select, textarea, summary, figcaption)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) {  }
+:is(body main > section.new-body-section[class] :is(h1, h2, h3, h4, h5, h6) :is(span, b, em, strong, a)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) {  }
+:is(body main > section.new-body-section[class] :is(a, button):not(.reference-control)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { min-height: 48px !important; }
+:is(body main > section.new-body-section[class] button):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { min-width: 48px; }
+:is(body main > section.new-body-section[class] :is(a, button, input, select, textarea):focus-visible):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { outline: rgb(221, 221, 221) solid 3px; outline-offset: 4px; }
+:is(body main > section.new-body-section[class] > .reference-controls):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { width: max-content; }
+:is(body main > section.new-body-section[class] > .reference-controls :is(a, button)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { min-height: 52px !important; }
+:is(body .new-body-section :is(h2, h3)):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-weight: 600; }
+:is(body main > section.new-body-section[class] :is(a, button):not([class^="reference-controls"]):hover):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { filter: brightness(0.92); }
+@media (prefers-reduced-motion: no-preference) {
+:is(.new-body-section :is(a, button):not([class^="reference-controls"])):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { transition: filter 0.16s; }
+}
+@media (min-width: 1200px) {
+:is(body main > section.body-section-159[class]):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --section-unit: calc(var(--section-width) / 1399); }
+:is(body main > section.body-section-159[class] > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: auto !important; min-height: calc(633 * var(--section-unit)) !important; padding: calc(57 * var(--section-unit)) calc(51 * var(--section-unit)) calc(15 * var(--section-unit)) calc(52 * var(--section-unit)) !important; }
+:is(body main > section.body-section-159[class] h2):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; font-weight: 400; }
+:is(body main > section.body-section-159[class] .body-section-159__header p):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; font-weight: 400; }
+:is(body main > section.body-section-159[class] .body-section-159__team > p):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; font-weight: 500; }
+:is(body main > section.body-section-159[class] h3):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(body main > section.body-section-159[class] h3 span):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; font-weight: 400; }
+:is(body main > section.body-section-159[class] .body-section-159__team > a):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) {  }
+}
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --section-width: 100vw; }
+@media (min-width: 576px) {
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --section-width: 540px; }
+}
+@media (min-width: 768px) {
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --section-width: 720px; }
+}
+@media (min-width: 992px) {
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --section-width: 960px; }
+}
+@media (min-width: 1200px) {
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --section-width: 1140px; }
+}
+@media (min-width: 1400px) {
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --section-width: 1320px; }
+}
+:is(.layout-section):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: relative; width: 100%; overflow-x: clip; }
+:is(.section-container):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: relative; }
+:is(.section-content):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { position: relative; width: 100%; }
+:is(.column-content):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { display: contents; }
+@media (min-width: 992px) {
+:is(body main > section.layout-section:is(.body-section-151, .body-section-153, .body-section-154, .body-section-156, .body-section-157, .body-section-159, .body-section-161, .body-section-163, .body-section-165, .body-section-169) > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { width: auto; max-width: none; margin-inline: 0px; height: auto !important; padding-inline: 0px !important; }
+:is(body .body-section-159__header p):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { width: auto; }
+:is(body .body-section-159__photos):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: auto; }
+:is(body .body-section-159__photos > .layout-column):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: auto !important; }
+:is(body .body-section-159__team):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: calc(416 * var(--section-unit)) !important; }
+:is(body .body-section-159 h3 br):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { display: none; }
+}
+:is(body .body-section-159):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { --card-grid-height: calc(416 * var(--section-unit) + 48px); }
+:is(body .body-section-159__photos):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: auto; }
+:is(body .body-section-159__photos > .layout-column):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: auto !important; }
+:is(body .body-section-159 .body-section-159__team):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: var(--card-grid-height) !important; }
+:is(body .body-section-159 .body-section-159__service):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { height: calc((var(--card-grid-height) - var(--bs-gutter-y)) / 2); }
+:is(body .body-section-159.layout-section .body-section-159__team > a):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { top: 50%; transform: translate(-50%, -50%); }
+@media (max-width: 650px) {
+:is(body .body-section-159.layout-section .body-section-159__team > a):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { top: 104px; transform: translateX(-50%); }
+}
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --type-hero: 44px; --type-h1: 40px; --type-h2: 34px; --type-h3: 30px; --type-h4: 26px; --type-h5: 22px; --type-h6: 18px; --type-lead: 18px; --type-body: 16px; --type-line-body: 1.8; --type-line-h1: 1.1; --type-line-h2: 1.2; --type-line-h3: 1.3; }
+@media (min-width: 768px) {
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --type-hero: 64px; --type-h1: 52px; --type-h2: 42px; --type-h3: 36px; --type-h4: 28px; --type-h5: 22px; --type-h6: 20px; --type-lead: 20px; }
+}
+@media (min-width: 1200px) {
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { --type-hero: 80px; --type-h1: 64px; --type-h2: 48px; --type-h3: 40px; --type-h4: 32px; --type-h5: 24px; --type-h6: 20px; --type-lead: 22px; }
+}
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { font-size: 16px; }
+:where(.craft-import):is(#craft-section-159yb, #craft-section-159yb *) { font-size: var(--type-body); line-height: var(--type-line-body); }
+:is(h2):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: var(--type-h2); line-height: var(--type-line-h2); }
+:is(h3):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: var(--type-h3); line-height: var(--type-line-h3); }
+:is(.h4):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: var(--type-h4); line-height: var(--type-line-body); }
+:is(p):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *),
+:is(button):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: var(--type-body); line-height: var(--type-line-body); }
+:is(button):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-family: Manrope, sans-serif; }
+:is(.lead):where(.craft-import, .craft-import *):is(#craft-section-159yb, #craft-section-159yb *) { font-size: var(--type-lead); line-height: var(--type-line-body); }
+#craft-section-159yb .body-section-159__service:is(#craft-section-159yb, #craft-section-159yb *) { position: relative; }
+#craft-section-159yb .body-section-159yb__icon:is(#craft-section-159yb, #craft-section-159yb *) { display: block; width: 48px; height: 48px; object-fit: contain; }
+#craft-section-159yb .body-section-159__service > .body-section-159yb__icon:is(#craft-section-159yb, #craft-section-159yb *) { position: absolute; top: calc(50% - 12px); left: 50%; transform: translate(-50%, -50%); }
+#craft-section-159yb .body-section-159__team > a:is(#craft-section-159yb, #craft-section-159yb *) { top: calc(50% - 12px); transform: translate(-50%, -50%); }
+#craft-section-159yb :is(.body-section-159__service--office, .body-section-159__service--support) > .body-section-159yb__icon:is(#craft-section-159yb, #craft-section-159yb *) { filter: invert(1); }
+.craft-import:is(#craft-section-159yb, #craft-section-159yb *) { position: relative; font-family: Manrope, sans-serif; --bs-font-sans-serif: Manrope,sans-serif; --bs-body-font-family: Manrope,sans-serif; --font-body: Manrope,sans-serif; --font-heading: Manrope,sans-serif; }
+.craft-import .reference-controls:is(#craft-section-159yb, #craft-section-159yb *) { position: absolute; z-index: 2147483640; display: grid; grid-template-columns: repeat(2, 48px); gap: 6px; width: max-content; transform: none; }
+.craft-import .reference-control:is(#craft-section-159yb, #craft-section-159yb *) { display: grid; place-items: center; box-sizing: border-box; width: 48px; height: 48px; min-width: 48px; min-height: 48px; padding: 0px; border: 3px solid rgb(255, 255, 255); border-radius: 50%; background: rgb(17, 17, 17); color: rgb(255, 255, 255); box-shadow: rgba(12, 12, 12, 0.2) 0px 3px 9px; font: 800 15px / 1 Manrope, sans-serif; text-decoration: none; margin: 0px !important; }
+.craft-import .reference-control--number:is(#craft-section-159yb, #craft-section-159yb *) { background: rgb(255, 255, 255); color: rgb(17, 17, 17); }
+.craft-import .reference-control:focus-visible:is(#craft-section-159yb, #craft-section-159yb *) { outline: rgb(221, 221, 221) solid 3px; outline-offset: 3px; }
+button:is(#craft-section-159yb, #craft-section-159yb *) { accent-color: rgb(221, 221, 221); }
