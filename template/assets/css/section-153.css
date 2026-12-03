@@ -1,0 +1,48 @@
+/* Team panels follow the compact card spacing. */
+body .body-section-153 .body-section-153__name {
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  height: auto;
+  padding: 20px 24px;
+  gap: 24px;
+}
+
+body .body-section-153 .body-section-153__name > div:not(.body-section-153__social) {
+  top: 0;
+  min-width: 0;
+}
+
+body .body-section-153 .body-section-153__title {
+  margin: 0 0 8px;
+  font-size: 20px !important;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: normal;
+}
+
+body .body-section-153 .body-section-153__name p {
+  margin: 0;
+  color: #111;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+body .body-section-153 .body-section-153__social {
+  flex-shrink: 0;
+  gap: 24px;
+}
+
+body .body-section-153 .body-section-153__social a {
+  color: #111;
+}
+
+@media (min-width: 992px) {
+  body .body-section-153__team article {
+    height: auto;
+    aspect-ratio: 306 / 317;
+  }
+}
