@@ -1,0 +1,130 @@
+/* Bootstrap columns form the joined service collage; only content has padding. */
+body main > section.body-section-164.layout-section > .section-container > .section-row > .section-column > .section-content {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+}
+
+body .body-section-164 .body-section-164__collage {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    margin: 0;
+    gap: 0;
+}
+
+body .body-section-164 .body-section-164__stack {
+    display: flex;
+    flex-direction: column;
+}
+
+body .body-section-164 .body-section-164__category {
+    display: flex;
+    flex: 1 0 0;
+    height: auto;
+    min-height: 300px;
+    padding: 24px;
+}
+
+body .body-section-164 .body-section-164__mining {
+    flex: 0 0 auto;
+}
+
+body .body-section-164 .body-section-164__category > .column-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    width: 100%;
+    min-width: 0;
+}
+
+body main > section.body-section-164[class] .body-section-164__category h3 {
+    position: static;
+    margin: 0;
+    font-size: clamp(24px, 2.3vw, 36px);
+    line-height: 1.2;
+    overflow-wrap: normal;
+}
+
+body .body-section-164 .body-section-164__category .template-button,
+body .body-section-164 .body-section-164__intro .template-button {
+    width: min(150px, 100%) !important;
+    align-self: center;
+}
+
+body .body-section-164 .body-section-164__intro {
+    order: 0;
+    padding: 48px 24px;
+}
+
+body .body-section-164 .body-section-164__intro > .column-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 24px;
+}
+
+body main > section.body-section-164[class] .body-section-164__intro h2 {
+    margin: 0;
+    font-size: clamp(30px, 2.6vw, 40px);
+    line-height: 1.15;
+    letter-spacing: 0;
+}
+
+body main > section.body-section-164[class] .body-section-164__intro p,
+body main > section.body-section-164[class] .body-section-164__intro .body-section-164__lead {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.65;
+    letter-spacing: 0;
+}
+
+body .body-section-164 .body-section-164__intro .template-button {
+    margin-top: auto;
+}
+
+body .body-section-164 .body-section-164__intro::after {
+    height: 40px;
+}
+
+body .body-section-164 .body-section-164__metrics {
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 88px 24px 64px;
+}
+
+body .body-section-164 .body-section-164__metrics strong {
+    margin: 0;
+    font-size: clamp(48px, 4.2vw, 64px);
+    line-height: 1.1;
+}
+
+body .body-section-164 .body-section-164__metrics span {
+    width: 96px;
+    height: 3px;
+    margin: 20px auto;
+}
+
+body .body-section-164 .body-section-164__metrics p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+@media (max-width: 991.98px) {
+    body .body-section-164 .body-section-164__intro { order: -1; }
+    body .body-section-164 .body-section-164__intro::after { display: none; }
+    body .body-section-164 .body-section-164__stack--wide { flex-direction: row; }
+    body .body-section-164 .body-section-164__intro > .column-content { height: auto; }
+    body .body-section-164 .body-section-164__category { min-height: 280px; }
+    body .body-section-164 .body-section-164__metrics { padding-top: 64px; }
+}
+
+@media (max-width: 575.98px) {
+    body .body-section-164 .body-section-164__stack--wide { flex-direction: column; }
+    body .body-section-164 .body-section-164__category { flex-basis: auto; }
+    body .body-section-164 .body-section-164__metrics > div { padding-block: 24px; }
+    body .body-section-164 .body-section-164__metrics { padding-block: 24px; }
+}
