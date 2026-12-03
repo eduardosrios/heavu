@@ -5983,14 +5983,14 @@ body .body-section-53 button.body-section-53__more > .template-button__icon { he
 .body-section-63b article.body-section-63__card--yellow > p { color: #000; }
 .body-section-63 article.body-section-63__card--image {
     position: relative;
-    padding-right: calc(25% + 20px);
+    padding-right: calc(30% + 20px);
 }
 .body-section-63__image {
     position: absolute;
     top: 0;
     right: 0;
     bottom: 0;
-    width: 25%;
+    width: 30%;
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
