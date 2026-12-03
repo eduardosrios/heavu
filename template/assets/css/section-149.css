@@ -1,0 +1,21 @@
+/* Impact cards retain their design when reordered. */
+body .body-section-149 .body-section-149__grid .body-section-149__impact {
+  background: #191918;
+}
+
+body .body-section-149 .body-section-149__impact h3 {
+  margin-top: calc(28 * var(--section-unit));
+  font-weight: 500;
+}
+
+body .body-section-149 .body-section-149__action {
+  right: 24px;
+  bottom: 24px;
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  body .body-section-149 .body-section-149__grid h3 {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+}
