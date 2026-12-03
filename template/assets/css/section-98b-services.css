@@ -1,0 +1,23 @@
+body .body-section-98b .body-section-98__grid article {
+    border-color: #e3e3e3;
+}
+
+body .body-section-98b .body-section-98b__more {
+    display: flex;
+    padding: 24px 0 0 24px;
+}
+
+body .body-section-98b .body-section-98b__more > .column-content > a {
+    flex: 1;
+    height: auto !important;
+    min-height: 0;
+    padding: 24px;
+    background: #eeee00;
+    color: #111;
+}
+
+@media (max-width: 991.98px) {
+    body .body-section-98b .body-section-98b__more > .column-content > a {
+        min-height: 180px;
+    }
+}
