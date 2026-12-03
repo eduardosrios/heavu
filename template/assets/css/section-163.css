@@ -1,0 +1,22 @@
+/* Joined category squares retain one-pixel shared edges. */
+body .body-section-163__layout { margin-top: 0; }
+body .body-section-163__categories { border-top: 1px solid #111; border-left: 1px solid #111; }
+body .body-section-163 .body-section-163__category { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; width: 100%; aspect-ratio: 1; padding: clamp(8px, 1.33vw, 16px); gap: clamp(8px, 1.33vw, 16px); border-right: 1px solid #111; border-bottom: 1px solid #111; background: #fff; color: #111; text-decoration: none; }
+body .body-section-163__category img { display: block; flex-shrink: 0; width: 32px; height: 32px; object-fit: contain; }
+body .body-section-163__category span { font-size: clamp(12px, 1.1vw, 16px); font-weight: 500; }
+body .body-section-163__category:focus-visible { outline: 2px solid #111; outline-offset: -5px; }
+body .body-section-163__questions details[id] { scroll-margin-top: 120px; }
+
+/* Keep the original category cell sizes while giving their third column to the FAQ. */
+@media (min-width: 576px) {
+    .body-section-163__layout > .body-section-163__category-column {
+        /* Original half-row, less its 24px gutter and 1px shared grid edge. */
+        width: calc((100% + 25px) / 3);
+    }
+
+    .body-section-163__layout > .body-section-163__accordion-column {
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+    }
+}
