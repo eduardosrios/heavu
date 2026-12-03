@@ -1,4 +1,33 @@
 /* Fixed form dimensions; Bootstrap g-4 supplies 24px gutters. */
+body main > section.body-section-143[class] .body-section-143__content {
+  background: none;
+  min-height: 0;
+}
+
+body main > section.body-section-143[class] .body-section-143__benefits {
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 24px;
+  height: auto;
+}
+
+body main > section.body-section-143[class] .body-section-143__benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  height: 100%;
+}
+
+body main > section.body-section-143[class] .body-section-143__benefit img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+body main > section.body-section-143[class] .body-section-143__benefit p {
+  margin: 8px 0 0;
+  white-space: normal;
+}
+
 body main > section.body-section-143[class] .body-section-143__form {
   margin-top: 24px;
   padding: 24px;
