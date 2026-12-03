@@ -1,0 +1,79 @@
+/* Transport introduction uses two columns; all gutters and card insets use g-4. */
+body main > section.body-section-147.layout-section > .section-container > .section-row > .section-column > .section-content {
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 48px 0 !important;
+}
+
+body .body-section-147 :is(.body-section-147__intro, .body-section-147__body, .body-section-147__cards) {
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 24px;
+}
+
+body main > section.body-section-147[class] :is(.body-section-147__heading, .body-section-147__description, .body-section-147__quality, .body-section-147__cards) {
+  position: relative;
+  inset: auto;
+  width: auto;
+}
+
+body .body-section-147 .body-section-147__eyebrow {
+  width: auto;
+  height: auto;
+  padding: 4px 12px;
+}
+
+body .body-section-147 h2 {
+  margin: 24px 0 0;
+}
+
+body .body-section-147 .body-section-147__description {
+  margin: 0;
+}
+
+body .body-section-147 .body-section-147__body {
+  margin-top: 0;
+}
+
+body .body-section-147 .body-section-147__aside {
+  padding-top: 0;
+}
+
+body .body-section-147 .body-section-147__quality {
+  gap: 24px;
+  margin: 0;
+}
+
+body .body-section-147 .body-section-147__cards {
+  margin-top: -24px;
+}
+
+body .body-section-147 .body-section-147__cards article {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 270 / 300;
+  min-height: 260px;
+}
+
+body .body-section-147 h3 {
+  top: 24px;
+  left: 24px;
+  right: 24px;
+}
+
+body .body-section-147 .body-section-147__card-link {
+  bottom: 24px;
+  left: 24px;
+  width: 56px !important;
+  height: 56px !important;
+  border-radius: 0;
+}
+
+body .body-section-147 .body-section-147__card-link i {
+  font-size: 18px !important;
+}
+
+@media (max-width: 991.98px) {
+  body main > section.body-section-147.layout-section > .section-container > .section-row > .section-column > .section-content {
+    padding-top: 80px !important;
+  }
+}
