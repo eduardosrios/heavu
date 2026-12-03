@@ -309,6 +309,10 @@ window.heavuReferenceMap = Object.freeze({
     "cropped": "referencias/references-used/body-content/section 74/cutted-section/cutted-02.jpg",
     "original": null
   },
+  "74b": {
+    "cropped": "referencias/references-used/body-content/section 74/cutted-section/cutted-02.jpg",
+    "original": null
+  },
   "75": {
     "cropped": "referencias/references-used/body-content/section 75/cutted-section/cutted-03.jpg",
     "original": null
