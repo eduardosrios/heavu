@@ -20,8 +20,9 @@
     event.preventDefault();
     const location = this.elements.location.value;
     const size = this.elements["unit-size"].value;
+    const period = this.elements["rental-period"].value;
     const result = this.querySelector(".body-section-143__result");
-    result.textContent = "Demo selection: " + size + " storage in " + location + ". Contact Heavu to confirm availability.";
+    result.textContent = "Demo selection: " + size + " storage in " + location + " for " + period + ". Contact Heavu to confirm availability.";
     result.hidden = false;
   });
   $(document).on("click", ".body-section-151 [data-estimate-step]", function () {
