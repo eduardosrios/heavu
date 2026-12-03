@@ -305,3 +305,8 @@ body *:is(#craft-section-159yb, #craft-section-159yb *) { letter-spacing: 0.02em
 .craft-import .reference-control--number:is(#craft-section-159yb, #craft-section-159yb *) { background: rgb(255, 255, 255); color: rgb(17, 17, 17); }
 .craft-import .reference-control:focus-visible:is(#craft-section-159yb, #craft-section-159yb *) { outline: rgb(221, 221, 221) solid 3px; outline-offset: 3px; }
 button:is(#craft-section-159yb, #craft-section-159yb *) { accent-color: rgb(221, 221, 221); }
+
+#craft-section-159yb :is(.body-section-159__service--freight, .body-section-159__service--industrial) {
+  background: #eeee00;
+  color: #111;
+}
