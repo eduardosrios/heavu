@@ -1,7 +1,28 @@
 /* Real frame strips and the same circular SVG badge used in section 140. */
+body main > section.body-section-146[class] > .section-container > .section-row > .section-column > .section-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: calc(185 * var(--section-unit) + 24px) 0 64px !important;
+}
+
 body .body-section-146 .body-section-146__frame {
   --frame-thickness: calc(6 * var(--section-unit));
+  left: 0;
+  top: calc(115 * var(--section-unit));
+  bottom: 92px;
+  height: auto;
   background: none;
+}
+
+body main > section.body-section-146[class] :is(h2, .body-section-146__subtitle) {
+  position: relative;
+  inset: auto;
+  max-width: calc(100% - 24px - 6 * var(--section-unit));
+  margin: 0 0 0 calc(24px + 6 * var(--section-unit));
 }
 
 .body-section-146__frame-strip {
@@ -75,8 +96,13 @@ body .body-section-146 .body-section-146__badge::after {
 }
 
 body main > section.body-section-146[class] .body-section-146__quote {
+  --button-background: #eeee00;
+  --button-border: #eeee00;
   --button-color: #111;
+  --button-icon-background: #fff;
   --button-icon-color: #111;
+  position: relative;
+  inset: auto;
   width: max-content;
 }
 
@@ -91,19 +117,9 @@ body main > section.body-section-146[class] .body-section-146__quote > i {
 }
 
 @media (min-width: 701px) and (max-width: 991px) {
-  body .body-section-146 .body-section-146__frame,
-  body main > section.body-section-146[class] .body-section-146__quote {
-    left: 0;
-  }
-
   body main > section.body-section-146[class] h2 {
-    left: calc(27 * var(--section-unit));
     font-size: 32px;
     line-height: 1.2;
-  }
-
-  body main > section.body-section-146[class] .body-section-146__subtitle {
-    left: calc(28 * var(--section-unit));
   }
 }
 
@@ -112,18 +128,7 @@ body main > section.body-section-146[class] .body-section-146__quote > i {
     --section-unit: 1px;
   }
 
-  body main > section.body-section-146[class] > .section-container > .section-row > .section-column > .section-content {
-    height: 550px !important;
-    min-height: 550px !important;
-  }
-
-  body .body-section-146 .body-section-146__badge {
-    top: 120px;
-    left: 48px;
-  }
-
   body main > section.body-section-146[class] h2 {
-    max-width: calc(100% - 50px);
     font-size: clamp(28px, 7vw, 42px);
     line-height: 1.2;
   }
