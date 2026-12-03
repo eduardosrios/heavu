@@ -1,0 +1,11 @@
+/* Center the left content against each variant's 540-unit image, as in 140bx. */
+@media (min-width: 1001px) {
+  body :is(.body-section-140[data-reference-id="140"], .body-section-140b, .body-section-140c) .body-section-140__copy {
+    top: calc((var(--assurance-copy-offset, 0) + 270) * var(--section-unit));
+    transform: translateY(-50%);
+  }
+
+  body :is(.body-section-140b, .body-section-140c) .body-section-140__copy {
+    --assurance-copy-offset: 95;
+  }
+}
