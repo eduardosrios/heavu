@@ -1,0 +1,89 @@
+/* Compact landscape cards and a content-sized partner band. */
+body main > section.body-section-169.layout-section {
+    background: #fafafa;
+    color: #111;
+}
+
+body main > section.body-section-169.layout-section > .section-container > .section-row > .section-column > .section-content {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 64px 0 0 !important;
+}
+
+body .body-section-169 .body-section-169__label {
+    margin: 0;
+    color: #111;
+}
+
+body .body-section-169 .body-section-169__photos {
+    position: relative;
+    z-index: 1;
+    height: auto;
+    margin-top: 32px;
+    --bs-gutter-y: 0;
+}
+
+body .body-section-169 .body-section-169__photos figure {
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+}
+
+body .body-section-169 .body-section-169__photos img {
+    position: absolute;
+    inset: 0;
+}
+
+body .body-section-169 .body-section-169__partner {
+    position: relative;
+    isolation: isolate;
+    margin-top: -36px;
+    padding: 84px 0 48px;
+    background: #eeee00;
+    --bs-gutter-y: 0;
+}
+
+body .body-section-169 .body-section-169__partner::before {
+    position: absolute;
+    z-index: -1;
+    inset-block: 0;
+    left: calc((100% - 100vw) / 2);
+    width: 100vw;
+    background: #eeee00;
+    content: "";
+}
+
+body .body-section-169 .body-section-169__partner p {
+    margin: 0 !important;
+    color: #111 !important;
+}
+
+body .body-section-169 .body-section-169__partner .h4 {
+    line-height: 1.5;
+}
+
+@media (max-width: 991.98px) {
+    body .body-section-169 .body-section-169__intro {
+        display: flex;
+    }
+
+    body .body-section-169 h2 {
+        margin: 0;
+    }
+
+    body .body-section-169 br {
+        display: none;
+    }
+
+    body .body-section-169 .body-section-169__photos {
+        --bs-gutter-y: 24px;
+        margin-top: 8px;
+    }
+
+    body .body-section-169 .body-section-169__partner {
+        display: flex;
+        margin-bottom: 0;
+        padding-top: 68px;
+        padding-bottom: 32px;
+        --bs-gutter-y: 24px;
+    }
+}
