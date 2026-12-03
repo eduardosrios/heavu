@@ -1,0 +1,284 @@
+/* Barber 140bx: original section rules, isolated from Industrial variants. */
+#craft-section-140bx > .reference-controls {
+    inset: 50% 16px auto auto !important;
+    transform: translateY(-50%) !important;
+}
+@media (max-width: 1000px) {
+    #craft-section-140bx > .reference-controls {
+        top: 16px !important;
+        transform: none !important;
+    }
+}
+#craft-section-140bx { --type-line-h2: 1.2; --type-h6: 20px; --font-body: Manrope,sans-serif; --type-h1: 64px; --heavu-display: "Manrope", sans-serif; --type-lead: 22px; --barbwoo-muted: #DDD; --heavu-blue: #DDD; --barbwoo-ink: #111111; --barbwoo-yellow: #DDD; --type-h4: 32px; --heavu-ink: #111111; --heavu-body: "Manrope", sans-serif; --barbwoo-accent: #DDD; --type-line-h3: 1.3; --heavu-orange: #DDD; --font-heading: Manrope,sans-serif; --heavu-white: #FFFFFF; --barbwoo-orange: #DDD; --barbwoo-deep: #0C0C0C; --type-h5: 24px; --type-body: 16px; --barbwoo-paper: #FFFFFF; --barbwoo-green: #DDD; --type-line-body: 1.8; --type-hero: 80px; --heavu-paper: #FFFFFF; --type-h3: 40px; --type-line-h1: 1.1; --barbwoo-gold: #DDD; --type-h2: 48px; font-family: Manrope, sans-serif; font-size: 16px; line-height: 1.8; }
+@layer button-sizing {
+:is(:is(button, input[type="button"], input[type="submit"], input[type="reset"], [role="button"], a[class*="button"], a[class*="btn"], a[class*="cta"], a.barbwoo-hit-target:not([href^="mailto:"]):not([href^="tel:"]), a.repair-learn, #team-carousel a[href="#appointment-form"], #pricing-deals a[href="#pricing-deals"], #pricing-deals-94b a[href="#pricing-deals-94b"], :is(#working-hours, #working-hours-76b) a[href="#appointment-form"], .diniz-profile__cta a, a[href="#groom-section-101"], .reference-controls a, .barbwoo-reference-controls a)):is(#craft-section-140bx, #craft-section-140bx *) { min-height: 60px !important; }
+}
+@layer button-sizing {
+:is(button, input[type="button"], input[type="submit"], input[type="reset"]):is(#craft-section-140bx, #craft-section-140bx *) { min-width: 60px !important; }
+}
+@layer button-sizing {
+:is(:is(.reference-controls, .barbwoo-reference-controls)):is(#craft-section-140bx, #craft-section-140bx *) { width: max-content !important; height: auto !important; grid-template-columns: repeat(var(--reference-control-columns, 2), 60px) !important; grid-template-rows: none !important; grid-auto-rows: minmax(60px, auto) !important; }
+}
+@layer button-sizing {
+:is(:is(.reference-controls, .barbwoo-reference-controls) :is(a, button, .reference-control--group, .reference-controls__group, .barbwoo-reference-controls__group)):is(#craft-section-140bx, #craft-section-140bx *) { width: 60px !important; min-width: 60px !important; height: 60px !important; min-height: 60px !important; }
+}
+:is(.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6):is(#craft-section-140bx, #craft-section-140bx *) { margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; color: var(--bs-heading-color); }
+:is(.h2, h2):is(#craft-section-140bx, #craft-section-140bx *) { font-size: calc(1.325rem + 0.9vw); }
+@media (min-width: 1200px) {
+:is(.h2, h2):is(#craft-section-140bx, #craft-section-140bx *) { font-size: 2rem; }
+}
+:is(p):is(#craft-section-140bx, #craft-section-140bx *) { margin-top: 0px; margin-bottom: 1rem; }
+:is(ol, ul):is(#craft-section-140bx, #craft-section-140bx *) { padding-left: 2rem; }
+:is(dl, ol, ul):is(#craft-section-140bx, #craft-section-140bx *) { margin-top: 0px; margin-bottom: 1rem; }
+:is(a):is(#craft-section-140bx, #craft-section-140bx *) { color: rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1)); text-decoration: underline; }
+:is(a:hover):is(#craft-section-140bx, #craft-section-140bx *) { --bs-link-color-rgb: var(--bs-link-hover-color-rgb); }
+:is(img, svg):is(#craft-section-140bx, #craft-section-140bx *) { vertical-align: middle; }
+:is(button):is(#craft-section-140bx, #craft-section-140bx *) { border-radius: 0px; }
+:is(button, input, optgroup, select, textarea):is(#craft-section-140bx, #craft-section-140bx *) { margin: 0px; font-family: inherit; font-size: inherit; line-height: inherit; }
+:is(button, select):is(#craft-section-140bx, #craft-section-140bx *) { text-transform: none; }
+:is([type="button"], [type="reset"], [type="submit"], button):is(#craft-section-140bx, #craft-section-140bx *) { appearance: button; }
+:is([type="button"]:not(:disabled), [type="reset"]:not(:disabled), [type="submit"]:not(:disabled), button:not(:disabled)):is(#craft-section-140bx, #craft-section-140bx *) { cursor: pointer; }
+:is(.container, .container-fluid, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl):is(#craft-section-140bx, #craft-section-140bx *) { --bs-gutter-x: 1.5rem; --bs-gutter-y: 0; width: 100%; padding-right: calc(var(--bs-gutter-x) * .5); padding-left: calc(var(--bs-gutter-x) * .5); margin-right: auto; margin-left: auto; }
+@media (min-width: 576px) {
+:is(.container, .container-sm):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 540px; }
+}
+@media (min-width: 768px) {
+:is(.container, .container-md, .container-sm):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 720px; }
+}
+@media (min-width: 992px) {
+:is(.container, .container-lg, .container-md, .container-sm):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 960px; }
+}
+@media (min-width: 1200px) {
+:is(.container, .container-lg, .container-md, .container-sm, .container-xl):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 1140px; }
+}
+@media (min-width: 1400px) {
+:is(.container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 1320px; }
+}
+:is(.row):is(#craft-section-140bx, #craft-section-140bx *) { --bs-gutter-x: 1.5rem; --bs-gutter-y: 0; display: flex; flex-wrap: wrap; margin-top: calc(-1 * var(--bs-gutter-y)); margin-right: calc(-.5 * var(--bs-gutter-x)); margin-left: calc(-.5 * var(--bs-gutter-x)); }
+:is(.row > *):is(#craft-section-140bx, #craft-section-140bx *) { flex-shrink: 0; width: 100%; max-width: 100%; padding-right: calc(var(--bs-gutter-x) * .5); padding-left: calc(var(--bs-gutter-x) * .5); margin-top: var(--bs-gutter-y); }
+:is(.col-12):is(#craft-section-140bx, #craft-section-140bx *) { flex: 0 0 auto; width: 100%; }
+:is(.g-4, .gx-4):is(#craft-section-140bx, #craft-section-140bx *) { --bs-gutter-x: 1.5rem; }
+:is(.g-4, .gy-4):is(#craft-section-140bx, #craft-section-140bx *) { --bs-gutter-y: 1.5rem; }
+:is(body *):is(#craft-section-140bx, #craft-section-140bx *) { letter-spacing: 0.02em; }
+@media (prefers-reduced-motion: no-preference) {
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { scroll-behavior: smooth; }
+}
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { font-family: Manrope, sans-serif; font-size: var(--bs-body-font-size); font-weight: var(--bs-body-font-weight); line-height: var(--bs-body-line-height); color: var(--bs-body-color); }
+:is(:is(.h1):where(.craft-import, .craft-import *), :is(.h2):where(.craft-import, .craft-import *), :is(.h3):where(.craft-import, .craft-import *), :is(.h4):where(.craft-import, .craft-import *), :is(.h5):where(.craft-import, .craft-import *), :is(.h6):where(.craft-import, .craft-import *), :is(h1):where(.craft-import, .craft-import *), :is(h2):where(.craft-import, .craft-import *), :is(h3):where(.craft-import, .craft-import *), :is(h4):where(.craft-import, .craft-import *), :is(h5):where(.craft-import, .craft-import *), :is(h6):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; color: var(--bs-heading-color); }
+:is(:is(.h2):where(.craft-import, .craft-import *), :is(h2):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-size: calc(1.325rem + 0.9vw); }
+@media (min-width: 1200px) {
+:is(:is(.h2):where(.craft-import, .craft-import *), :is(h2):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-size: 2rem; }
+}
+:is(:is(p):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { margin-top: 0px; margin-bottom: 1rem; }
+:is(:is(ol):where(.craft-import, .craft-import *), :is(ul):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { padding-left: 2rem; }
+:is(:is(dl):where(.craft-import, .craft-import *), :is(ol):where(.craft-import, .craft-import *), :is(ul):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { margin-top: 0px; margin-bottom: 1rem; }
+:is(:is(a):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { color: rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1)); text-decoration: underline; }
+:is(:is(a:hover):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { --bs-link-color-rgb: var(--bs-link-hover-color-rgb); }
+:is(:is(img):where(.craft-import, .craft-import *), :is(svg):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { vertical-align: middle; }
+:is(:is(button):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { border-radius: 0px; }
+:is(:is(button):where(.craft-import, .craft-import *), :is(input):where(.craft-import, .craft-import *), :is(optgroup):where(.craft-import, .craft-import *), :is(select):where(.craft-import, .craft-import *), :is(textarea):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { margin: 0px; font-family: Manrope, sans-serif; font-size: inherit; line-height: inherit; }
+:is(:is(button):where(.craft-import, .craft-import *), :is(select):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { text-transform: none; }
+:is(:is([type="button"]):where(.craft-import, .craft-import *), :is([type="reset"]):where(.craft-import, .craft-import *), :is([type="submit"]):where(.craft-import, .craft-import *), :is(button):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { appearance: button; }
+:is(:is([type="button"]:not(:disabled)):where(.craft-import, .craft-import *), :is([type="reset"]:not(:disabled)):where(.craft-import, .craft-import *), :is([type="submit"]:not(:disabled)):where(.craft-import, .craft-import *), :is(button:not(:disabled)):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { cursor: pointer; }
+:is(:is(.container):where(.craft-import, .craft-import *), :is(.container-fluid):where(.craft-import, .craft-import *), :is(.container-lg):where(.craft-import, .craft-import *), :is(.container-md):where(.craft-import, .craft-import *), :is(.container-sm):where(.craft-import, .craft-import *), :is(.container-xl):where(.craft-import, .craft-import *), :is(.container-xxl):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { --bs-gutter-x: 1.5rem; --bs-gutter-y: 0; width: 100%; padding-right: calc(var(--bs-gutter-x) * .5); padding-left: calc(var(--bs-gutter-x) * .5); margin-right: auto; margin-left: auto; }
+@media (min-width: 576px) {
+:is(:is(.container):where(.craft-import, .craft-import *), :is(.container-sm):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 540px; }
+}
+@media (min-width: 768px) {
+:is(:is(.container):where(.craft-import, .craft-import *), :is(.container-md):where(.craft-import, .craft-import *), :is(.container-sm):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 720px; }
+}
+@media (min-width: 992px) {
+:is(:is(.container):where(.craft-import, .craft-import *), :is(.container-lg):where(.craft-import, .craft-import *), :is(.container-md):where(.craft-import, .craft-import *), :is(.container-sm):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 960px; }
+}
+@media (min-width: 1200px) {
+:is(:is(.container):where(.craft-import, .craft-import *), :is(.container-lg):where(.craft-import, .craft-import *), :is(.container-md):where(.craft-import, .craft-import *), :is(.container-sm):where(.craft-import, .craft-import *), :is(.container-xl):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 1140px; }
+}
+@media (min-width: 1400px) {
+:is(:is(.container):where(.craft-import, .craft-import *), :is(.container-lg):where(.craft-import, .craft-import *), :is(.container-md):where(.craft-import, .craft-import *), :is(.container-sm):where(.craft-import, .craft-import *), :is(.container-xl):where(.craft-import, .craft-import *), :is(.container-xxl):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { max-width: 1320px; }
+}
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --bs-breakpoint-xs: 0; --bs-breakpoint-sm: 576px; --bs-breakpoint-md: 768px; --bs-breakpoint-lg: 992px; --bs-breakpoint-xl: 1200px; --bs-breakpoint-xxl: 1400px; }
+:is(:is(.row):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { --bs-gutter-x: 1.5rem; --bs-gutter-y: 0; display: flex; flex-wrap: wrap; margin-top: calc(-1 * var(--bs-gutter-y)); margin-right: calc(-.5 * var(--bs-gutter-x)); margin-left: calc(-.5 * var(--bs-gutter-x)); }
+:is(:is(.row > *):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { flex-shrink: 0; width: 100%; max-width: 100%; padding-right: calc(var(--bs-gutter-x) * .5); padding-left: calc(var(--bs-gutter-x) * .5); margin-top: var(--bs-gutter-y); }
+:is(:is(.col-12):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { flex: 0 0 auto; width: 100%; }
+:is(:is(.g-4):where(.craft-import, .craft-import *), :is(.gx-4):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { --bs-gutter-x: 1.5rem; }
+:is(:is(.g-4):where(.craft-import, .craft-import *), :is(.gy-4):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { --bs-gutter-y: 1.5rem; }
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --heavu-blue: #DDD; --heavu-orange: #DDD; --heavu-ink: #111111; --heavu-paper: #FFFFFF; --heavu-white: #FFFFFF; --heavu-body: "Manrope", sans-serif; --heavu-display: var(--heavu-body); --bs-font-sans-serif: var(--heavu-body); --bs-font-monospace: var(--heavu-body); --bs-body-font-family: Manrope,sans-serif; --bs-border-radius: 0; --bs-border-radius-sm: 0; --bs-border-radius-lg: 0; --bs-border-radius-xl: 0; --bs-border-radius-xxl: 0; --bs-border-radius-2xl: 0; --bs-border-radius-pill: 0; }
+:is(:is(*):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { box-sizing: border-box; }
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { color: var(--heavu-ink); font-family: Manrope, sans-serif; letter-spacing: 0.02em; }
+:is(:is(a):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { text-decoration: none; }
+:is(:is(body :where(*)):where(.craft-import, .craft-import *), :is(body :where(*)):where(.craft-import, .craft-import *)::before, :is(body :where(*)):where(.craft-import, .craft-import *)::after, :is(input):where(.craft-import, .craft-import *)::placeholder, :is(textarea):where(.craft-import, .craft-import *)::placeholder):is(#craft-section-140bx, #craft-section-140bx *) { letter-spacing: 0.02em; }
+:is(:is(.hero-reference):where(.craft-import, .craft-import *), :is(.hero-section-2):where(.craft-import, .craft-import *), :is(.body-section):where(.craft-import, .craft-import *), :is(.footer-section):where(.craft-import, .craft-import *), :is(.footer-section-2):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: relative; }
+:is(:where(.craft-import), :is(button):where(.craft-import, .craft-import *), :is(input):where(.craft-import, .craft-import *), :is(select):where(.craft-import, .craft-import *), :is(textarea):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-family: Manrope, sans-serif; letter-spacing: 0.02em; }
+:is(:is(body .reference-controls):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: absolute; inset: 50% 10px auto auto; z-index: 9999999; display: grid; gap: 10px; width: max-content; height: auto; min-width: 0px; min-height: 0px; margin: 0px; padding: 0px; border: 0px; background: transparent; align-content: start; transform: translateY(-50%); grid-template-columns: repeat(2, 60px) !important; }
+:is(:is(body .reference-controls > .reference-controls__link):where(.craft-import, .craft-import *), :is(body .reference-controls > .reference-controls__number):where(.craft-import, .craft-import *), :is(body .reference-controls > .reference-controls__multi):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { display: grid; width: 60px; height: 60px; min-width: 0px; max-width: 60px; min-height: 60px; max-height: 60px; margin: 0px; padding: 0px; box-sizing: border-box; place-items: center; border: 4px solid rgb(255, 255, 255); border-radius: 50%; background: rgb(17, 17, 17); font-family: Manrope, sans-serif; font-weight: 800; opacity: 0.7; text-align: center; transition: opacity 0.18s, background-color 0.18s, color 0.18s; color: rgb(255, 255, 255) !important; text-decoration: none !important; }
+:is(:is(body .reference-controls > .reference-controls__link:hover):where(.craft-import, .craft-import *), :is(body .reference-controls > .reference-controls__link:focus-visible):where(.craft-import, .craft-import *), :is(body .reference-controls > .reference-controls__number:hover):where(.craft-import, .craft-import *), :is(body .reference-controls > .reference-controls__number:focus-visible):where(.craft-import, .craft-import *), :is(body .reference-controls > .reference-controls__multi:hover):where(.craft-import, .craft-import *), :is(body .reference-controls > .reference-controls__multi:focus-visible):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { background: rgb(255, 255, 255); opacity: 1; outline: rgb(17, 17, 17) solid 2px; outline-offset: 2px; color: rgb(17, 17, 17) !important; }
+:is(:is(.reference-controls__number):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { padding: 0px; cursor: pointer; }
+:is(:is(.reference-controls__multi):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { padding: 0px; cursor: pointer; }
+@media (max-width: 800px) {
+:is(:is(body .reference-controls):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { right: 8px; gap: 7px; grid-template-columns: repeat(2, 52px) !important; }
+}
+@media (max-width: 800px) {
+:is(:is(body .reference-controls > .reference-controls__link):where(.craft-import, .craft-import *), :is(body .reference-controls > .reference-controls__number):where(.craft-import, .craft-import *), :is(body .reference-controls > .reference-controls__multi):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { width: 52px; height: 52px; min-height: 52px; max-width: 52px; max-height: 52px; border-width: 3px; }
+}
+:is(:is(body :where(h1, h2, h3, h4, h5, h6, p, a, button, input, select, textarea, label, li, small, summary, address, time, span, strong, b, em, cite, figcaption, blockquote, dt, dd, code, kbd, div, sup):not(:where(.column-content))):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-family: Manrope, sans-serif; }
+:is(:is(input:focus-visible):where(.craft-import, .craft-import *), :is(select:focus-visible):where(.craft-import, .craft-import *), :is(textarea:focus-visible):where(.craft-import, .craft-import *), :is(button:focus-visible):where(.craft-import, .craft-import *), :is(a:focus-visible):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { outline: rgb(221, 221, 221) solid 3px; outline-offset: 3px; }
+:is(:is(button):where(.craft-import, .craft-import *), :is(input[type="submit"]):where(.craft-import, .craft-import *), :is(input[type="button"]):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { min-height: 48px !important; }
+@media (prefers-reduced-motion: reduce) {
+:is(:is(*):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
+:is(:is(.new-body-section.barber-section-140bx):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { --section-unit: calc(var(--section-width) / 1077); background: rgb(17, 17, 17); color: rgb(255, 255, 255); }
+:is(:is(.new-body-section.barber-section-140bx > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { height: calc(967 * var(--section-unit)); }
+:is(:is(.barber-section-140bx > .reference-controls):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { top: 8px; transform: none; }
+:is(:is(.barber-section-140bx__benefits):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: absolute; top: calc(243 * var(--section-unit)); left: calc(60 * var(--section-unit)); width: calc(244 * var(--section-unit)); margin: 0px; padding: 0 0 calc(38 * var(--section-unit)); list-style: none; border-bottom: calc(1 * var(--section-unit)) solid #DDD; }
+:is(:is(.barber-section-140bx__benefits li):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { display: flex; height: calc(86 * var(--section-unit)); align-items: center; gap: calc(20 * var(--section-unit)); border-bottom: calc(1 * var(--section-unit)) solid #DDD; }
+:is(:is(.barber-section-140bx__benefits li:last-child):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { border: 0px; }
+:is(:is(.barber-section-140bx__benefits img):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { width: calc(49 * var(--section-unit)); height: auto; }
+:is(:is(body .barber-section-140bx__benefits span):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-family: Manrope, sans-serif; font-weight: 500 !important; }
+:is(:is(.barber-section-140bx__cta):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: absolute; top: 50%; right: 0px; left: auto; display: block; width: calc(175 * var(--section-unit)); aspect-ratio: 1 / 1; border: 2px solid rgb(221, 221, 221); border-radius: 50%; background: rgb(17, 17, 17); transform: translateY(-50%); }
+:is(:is(.barber-section-140bx__cta-ring):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: absolute; top: 50%; left: 50%; width: 49%; height: 49%; border: 2px solid rgb(221, 221, 221); border-radius: 50%; transform: translate(-50%, -50%); }
+:is(:is(.barber-section-140bx__cta svg):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { display: block; width: 100%; height: 100%; }
+:is(:is(.barber-section-140bx__cta text):where(.craft-import, .craft-import *), :is(.barber-section-140bx__cta textpath):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { fill: rgb(255, 255, 255); font-family: Manrope, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 5px; }
+:is(:is(.barber-section-140bx__cta-arrow):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { fill: none; stroke: rgb(221, 221, 221); stroke-width: 1.5; }
+:is(:is(.barber-section-140bx__media):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: absolute; z-index: 2; top: calc(95 * var(--section-unit)); right: 0px; width: 50vw; height: calc(540 * var(--section-unit)); }
+:is(:is(.barber-section-140bx__media-image):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: absolute; inset: 0px; background: url("../images/barber-140bx/barber-shop-interior-01.jpg") 75% center / cover no-repeat; pointer-events: none; }
+:is(:is(.barber-section-140bx__media > .barber-section-140bx__cta):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: absolute; top: 50%; right: auto; left: 0px; margin: 0px; transform: translate(-50%, -50%); }
+@media (max-width: 1000px) {
+:is(:is(.barber-section-140bx__media):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: relative; top: auto; right: auto; width: 100%; height: min(65vw, 320px); }
+}
+@media (max-width: 1000px) {
+:is(:is(.barber-section-140bx__media > .barber-section-140bx__cta):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { top: 0px; right: auto; left: 50%; transform: translate(-50%, -50%); }
+}
+@media (max-width: 700px) {
+:is(:is(.new-body-section.barber-section-140bx):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { --section-unit: 1px; background-position: 58% center; }
+}
+@media (max-width: 700px) {
+:is(:is(.new-body-section.barber-section-140bx > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { height: 760px; }
+}
+@media (max-width: 700px) {
+:is(:is(.barber-section-140bx__benefits):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { top: 160px; left: 24px; width: 244px; }
+}
+@media (max-width: 700px) {
+:is(:is(.barber-section-140bx__cta):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { top: 550px; right: 24px; left: auto; width: 145px; }
+}
+:is(:is(.new-body-section):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: relative; isolation: isolate; --section-unit: calc(var(--section-width) / 917); }
+:is(:is(body .new-body-section :where(h1, h2, h3, h4, p, a, button, label, li, small, span, strong, b, em, div, mark):not(:where(.column-content))):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-family: Manrope, sans-serif; }
+:is(:is(body main > section.new-body-section[class] :where(p, a, button, label, li, small, span, strong, b, em, input, select, textarea, summary, figcaption)):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-family: Manrope, sans-serif; }
+:is(:is(body main > section.new-body-section[class]):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-family: Manrope, sans-serif; }
+:is(:is(body main > section.new-body-section[class] :is(a, button):not(.reference-control)):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { min-height: 48px !important; }
+:is(:is(body main > section.new-body-section[class] button):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { min-width: 48px; }
+:is(:is(body main > section.new-body-section[class] :is(a, button, input, select, textarea):focus-visible):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { outline: rgb(221, 221, 221) solid 3px; outline-offset: 4px; }
+:is(:is(body main > section.new-body-section[class] > .reference-controls):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { width: max-content; }
+:is(:is(body main > section.new-body-section[class] > .reference-controls :is(a, button)):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { min-height: 52px !important; }
+:is(:is(body .new-body-section :is(h2, h3)):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-weight: 600; }
+:is(:is(body main > section.new-body-section[class] :is(a, button):not([class^="reference-controls"]):hover):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { filter: brightness(0.92); }
+@media (prefers-reduced-motion: no-preference) {
+:is(:is(.new-body-section :is(a, button):not([class^="reference-controls"])):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { transition: filter 0.16s; }
+}
+@media (max-width: 1000px) {
+:is(:is(.new-body-section.barber-section-140bx):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { --section-unit: 1px; background-position: 58% center; }
+}
+@media (max-width: 1000px) {
+:is(:is(.new-body-section.barber-section-140bx > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { height: auto; min-height: 760px; padding: 160px 24px 48px; }
+}
+@media (max-width: 1000px) {
+:is(:is(.barber-section-140bx__benefits):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: relative; top: auto; left: auto; width: min(300px, 100%); }
+}
+@media (max-width: 1000px) {
+:is(:is(.barber-section-140bx__benefits li):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { height: auto; min-height: 90px; padding: 12px 0px; }
+}
+@media (max-width: 1000px) {
+:is(:is(.barber-section-140bx__benefits img):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { flex-shrink: 0; }
+}
+@media (max-width: 1000px) {
+:is(:is(.barber-section-140bx__cta):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: relative; top: auto; right: auto; left: auto; width: 145px; margin: 44px 0px 0px auto; transform: none; }
+}
+@media (min-width: 1200px) {
+:is(:is(body main > section.barber-section-140bx[class]):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { --section-unit: calc(var(--section-width) / 1077); overflow: hidden; border-radius: 0px; }
+}
+@media (min-width: 1200px) {
+:is(:is(body main > section.barber-section-140bx[class] > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { height: calc(967 * var(--section-unit)) !important; min-height: 0px !important; padding: 0px !important; }
+}
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --section-width: 100vw; }
+@media (min-width: 576px) {
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --section-width: 540px; }
+}
+@media (min-width: 768px) {
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --section-width: 720px; }
+}
+@media (min-width: 992px) {
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --section-width: 960px; }
+}
+@media (min-width: 1200px) {
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --section-width: 1140px; }
+}
+@media (min-width: 1400px) {
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --section-width: 1320px; }
+}
+:is(:is(.layout-section):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: relative; width: 100%; overflow-x: clip; }
+:is(:is(.section-container):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: relative; }
+:is(:is(.section-content):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: relative; width: 100%; }
+@media (min-width: 992px) {
+:is(:is(body main > section.layout-section:is(.body-section-138, .barber-section-140bx, .body-section-141, .body-section-142, .body-section-143, .body-section-146, .body-section-147, .body-section-148, .body-section-149, .body-section-150) > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { width: auto; max-width: none; margin-inline: 0px; height: auto !important; padding-inline: 0px !important; }
+}
+@media (min-width: 992px) {
+:is(:is(body .barber-section-140bx__benefits):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { left: 0px; }
+}
+@media (min-width: 992px) {
+:is(:is(body .barber-section-140bx__cta):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { right: 0px; left: auto; }
+}
+@media (min-width: 992px) {
+:is(:is(body main > section.barber-section-140bx.layout-section > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { min-height: calc(967 * var(--section-unit)) !important; }
+}
+:is(:is(body .barber-section-140bx__copy):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: absolute; top: calc(95 * var(--section-unit)); left: 0px; width: calc(50% - 102.5 * var(--section-unit) - 24px); }
+:is(:is(body .barber-section-140bx__intro h2):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { margin: 0px 0px 24px; color: rgb(255, 255, 255); font-weight: 500; }
+:is(:is(body .barber-section-140bx__intro p):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { margin: 0px 0px 24px; color: rgb(255, 255, 255); }
+:is(:is(body .barber-section-140bx__benefits):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: static; display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 24px; width: 100%; padding: 0px; border: 0px; }
+:is(:is(body .barber-section-140bx__benefits li):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { height: auto; min-height: 100px; gap: 24px; padding: 12px 0px; }
+:is(:is(body .barber-section-140bx__benefits li:nth-child(n+3)):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { border-bottom: 0px; }
+:is(:is(body .barber-section-140bx__benefits img):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { flex: 0 0 49px; width: 49px; }
+@media (max-width: 1000px) {
+:is(:is(body .barber-section-140bx__copy):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { position: static; width: 100%; }
+}
+@media (max-width: 575px) {
+:is(:is(body .barber-section-140bx__benefits li):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 575px) {
+:is(:is(body .barber-section-140bx__benefits img):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { flex-basis: auto; }
+}
+@media (min-width: 1001px) {
+:is(:is(body main > section.barber-section-140bx.layout-section[data-reference-id="140bx"] > .section-container > .section-row > .section-column > .section-content):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { height: calc(540 * var(--section-unit)) !important; min-height: calc(540 * var(--section-unit)) !important; }
+}
+@media (min-width: 1001px) {
+:is(:is(body .barber-section-140bx[data-reference-id="140bx"] .barber-section-140bx__copy):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { top: 50%; transform: translateY(-50%); }
+}
+@media (min-width: 1001px) {
+:is(:is(body .barber-section-140bx[data-reference-id="140bx"] .barber-section-140bx__media):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { top: 0px; }
+}
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --type-hero: 44px; --type-h1: 40px; --type-h2: 34px; --type-h3: 30px; --type-h4: 26px; --type-h5: 22px; --type-h6: 18px; --type-lead: 18px; --type-body: 16px; --type-line-body: 1.8; --type-line-h1: 1.1; --type-line-h2: 1.2; --type-line-h3: 1.3; }
+@media (min-width: 768px) {
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --type-hero: 64px; --type-h1: 52px; --type-h2: 42px; --type-h3: 36px; --type-h4: 28px; --type-h5: 22px; --type-h6: 20px; --type-lead: 20px; }
+}
+@media (min-width: 1200px) {
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { --type-hero: 80px; --type-h1: 64px; --type-h2: 48px; --type-h3: 40px; --type-h4: 32px; --type-h5: 24px; --type-h6: 20px; --type-lead: 22px; }
+}
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { font-size: 16px; }
+:is(:where(.craft-import)):is(#craft-section-140bx, #craft-section-140bx *) { font-size: var(--type-body); line-height: var(--type-line-body); }
+:is(:is(h2):where(.craft-import, .craft-import *), :is(.h2):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-size: var(--type-h2); line-height: var(--type-line-h2); }
+:is(:is(p):where(.craft-import, .craft-import *), :is(blockquote):where(.craft-import, .craft-import *), :is(address):where(.craft-import, .craft-import *), :is(figcaption):where(.craft-import, .craft-import *), :is(label):where(.craft-import, .craft-import *), :is(legend):where(.craft-import, .craft-import *), :is(small):where(.craft-import, .craft-import *), :is(.small):where(.craft-import, .craft-import *), :is(input):where(.craft-import, .craft-import *), :is(select):where(.craft-import, .craft-import *), :is(textarea):where(.craft-import, .craft-import *), :is(button):where(.craft-import, .craft-import *), :is(.btn):where(.craft-import, .craft-import *), :is([role="button"]):where(.craft-import, .craft-import *), :is(summary):where(.craft-import, .craft-import *), :is(nav):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-size: var(--type-body); line-height: var(--type-line-body); }
+:is(:is(input):where(.craft-import, .craft-import *), :is(select):where(.craft-import, .craft-import *), :is(textarea):where(.craft-import, .craft-import *), :is(button):where(.craft-import, .craft-import *)):is(#craft-section-140bx, #craft-section-140bx *) { font-family: Manrope, sans-serif; }
+:is(.craft-import):is(#craft-section-140bx, #craft-section-140bx *) { position: relative; font-family: Manrope, sans-serif; --bs-font-sans-serif: Manrope,sans-serif; --bs-body-font-family: Manrope,sans-serif; --font-body: Manrope,sans-serif; --font-heading: Manrope,sans-serif; }
+:is(.craft-import .reference-controls):is(#craft-section-140bx, #craft-section-140bx *) { position: absolute; z-index: 2147483640; display: grid; grid-template-columns: repeat(2, 48px); gap: 6px; width: max-content; transform: none; }
+:is(.craft-import .reference-control):is(#craft-section-140bx, #craft-section-140bx *) { display: grid; place-items: center; box-sizing: border-box; width: 48px; height: 48px; min-width: 48px; min-height: 48px; padding: 0px; border: 3px solid rgb(255, 255, 255); border-radius: 50%; background: rgb(17, 17, 17); color: rgb(255, 255, 255); box-shadow: rgba(12, 12, 12, 0.2) 0px 3px 9px; font: 800 15px / 1 Manrope, sans-serif; text-decoration: none; margin: 0px !important; }
+:is(.craft-import .reference-control--number):is(#craft-section-140bx, #craft-section-140bx *) { background: rgb(255, 255, 255); color: rgb(17, 17, 17); }
+:is(.craft-import .reference-control:focus-visible):is(#craft-section-140bx, #craft-section-140bx *) { outline: rgb(221, 221, 221) solid 3px; outline-offset: 3px; }
+:is(input, select, textarea, button):is(#craft-section-140bx, #craft-section-140bx *) { accent-color: rgb(221, 221, 221); }
+:is(svg):is(#craft-section-140bx, #craft-section-140bx *) { fill: currentcolor; }
+@layer barbwoo-contrast {
+:is(img[src*="/barber-140bx/"]):is(#craft-section-140bx, #craft-section-140bx *) { filter: brightness(0) invert(0.0666667) !important; }
+}
+@layer barbwoo-contrast {
+:is(:is(#craft-section-140, #craft-section-140bx, #craft-section-140c) img[src*="/barber-140bx/"]):is(#craft-section-140bx, #craft-section-140bx *) { filter: brightness(0) invert(0.866667) !important; }
+}
+@layer barbwoo-contrast {
+:is(:is(#craft-section-140, #craft-section-140bx, #craft-section-140c) .barber-section-140bx__cta, :is(#craft-section-140, #craft-section-140bx, #craft-section-140c) .barber-section-140bx__cta-ring):is(#craft-section-140bx, #craft-section-140bx *) { color: rgb(221, 221, 221) !important; }
+}

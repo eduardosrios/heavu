@@ -257,6 +257,7 @@
 
   function addReferenceControls() {
     $("main > section[data-reference-id], body > footer[data-reference-id]").each(function () {
+      if ($(this).children(".reference-controls").length) return;
       const id = $(this).attr("data-reference-id");
       $(this).append(createReferenceControls(id, getReference(id)));
     });
