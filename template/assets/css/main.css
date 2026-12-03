@@ -6016,6 +6016,69 @@ body .body-section-53 button.body-section-53__more > .template-button__icon { he
 
 .body-section-72 { padding: 0 23px; background: #fff; color: #000; }.body-section-72__strip { height: 23px; margin: 0 -23px 20px; background: #49332e; }.body-section-72__panel { position: relative; height: 755px; overflow: hidden; border-radius: 0; background: #f1f7f0; }.body-section-72__machine { height: 555px; }.body-section-72__content { position: absolute; right: 0; bottom: -18px; left: 0; text-align: center; }.body-section-72__content p { margin: 0 0 26px;  font-weight: 700; }.body-section-72__content h2 { margin: 0;  font-weight: 700; letter-spacing: 0.02em;  }.body-section-72__panel > small { position: absolute; right: 26px; bottom: 21px;  letter-spacing: 0.02em; text-transform: uppercase; }
 
+body .body-section-73 .body-section-73__hero {
+  display: flex;
+  align-items: center;
+  height: auto;
+  min-height: calc(665 * var(--reference-unit, 1px));
+  padding-block: 48px;
+}
+body .body-section-73 .body-section-73__card {
+  --bs-gutter-x: 0;
+  --bs-gutter-y: 0;
+  position: relative;
+  top: auto;
+  left: auto;
+  width: 100%;
+  margin: 0;
+  padding: 24px;
+  align-items: stretch;
+}
+body .body-section-73 .body-section-73__card > .body-section-73__primary > .body-section-73__copy {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
+  padding: 12px 24px 12px 12px;
+}
+body .body-section-73 .body-section-73__card h2 {
+  margin: 0;
+  font-size: clamp(26px, 2.2vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+  white-space: normal;
+}
+body .body-section-73 .body-section-73__card p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+body .body-section-73 .body-section-73__card aside.body-section-73__summary {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 24px;
+  border-left: 12px solid #eeee00;
+}
+body .body-section-73 .body-section-73__summary > i { font-size: 48px; }
+body .body-section-73 .body-section-73__summary p { font-weight: 400; }
+@media (min-width: 992px) {
+  body .body-section-73 .body-section-73__primary { width: 60%; }
+  body .body-section-73 .body-section-73__secondary { width: 40%; }
+}
+@media (max-width: 991.98px) {
+  body .body-section-73 .body-section-73__card { row-gap: 24px; }
+  body .body-section-73 .body-section-73__card > .body-section-73__primary > .body-section-73__copy { padding: 0; }
+}
+
 .body-section-73 { background: #fff; color: #142f5b; }
 .body-section-73__header { height: 133px; }.body-section-73__brand { display: flex; align-items: center; gap: 14px; padding-left: 31px; color: #142f5b; text-decoration: none; }.body-section-73__brand > i { color: #ff5c16; font-size: 2.4rem; }.body-section-73__brand span {  font-weight: 700; }.body-section-73__brand small { display: block; margin-top: 3px;  font-weight: 400; }.body-section-73__nav-area { position: relative; background: #ff5b13; color: #fff; }.body-section-73__utility { display: flex; height: 60px; align-items: center; justify-content: space-between; padding: 0 43px; border-bottom: 1px solid rgba(255,255,255,.14); }.body-section-73__utility p { margin: 0;  font-weight: 700; }.body-section-73__utility p::after { display: block; width: 34px; margin-top: 17px; border-bottom: 2px solid #fff; content: ''; }.body-section-73__utility label { display: flex; align-items: center; gap: 100px;  }.body-section-73__nav-area nav { display: flex; gap: 28px; align-items: center; height: 73px; padding-left: 43px; }.body-section-73__nav-area nav a, .body-section-73__actions a { color: #fff;  font-weight: 700; text-decoration: none; }.body-section-73__actions { position: absolute; right: 40px; bottom: 15px; display: flex; align-items: center; gap: 29px; }.body-section-73__actions a:last-child { padding: 12px 15px; border: 2px solid #fff; }.body-section-73__hero { position: relative; height: 667px; background: #14262f url('../images/factory-floor.webp') center/cover no-repeat; }.body-section-73__previous { position: absolute; top: 48%; left: 48px; color: #fff;  text-decoration: none; }
 .body-section-73__card { position: absolute; top: 139px; left: max(13%, 208px); min-height: 387px; background: #fff; }
