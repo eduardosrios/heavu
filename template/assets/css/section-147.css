@@ -72,6 +72,18 @@ body .body-section-147 .body-section-147__card-link i {
   font-size: 18px !important;
 }
 
+@media (min-width: 992px) {
+  body .body-section-147 .body-section-147__intro {
+    display: grid;
+    /* The aside takes 3/9 of the row and the first card takes 2/9. */
+    grid-template-columns: minmax(0, 5fr) minmax(0, 4fr);
+  }
+
+  body .body-section-147 .body-section-147__body {
+    margin-top: var(--bs-gutter-y);
+  }
+}
+
 @media (max-width: 991.98px) {
   body main > section.body-section-147.layout-section > .section-container > .section-row > .section-column > .section-content {
     padding-top: 80px !important;
