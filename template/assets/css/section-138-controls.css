@@ -1,0 +1,30 @@
+#new-moving-services .body-section-138__cards article {
+    height: auto;
+    padding-bottom: 112px;
+}
+
+@layer portable-buttons {
+#new-moving-services .new-service-toggle {
+    left: 50%;
+    display: grid !important;
+    width: 56px !important;
+    height: 56px !important;
+    min-width: 56px !important;
+    min-height: 56px !important;
+    padding: 0 !important;
+    place-items: center !important;
+    justify-content: center !important;
+    border: 1px solid #ddd !important;
+    border-radius: 50% !important;
+    background: #fff !important;
+    color: #111 !important;
+    transform: translateX(-50%);
+}
+
+#new-moving-services .new-service-toggle i,
+#new-moving-services .new-service-toggle i::before {
+    color: #111 !important;
+    font-size: 16px !important;
+    line-height: 1 !important;
+}
+}
