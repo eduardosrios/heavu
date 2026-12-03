@@ -1,0 +1,388 @@
+/* Template-wide accent palette. Photographs and neutral surfaces keep their colors. */
+:root {
+  --bs-primary: #eeee00;
+  --bs-primary-rgb: 238, 238, 0;
+  --bs-link-color: #111;
+  --bs-link-hover-color: #111;
+  --bs-link-color-rgb: 17, 17, 17;
+  --bs-link-hover-color-rgb: 17, 17, 17;
+}
+
+/* Dark foregrounds accompany yellow fills and light surfaces. */
+body .body-section-73,
+body .body-section-91,
+body .body-section-135,
+body .body-section-135__cta,
+body .body-section-135__cta h2 span,
+body .body-section-135__cta p,
+body .new-body-section.body-section-158,
+body .new-body-section.body-section-161 {
+  color: #111;
+}
+
+body .body-section-73__card p { color: #666; }
+
+body .body-section-114 article > a i,
+body .body-section-123 .body-section-123__about p {
+  color: #111 !important;
+}
+
+body .body-section-108__cta > .layout-column:nth-child(2) i {
+  background: #111;
+  color: #fff;
+}
+
+body .body-section-51__controls button,
+body .body-section-51 .layout-column:nth-child(2) article,
+body .body-section-83 b span,
+body .body-section-91__copy > .body-section-91__devices,
+body .body-section-91__devices i,
+body .body-section-95 h2,
+body .body-section-95__logos a,
+body .body-section-95 i,
+body .body-section-101__controls a:first-child,
+body .body-section-106__cards i,
+body .body-section-106__impact strong,
+body .body-section-108__cta > .layout-column:nth-child(2) a,
+body .body-section-108__cta i,
+body .body-section-108__caption a,
+body .body-section-108__bottom b,
+body .body-section-114__services i,
+body .body-section-123__arrows,
+body .body-section-123__cards .layout-column:nth-child(2) article,
+body .body-section-123__about p,
+body .body-section-157 i.fa-play,
+body .body-section-134 header > p,
+body .body-section-134__grid a,
+body .body-section-135__industries > p,
+body .body-section-136 mark,
+body .body-section-142__intro > p,
+body .body-section-149 h2 span,
+body .body-section-152 .body-section-152__cta,
+body .body-section-154__list .body-section-154__meta i,
+body .body-section-161 .body-section-161__social a,
+body .body-section-163 h2 span,
+body .body-section-163 .body-section-163__toggle,
+body .body-section-164 h2,
+body .body-section-164 .body-section-164__intro p {
+  color: #111;
+}
+
+body .body-section-78__metrics article,
+body .body-section-78b .body-section-78__metrics article {
+  background: #eeee00 !important;
+}
+
+body .body-section-136__metrics article {
+  background: linear-gradient(135deg, #eee, #eeee00);
+}
+
+body main > section.body-section-143[class] .body-section-143__fields label {
+  border-color: #d1d1d1;
+}
+
+body button.template-button.body-section-158__button--outline {
+  --button-color: #111;
+  --button-border: #111;
+  --button-icon-color: #111;
+}
+
+body .body-section-135__cta button.template-button.template-button--action {
+  --button-background: #111;
+  --button-color: #fff;
+  --button-border: #111;
+  --button-icon-background: #fff;
+  --button-icon-color: #111;
+}
+
+/* Recolor existing portable presets without replacing their structures. */
+@layer portable-buttons {
+  button.template-action.template-action--9 > i.fa-solid.fa-arrow-right {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--10 > i.fa-solid.fa-arrow-right {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--11 > i.fa-solid.fa-arrow-right {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--13 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--14 {
+    border-top: 0px none #eeee00 !important;
+    border-right: 0px none #eeee00 !important;
+    border-bottom: 0px none #eeee00 !important;
+    border-left: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--14 > i.fa-solid.fa-circle-arrow-right {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--24 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--25 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--26 {
+    border-top: 2px solid #eeee00 !important;
+    border-right: 2px solid #eeee00 !important;
+    border-bottom: 2px solid #eeee00 !important;
+    border-left: 2px solid #eeee00 !important;
+  }
+  button.template-action.template-action--27 {
+    border-top: 2px solid #eeee00 !important;
+    border-right: 2px solid #eeee00 !important;
+    border-bottom: 2px solid #eeee00 !important;
+    border-left: 2px solid #eeee00 !important;
+  }
+  button.template-action.template-action--28 {
+    border-top: 0px none #eeee00 !important;
+    border-right: 0px none #eeee00 !important;
+    border-bottom: 0px none #eeee00 !important;
+    border-left: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--29 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--30 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--33 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--35 > i.fa-solid.fa-arrow-right {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--41 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--41 > i.fa-solid.fa-arrow-up-right-from-square {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--42 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--42 > i.fa-solid.fa-arrow-up-right-from-square {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--43 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--43 > i.fa-solid.fa-arrow-up-right-from-square {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--44 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--44 > i.fa-solid.fa-arrow-up-right-from-square {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--45 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--45 > i.fa-solid.fa-arrow-up-right-from-square {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--46 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--46 > i.fa-solid.fa-arrow-up-right-from-square {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--47 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--48 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--48 > i.fa-solid.fa-chevron-down {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--49 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--49 > i.fa-solid.fa-chevron-down {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--50 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--50 > i.fa-solid.fa-chevron-down {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--51 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--51 > i.fa-solid.fa-chevron-down {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--52 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--53 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--54 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--56 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--62 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--63 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--66 {
+    border-top: 1px solid #eeee00 !important;
+    border-right: 1px solid #eeee00 !important;
+    border-bottom: 1px solid #eeee00 !important;
+    border-left: 1px solid #eeee00 !important;
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--68 {
+    border-top: 2px solid #eeee00 !important;
+    border-right: 2px solid #eeee00 !important;
+    border-bottom: 2px solid #eeee00 !important;
+    border-left: 2px solid #eeee00 !important;
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--69 {
+    border-top: 2px solid #eeee00 !important;
+    border-right: 2px solid #eeee00 !important;
+    border-bottom: 2px solid #eeee00 !important;
+    border-left: 2px solid #eeee00 !important;
+  }
+  button.template-action.template-action--70 {
+    border-top: 2px solid #eeee00 !important;
+    border-right: 2px solid #eeee00 !important;
+    border-bottom: 2px solid #eeee00 !important;
+    border-left: 2px solid #eeee00 !important;
+  }
+  button.template-action.template-action--72 {
+    border-top: 2px solid #eeee00 !important;
+    border-right: 2px solid #eeee00 !important;
+    border-bottom: 2px solid #eeee00 !important;
+    border-left: 2px solid #eeee00 !important;
+  }
+  button.template-action.template-action--73 {
+    border-top: 2px solid #eeee00 !important;
+    border-right: 2px solid #eeee00 !important;
+    border-bottom: 2px solid #eeee00 !important;
+    border-left: 2px solid #eeee00 !important;
+  }
+  button.template-action.template-action--74 {
+    background-color: #eeee00 !important;
+  }
+  button.template-action.template-action--75 {
+    border-top: 0px none #eeee00 !important;
+    border-right: 0px none #eeee00 !important;
+    border-bottom: 0px none #eeee00 !important;
+    border-left: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--75 > i.fa-solid.fa-arrow-right {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--76 {
+    border-top: 0px none #eeee00 !important;
+    border-right: 0px none #eeee00 !important;
+    border-bottom: 0px none #eeee00 !important;
+    border-left: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+  button.template-action.template-action--76 > i.fa-solid.fa-arrow-up-right-from-square {
+    border: 0px none #eeee00 !important;
+    color: #eeee00 !important;
+  }
+}
+
+
+/* Raster UI accents follow the same palette without tinting photography. */
+body .body-section-140__benefits img[src*="/trust.webp"] {
+  filter: grayscale(1) sepia(1) saturate(12) hue-rotate(3deg);
+}
+
+body .body-section-76 .body-section-76__testimonial-link > .body-section-76__partner-icon {
+  filter: brightness(0);
+}
+
+/* Portable presets retain their contrast even when moved to another section. */
+@layer portable-buttons {
+  body main button.template-action:is(.template-action--4, .template-action--5, .template-action--7,
+    .template-action--28, .template-action--36, .template-action--37,
+    .template-action--39, .template-action--41, .template-action--42,
+    .template-action--43, .template-action--44, .template-action--45,
+    .template-action--46, .template-action--53),
+  body main button.template-action:is(.template-action--4, .template-action--5, .template-action--7,
+    .template-action--28, .template-action--36, .template-action--37,
+    .template-action--39, .template-action--41, .template-action--42,
+    .template-action--43, .template-action--44, .template-action--45,
+    .template-action--46, .template-action--53) > i.fa-solid[class] {
+    color: #111 !important;
+  }
+}
