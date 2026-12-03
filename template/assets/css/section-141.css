@@ -1,0 +1,100 @@
+/* Preserve the photo-filled S; keep both columns within Bootstrap's inner bounds. */
+body main > section.body-section-141.layout-section > .section-container > .section-row > .section-column > .section-content {
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 96px 0 !important;
+}
+
+body main > section.body-section-141.layout-section .body-section-141__letter {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1.1;
+  margin: 0;
+}
+
+body main > section.body-section-141.layout-section .body-section-141__letter-text {
+  box-sizing: border-box;
+  padding: 24px;
+  border: 24px solid #eeee00;
+  font-size: 122cqw;
+  font-weight: 600;
+  line-height: 1;
+}
+
+body main > section.body-section-141.layout-section .body-section-141__content {
+  width: 100%;
+  max-width: 580px;
+  margin: 0;
+  padding: 0 0 0 24px;
+}
+
+body main > section.body-section-141.layout-section h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(36px, 3.4vw, 52px) !important;
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -.025em;
+  word-spacing: normal;
+  text-transform: none;
+}
+
+body main > section.body-section-141.layout-section .body-section-141__description {
+  width: auto;
+  margin: 24px 0 0;
+  color: #bbb;
+  font-size: 18px !important;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+body main > section.body-section-141.layout-section .body-section-141__metrics {
+  margin-top: 16px;
+  margin-bottom: 40px;
+}
+
+body main > section.body-section-141.layout-section .body-section-141__metric {
+  padding: 24px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, .25);
+}
+
+body main > section.body-section-141.layout-section .body-section-141__metrics strong {
+  margin: 0;
+  color: #eeee00;
+  font-size: clamp(40px, 3.6vw, 56px) !important;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1.1;
+  letter-spacing: -.03em;
+}
+
+body main > section.body-section-141.layout-section .body-section-141__metrics p {
+  margin: 12px 0 0;
+  color: #bbb;
+  font-size: 16px !important;
+  font-weight: 400;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+@media (max-width: 1199.98px) {
+  body main > section.body-section-141.layout-section .body-section-141__content { padding-left: 0; }
+}
+
+@media (max-width: 991.98px) {
+  body main > section.body-section-141.layout-section > .section-container > .section-row > .section-column > .section-content {
+    padding: 144px 0 64px !important;
+  }
+  body main > section.body-section-141.layout-section .body-section-141__letter { aspect-ratio: 1 / 1; }
+  body main > section.body-section-141.layout-section .body-section-141__letter-text { font-size: 112cqw; }
+  body main > section.body-section-141.layout-section .body-section-141__content { max-width: none; padding-top: 16px; }
+}
+
+@media (max-width: 575.98px) {
+  body main > section.body-section-141.layout-section .body-section-141__letter-text { border-width: 16px; padding: 16px; }
+  body main > section.body-section-141.layout-section .body-section-141__description { font-size: 16px !important; }
+  body main > section.body-section-141.layout-section .body-section-141__metrics p { font-size: 14px !important; }
+  body main > section.body-section-141.layout-section .body-section-141__metrics { margin-bottom: 32px; }
+}
