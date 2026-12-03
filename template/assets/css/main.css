@@ -6072,8 +6072,19 @@ body .body-section-73 .body-section-73__card aside.body-section-73__summary {
   gap: 24px;
   padding: 24px;
   border-left: 12px solid #eeee00;
+  background: #eee;
 }
-body .body-section-73 .body-section-73__summary > i { font-size: 48px; }
+body .body-section-73 .body-section-73__summary-icon {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+body .body-section-73 .body-section-73__summary > button {
+  min-width: min(100%, 200px);
+  max-width: 100%;
+  justify-content: space-between;
+}
 body .body-section-73 .body-section-73__summary p { font-weight: 400; }
 @media (min-width: 992px) {
   body .body-section-73 .body-section-73__primary { width: 60%; }
