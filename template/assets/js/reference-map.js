@@ -257,6 +257,14 @@ window.heavuReferenceMap = Object.freeze({
     "cropped": "referencias/references-used/body-content/section 63/cutted-section/section.jpg",
     "original": "referencias/references-used/body-content/section 63/original/source.jpg"
   },
+  "63c": {
+    "cropped": "referencias/references-used/body-content/section 63/cutted-section/section.jpg",
+    "original": "referencias/references-used/body-content/section 63/original/source.jpg"
+  },
+  "63d": {
+    "cropped": "referencias/references-used/body-content/section 63/cutted-section/section.jpg",
+    "original": "referencias/references-used/body-content/section 63/original/source.jpg"
+  },
   "64": {
     "cropped": "referencias/references-used/body-content/section 64/cutted-section/section.png",
     "original": "referencias/references-used/body-content/section 64/original/source.png"
