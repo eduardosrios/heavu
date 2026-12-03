@@ -24,6 +24,7 @@ button.template-button.template-button--project-category {
     justify-content: center !important;
 }
 
+.body-section-96__categories > button.template-button--project-category:first-child,
 button.template-button--project-category:hover,
 button.template-button--project-category:focus-visible {
     --button-background: #fff;
