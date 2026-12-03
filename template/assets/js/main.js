@@ -536,10 +536,7 @@
   }
 
   function initCareerSlideshows() {
-    const mosaic = document.querySelector(".body-section-82__mosaic");
-    if (!mosaic) {
-      return;
-    }
+    document.querySelectorAll(".body-section-82__mosaic").forEach(function (mosaic) {
 
     const buttons = Array.from(mosaic.querySelectorAll(".body-section-82__slide-control"));
     const states = Array.from(mosaic.querySelectorAll(".body-section-82__slider")).map(function (slider) {
@@ -574,7 +571,7 @@
 
     function position(state, index) {
       const image = state.track.querySelectorAll("img")[index];
-      const imageBounds = image.getBoundingClientRect();
+      const imageBounds = (mosaic.closest(".body-section-82b") ? image.closest(".body-section-82__image-card") : image).getBoundingClientRect();
       const trackBounds = state.track.getBoundingClientRect();
       return state.slider.getBoundingClientRect().height / 2 - (imageBounds.top - trackBounds.top) - imageBounds.height / 2;
     }
@@ -735,6 +732,7 @@
       updatePlayback();
     }).observe(mosaic);
     layout();
+    });
   }
 
   document.querySelectorAll(".body-section-152__track").forEach(function (track) {
