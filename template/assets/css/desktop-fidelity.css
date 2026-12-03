@@ -1977,15 +1977,13 @@ body main > section.body-section-147[class] > .section-container > .section-row 
   body main > section.body-section-147[class] .body-section-147__card-link i { font-size: max(16px, calc(21 * var(--section-unit))) !important; }
 
   body main > section.body-section-148[class] { --section-unit: calc(var(--section-width) / 1400); }
-body main > section.body-section-148[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; min-height: calc(722 * var(--section-unit)) !important; padding: calc(17 * var(--section-unit)) 0 calc(45 * var(--section-unit)) !important; }
+body main > section.body-section-148[class] > .section-container > .section-row > .section-column > .section-content { height: auto !important; padding: calc(17 * var(--section-unit)) 0 0 !important; }
   body main > section.body-section-148[class] .body-section-148__eyebrow {   }
   body main > section.body-section-148[class] h2 { margin-top: calc(23 * var(--section-unit) - max(0px, 16px - 10 * var(--section-unit)) * 1.4); font-family: var(--heavu-body) !important;  font-weight: 400;  letter-spacing: 0.02em; }
   body main > section.body-section-148[class] h2 span { font-family: var(--heavu-body) !important; }
   body main > section.body-section-148.new-body-section[class] .body-section-148__explore { width: max-content; min-width: calc(123 * var(--section-unit)); height: max(44px, calc(32 * var(--section-unit))); min-height: 0 !important; padding: 0 calc(11 * var(--section-unit));   }
   .body-section-148__gallery { margin-top: calc(43 * var(--section-unit) - max(0px, 44px - 32 * var(--section-unit))); }
-  body main > section.body-section-148.new-body-section[class] .body-section-148__label { min-height: 0 !important; height: calc(37 * var(--section-unit)); padding: 0;   }
   body main > section.body-section-148[class] .body-section-148__label small {   }
-  body main > section.body-section-148[class] article:first-child .body-section-148__label { height: auto; min-height: calc(67 * var(--section-unit)) !important; padding: calc(9 * var(--section-unit)) calc(6 * var(--section-unit)); }
   body main > section.body-section-148.new-body-section[class] .body-section-148__play { width: max(44px, calc(39 * var(--section-unit))); height: max(44px, calc(39 * var(--section-unit))); min-height: 0 !important; }
   body main > section.body-section-148[class] .body-section-148__play i { font-size: max(16px, calc(13 * var(--section-unit))) !important; }
 
