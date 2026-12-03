@@ -1,0 +1,130 @@
+/* Real frame strips and the same circular SVG badge used in section 140. */
+body .body-section-146 .body-section-146__frame {
+  --frame-thickness: calc(6 * var(--section-unit));
+  background: none;
+}
+
+.body-section-146__frame-strip {
+  position: absolute;
+  background: #eeee00;
+}
+
+.body-section-146__frame-strip--left {
+  inset: 0 auto 0 0;
+  width: var(--frame-thickness);
+}
+
+.body-section-146__frame-strip--top-start {
+  top: 0;
+  left: 0;
+  width: calc(24 * var(--section-unit));
+  height: var(--frame-thickness);
+}
+
+.body-section-146__frame-strip--top-end {
+  top: 0;
+  right: 0;
+  left: calc(164 * var(--section-unit));
+  height: var(--frame-thickness);
+}
+
+.body-section-146__frame-strip--right-top,
+.body-section-146__frame-strip--right-bottom {
+  right: 0;
+  width: var(--frame-thickness);
+  height: calc(54 * var(--section-unit));
+}
+
+.body-section-146__frame-strip--right-top { top: 0; }
+.body-section-146__frame-strip--right-bottom { bottom: 0; }
+
+.body-section-146__frame-strip--bottom {
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: var(--frame-thickness);
+}
+
+body .body-section-146 .body-section-146__badge {
+  position: absolute;
+  z-index: 1;
+  top: calc(45 * var(--section-unit));
+  right: auto;
+  left: calc(24 * var(--section-unit));
+  width: calc(140 * var(--section-unit));
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0;
+  border: 2px solid #eeee00;
+  border-radius: 50%;
+  background: #111313;
+  transform: none;
+}
+
+body .body-section-146 .body-section-146__badge::before,
+body .body-section-146 .body-section-146__badge::after {
+  content: none;
+}
+
+.body-section-146__badge .body-section-140__cta-ring {
+  border-color: #eeee00;
+}
+
+.body-section-146__badge .body-section-140__cta-arrow {
+  stroke: #eeee00;
+}
+
+body main > section.body-section-146[class] .body-section-146__quote {
+  --button-color: #111;
+  --button-icon-color: #111;
+  width: max-content;
+}
+
+body main > section.body-section-146[class] .body-section-146__quote > i {
+  font-size: 18px !important;
+  transform: none;
+}
+
+.body-section-146__badge:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+@media (min-width: 701px) and (max-width: 991px) {
+  body .body-section-146 .body-section-146__frame,
+  body main > section.body-section-146[class] .body-section-146__quote {
+    left: 0;
+  }
+
+  body main > section.body-section-146[class] h2 {
+    left: calc(27 * var(--section-unit));
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  body main > section.body-section-146[class] .body-section-146__subtitle {
+    left: calc(28 * var(--section-unit));
+  }
+}
+
+@media (max-width: 700px) {
+  body main > section.body-section-146[class] {
+    --section-unit: 1px;
+  }
+
+  body main > section.body-section-146[class] > .section-container > .section-row > .section-column > .section-content {
+    height: 550px !important;
+    min-height: 550px !important;
+  }
+
+  body .body-section-146 .body-section-146__badge {
+    top: 120px;
+    left: 48px;
+  }
+
+  body main > section.body-section-146[class] h2 {
+    max-width: calc(100% - 50px);
+    font-size: clamp(28px, 7vw, 42px);
+    line-height: 1.2;
+  }
+}
