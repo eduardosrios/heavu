@@ -1,13 +1,20 @@
 /* Section 76: neighboring cards share the current photo/detail position. */
 body .body-section-76 .body-section-76__partner-grid {
-    --partner-icon-size: 56px;
+    --partner-icon-size: 64px;
+}
+body .body-section-76 .body-section-76__partner-link,
+body .body-section-76 .body-section-76__testimonial-link {
+    box-sizing: border-box;
+    width: var(--partner-icon-size);
+    height: var(--partner-icon-size);
+    padding: 12px;
 }
 body .body-section-76 .body-section-76__partner-icon {
     position: static;
     inset: auto;
     display: block;
-    width: 56px;
-    height: 56px;
+    width: 100%;
+    height: 100%;
     object-fit: contain;
 }
 body .body-section-76 .body-section-76__testimonial-link > .body-section-76__partner-icon {
