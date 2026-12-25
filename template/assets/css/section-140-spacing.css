@@ -9,3 +9,27 @@
     --assurance-copy-offset: 95;
   }
 }
+
+/* 140d keeps the original layout with its badge centered over the image. */
+body .body-section-140d .body-section-140__media > .body-section-140__cta {
+  top: 50%;
+  right: auto;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@media (min-width: 1001px) {
+  body main > section.body-section-140d.layout-section > .section-container > .section-row > .section-column > .section-content {
+    height: calc(540 * var(--section-unit)) !important;
+    min-height: calc(540 * var(--section-unit)) !important;
+  }
+
+  body .body-section-140d .body-section-140__copy {
+    top: calc(270 * var(--section-unit));
+    transform: translateY(-50%);
+  }
+
+  body .body-section-140d .body-section-140__media {
+    top: 0;
+  }
+}

@@ -1,6 +1,126 @@
 (function ($) {
   "use strict";
 
+  const media126Sources = {
+    "Stainless Steels": "https://img.magnific.com/premium-photo/photography-lying-polished-steel-rods_862994-536280.jpg?w=739",
+    "Zinc Coating": "https://img.magnific.com/free-photo/silver-metallic-background-with-ventilation-holes_23-2148722009.jpg?w=739",
+    "Rail Steels": "https://img.magnific.com/premium-photo/interlocking-gears-bolts-symbolizing-precision-innovation-engineering-firm_994764-186762.jpg?w=739",
+    "Bearing Steels": "https://img.magnific.com/premium-photo/texture-steel-black-metallic-modern-background_263512-7788.jpg?w=739",
+    "Knife Steels": "https://img.magnific.com/premium-photo/stack-silver-books-with-word-top_783884-252583.jpg?w=739"
+  };
+  document.querySelectorAll(".body-section-126").forEach(function (section) {
+    const video = section.querySelector(".body-section-126__video");
+    const initial = video && video.querySelector("img");
+    const links = [...section.querySelectorAll(".body-section-126__media a")];
+    if (!initial || !links.length) return;
+    const selected = links.find(function (link) { return link.classList.contains("is-active"); });
+    if (selected) initial.alt = selected.querySelector("span").textContent.trim() + " — industrial manufacturing";
+    const alternate = initial.cloneNode();
+    initial.classList.add("body-section-126__preview", "is-current");
+    alternate.classList.add("body-section-126__preview");
+    alternate.alt = "";
+    alternate.setAttribute("aria-hidden", "true");
+    video.insertBefore(alternate, initial.nextSibling);
+    let current = initial;
+    let request = 0;
+    let fading = Promise.resolve();
+
+    async function select(link) {
+      const label = link.querySelector("span").textContent.trim();
+      const source = media126Sources[label];
+      if (!source) return;
+      const revision = ++request;
+      links.forEach(function (item) {
+        item.classList.toggle("is-active", item === link);
+        if (item === link) item.setAttribute("aria-current", "true");
+        else item.removeAttribute("aria-current");
+      });
+      if (current.src === new URL(source, document.baseURI).href) return;
+      const preload = new Image();
+      preload.src = source;
+      try { await preload.decode(); } catch (_) { return; }
+      await fading;
+      if (revision !== request) return;
+      const next = current === initial ? alternate : initial;
+      next.src = source;
+      try { await next.decode(); } catch (_) { return; }
+      if (revision !== request) return;
+      initial.alt = label + " — industrial manufacturing";
+      // Resolve the hidden layer's style before starting its fade.
+      getComputedStyle(next).opacity;
+      requestAnimationFrame(function () {
+        if (revision !== request) return;
+        current.classList.remove("is-current");
+        next.classList.add("is-current");
+        current = next;
+        fading = Promise.all(next.getAnimations().map(function (animation) {
+          return animation.finished.catch(function () {});
+        }));
+      });
+    }
+    links.forEach(function (link) {
+      if (link.classList.contains("is-active")) link.setAttribute("aria-current", "true");
+      link.addEventListener("mouseenter", function () { select(link); });
+      link.addEventListener("focus", function () { select(link); });
+      link.addEventListener("click", function (event) { event.preventDefault(); select(link); });
+    });
+  });
+
+  document.querySelectorAll(".body-section-163__questions").forEach(function (questions) {
+    const items = [...questions.querySelectorAll("details")];
+    const desired = new WeakMap();
+    const closeTimers = new WeakMap();
+    const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+    let pendingOpenTimer;
+
+    function close(item) {
+      clearTimeout(closeTimers.get(item));
+      desired.set(item, false);
+      item.classList.remove("is-expanded");
+      if (reducedMotion.matches) item.open = false;
+      else closeTimers.set(item, setTimeout(function () {
+        if (!desired.get(item)) item.open = false;
+      }, 300));
+    }
+
+    function open(item) {
+      clearTimeout(closeTimers.get(item));
+      desired.set(item, true);
+      item.open = true;
+      if (reducedMotion.matches) item.classList.add("is-expanded");
+      else requestAnimationFrame(function () {
+        if (desired.get(item)) item.classList.add("is-expanded");
+      });
+    }
+
+    items.forEach(function (item) {
+      if (item.open) item.classList.add("is-expanded");
+      item.querySelector("summary").addEventListener("click", function (event) {
+        event.preventDefault();
+        clearTimeout(pendingOpenTimer);
+        if (desired.get(item) || item.classList.contains("is-expanded")) close(item);
+        else {
+          const closing = items.filter(function (other) { return other !== item && other.open; });
+          closing.forEach(close);
+          if (closing.length && !reducedMotion.matches) {
+            pendingOpenTimer = setTimeout(function () { open(item); }, 300);
+          } else open(item);
+        }
+      });
+    });
+    questions.closest(".body-section-163").querySelectorAll(".body-section-163__category").forEach(function (category) {
+      category.addEventListener("click", function () {
+        const item = items.find(function (candidate) { return "#" + candidate.id === category.getAttribute("href"); });
+        if (!item) return;
+        clearTimeout(pendingOpenTimer);
+        items.filter(function (other) { return other !== item; }).forEach(close);
+        open(item);
+        item.querySelector("summary").focus({ preventScroll: true });
+      });
+    });
+    questions.classList.add("is-animated");
+  });
+
   $(document).on("click", ".body-section-138 .new-service-toggle", function () {
     const expanded = this.getAttribute("aria-expanded") !== "true";
     const details = document.getElementById(this.getAttribute("aria-controls"));

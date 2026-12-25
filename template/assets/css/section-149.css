@@ -1,21 +1,115 @@
-/* Impact cards retain their design when reordered. */
+/* One highlighted strategy card; the second card is the resting selection. */
+body .body-section-149 .body-section-149__grid > .layout-column {
+  height: 400px;
+}
+
+body .body-section-149 .body-section-149__grid article {
+  --card-padding: 36px;
+  position: relative;
+  top: 0;
+  display: block;
+  height: 100%;
+  min-height: 0;
+  padding: var(--card-padding);
+  overflow: hidden;
+  isolation: isolate;
+  background: #000;
+  transition: top 450ms, height 450ms;
+}
+
 body .body-section-149 .body-section-149__grid .body-section-149__impact {
   background: #191918;
 }
 
-body .body-section-149 .body-section-149__impact h3 {
-  margin-top: calc(28 * var(--section-unit));
+body .body-section-149 .body-section-149__grid .body-section-149__impact--featured {
+  background: #232323;
+}
+
+.body-section-149__background {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1);
+  opacity: 0;
+  transition: opacity 450ms;
+}
+
+body .body-section-149 .body-section-149__icon {
+  position: absolute;
+  top: var(--card-padding);
+  left: var(--card-padding);
+  margin: 0;
+  filter: invert(1);
+  transition: opacity 450ms;
+}
+
+body .body-section-149 .body-section-149__grid article.body-section-149__card h3 {
+  position: absolute;
+  top: 104px;
+  inset-inline: var(--card-padding);
+  margin: 0;
+  font-size: 20px;
   font-weight: 500;
+  line-height: 1.5;
+  transform: translateY(0);
+  transition: top 450ms, transform 450ms;
 }
 
 body .body-section-149 .body-section-149__action {
-  right: 24px;
-  bottom: 24px;
+  position: absolute;
+  top: calc(100% - 80px);
+  right: auto;
+  bottom: auto;
+  left: var(--card-padding);
+  max-width: calc(100% - 2 * var(--card-padding));
+  margin: 0;
+  transition: top 450ms;
 }
 
-@media (min-width: 992px) and (max-width: 1199.98px) {
-  body .body-section-149 .body-section-149__grid h3 {
-    font-size: 20px;
-    line-height: 1.5;
+body .body-section-149 .body-section-149__grid article.is-active {
+  top: -28px;
+  height: calc(100% + 56px);
+}
+
+body .body-section-149 article.is-active .body-section-149__background {
+  opacity: 1;
+}
+
+body .body-section-149 article.is-active .body-section-149__icon {
+  opacity: 0;
+}
+
+body .body-section-149 .body-section-149__grid article.is-active h3 {
+  top: 100%;
+  transform: translateY(calc(-100% - var(--card-padding)));
+}
+
+body .body-section-149 article.is-active .body-section-149__action {
+  top: var(--card-padding);
+}
+
+/* Keep the requested feedback animated under the global reduced-motion reset. */
+body .body-section-149 .body-section-149__grid :is(article, h3, .body-section-149__background, .body-section-149__icon, .body-section-149__action) {
+  transition-duration: 450ms !important;
+  transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+}
+
+@media (max-width: 1199.98px) {
+  body .body-section-149 .body-section-149__grid article {
+    --card-padding: 24px;
+  }
+
+  .body-section-149 button.template-button.template-button--action {
+    --button-gap: 12px;
+    --button-padding: 0 12px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .body-section-149__grid {
+    row-gap: 56px;
   }
 }

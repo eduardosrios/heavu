@@ -1,9 +1,9 @@
-/* Barber 74x consultation variant; keep the original section 74 independent. */
-#layout-consultation-b > .section-container > .section-row > .section-column > .section-content {
+/* Consultation variants share their layout and interactions; section 74 stays independent. */
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) > .section-container > .section-row > .section-column > .section-content {
   padding-inline: 0;
 }
 
-#layout-consultation-b .body-section-74__panel {
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__panel {
   --bs-gutter-x: 24px;
   --bs-gutter-y: 0;
   border-top: 12px solid #eeee00;
@@ -13,10 +13,10 @@
   row-gap: 0;
 }
 
-#layout-consultation-b .body-section-74__copy { padding-inline: 12px; }
-#layout-consultation-b .body-section-74__panel h2 { margin-bottom: calc(40 * var(--reference-unit)); }
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__copy { padding-inline: 12px; }
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__panel h2 { margin-bottom: calc(40 * var(--reference-unit)); }
 
-#layout-consultation-b .body-section-74__circles {
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__circles {
   --cta-circle-size: 200px;
   --cta-circle-small-size: calc(var(--cta-circle-size) - 30px);
   display: flex;
@@ -28,7 +28,7 @@
   margin-inline: auto;
 }
 
-#layout-consultation-b :is(.body-section-74__explore, .body-section-74__cta) {
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) :is(.body-section-74__explore, .body-section-74__cta) {
   position: relative;
   inset: auto;
   display: flex;
@@ -47,7 +47,7 @@
   transition: flex-basis 350ms ease, width 350ms ease, height 350ms ease, background-color 350ms ease, color 350ms ease !important;
 }
 
-#layout-consultation-b .body-section-74__explore {
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__explore {
   z-index: 1;
   flex-basis: var(--cta-circle-small-size);
   width: var(--cta-circle-small-size);
@@ -56,7 +56,7 @@
   color: #111;
 }
 
-#layout-consultation-b .body-section-74__cta {
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__cta {
   z-index: 2;
   margin: 0 0 0 -30px;
   padding: 24px;
@@ -65,11 +65,11 @@
   line-height: 1.6;
 }
 
-#layout-consultation-b .body-section-74__cta span {
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__cta span {
   transition: font-size 350ms ease, transform 350ms ease;
 }
 
-#layout-consultation-b :is(.body-section-74__explore, .body-section-74__cta) i {
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) :is(.body-section-74__explore, .body-section-74__cta) i {
   display: grid;
   width: 36px;
   height: 36px;
@@ -85,9 +85,9 @@
   transition: background-color 350ms ease, color 350ms ease;
 }
 
-#layout-consultation-b .body-section-74__explore i { display: none; }
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__explore i { display: none; }
 
-#layout-consultation-b .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore {
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore {
   z-index: 2;
   flex-basis: var(--cta-circle-size);
   width: var(--cta-circle-size);
@@ -96,7 +96,7 @@
   color: #111;
 }
 
-#layout-consultation-b .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta {
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta {
   z-index: 1;
   flex-basis: var(--cta-circle-small-size);
   width: var(--cta-circle-small-size);
@@ -105,32 +105,74 @@
   color: #111;
 }
 
-#layout-consultation-b .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta i { display: none; }
-#layout-consultation-b .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore i { display: grid; }
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta i { display: none; }
+:is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore i { display: grid; }
 
 @media (max-width: 1399.98px) {
-  #layout-consultation-b .body-section-74__circles { --cta-circle-size: clamp(160px, calc(14vw + 10px), 200px); }
-  #layout-consultation-b :is(.body-section-74__explore, .body-section-74__cta) {
+  :is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__circles { --cta-circle-size: clamp(160px, calc(14vw + 10px), 200px); }
+  :is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) :is(.body-section-74__explore, .body-section-74__cta) {
     gap: 8px;
     padding: 12px;
     line-height: 1.3;
   }
-  #layout-consultation-b .body-section-74__cta span { white-space: nowrap; }
-  #layout-consultation-b .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta span {
+  :is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__cta span { white-space: nowrap; }
+  :is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta span {
     font-size: 14px;
     transform: translateX(12px);
   }
 }
 
 @media (min-width: 992px) {
-  #layout-consultation-b .body-section-74__panel { padding-inline: 36px; }
-  #layout-consultation-b .body-section-74__circles { margin-inline: auto 0; }
+  :is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__panel { padding-inline: 36px; }
+  :is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__circles { margin-inline: auto 0; }
 }
 
 @media (max-width: 991.98px) {
-  #layout-consultation-b .body-section-74__panel { padding-inline: 12px; }
+  :is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__panel { padding-inline: 12px; }
 }
 
 @media (min-width: 576px) and (max-width: 991.98px) {
-  #layout-consultation-b .body-section-74__panel { min-height: 480px; }
+  :is(#layout-consultation-b, #layout-consultation-c, #layout-consultation-d) .body-section-74__panel { min-height: 480px; }
+}
+/* Keep the following section's negative gutter behind this section's spacing. */
+:is(#layout-consultation-c, #layout-consultation-d) {
+  isolation: isolate;
+  z-index: 1;
+}
+
+/* Match section 74's Explore circle, including its border-box diameter. */
+#layout-consultation-c .body-section-74__explore {
+  --outline-circle-size: min(200px, calc((100vw - 72px) * .54054054));
+  flex-basis: var(--outline-circle-size);
+  width: var(--outline-circle-size);
+  height: var(--outline-circle-size);
+  border: 10px solid #fff;
+  background: #111;
+  color: #fff;
+}
+
+#layout-consultation-c .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore {
+  flex-basis: var(--outline-circle-size);
+  width: var(--outline-circle-size);
+  height: var(--outline-circle-size);
+}
+
+/* Section 74's desktop circle follows its Bootstrap container and column. */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  #layout-consultation-c .body-section-74__explore {
+    --outline-circle-size: calc((960px - 72px) / 3 * .54054054);
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  #layout-consultation-c .body-section-74__explore {
+    --outline-circle-size: calc((1140px - 72px) / 3 * .54054054);
+  }
+}
+
+/* Keep section 74b's smaller Explore diameter with section 74c's outline. */
+#layout-consultation-d .body-section-74__explore {
+  border: 10px solid #fff;
+  background: #111;
+  color: #fff;
 }

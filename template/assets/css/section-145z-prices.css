@@ -1,0 +1,93 @@
+/* Match the Gym feature-card headings on desktop. */
+@media (min-width: 992px) {
+  #heavu-import-145z#heavu-import-145z .signature-treatment-categories > a:not(.signature-treatments-shop) > .bootstrap-column-content {
+    font-family: Manrope, sans-serif;
+    font-size: 20px !important;
+    font-weight: 400;
+    line-height: 1.08 !important;
+    letter-spacing: -.035em !important;
+  }
+}
+
+/* Use the same black circular button and white label as Gym. */
+#heavu-import-145z .signature-treatment-categories > .signature-treatments-shop {
+  background: #111;
+  color: #fff;
+}
+
+#heavu-import-145z .signature-treatments-shop > .bootstrap-column-content {
+  color: #fff !important;
+}
+
+/* Category prices share the amounts shown in the service list. */
+#heavu-import-145z .signature-treatment-categories > a:not(.signature-treatments-shop) {
+  position: relative;
+  background: #fff;
+}
+
+#heavu-import-145z .signature-treatment-category-price {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 4px;
+  color: #111;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(28px, 6.6666666667vw, 96px);
+  font-weight: 400;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+#heavu-import-145z .signature-treatment-category-price__currency {
+  flex: none;
+  font-size: clamp(12px, 1.9444444444vw, 28px);
+  margin-top: .35em;
+}
+
+#heavu-import-145z .signature-treatment-category-price__amount {
+  font: inherit;
+}
+
+/* Outrank imported section-wide typography rules only for these prices. */
+#heavu-import-145z#heavu-import-145z :is(.signature-treatment-category-price, .signature-treatment-category-price__amount) {
+  line-height: 1 !important;
+  letter-spacing: -.04em !important;
+}
+
+#heavu-import-145z#heavu-import-145z .signature-treatment-category-price__currency {
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+}
+
+/* One intrinsic price column keeps every panel as wide as the largest price. */
+#heavu-import-145z .signature-treatment-prices {
+  grid-template-columns: minmax(0, 1fr) max-content;
+}
+
+#heavu-import-145z .signature-treatment-prices > li {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: stretch;
+  padding-inline: 24px;
+}
+
+#heavu-import-145z .signature-treatment-prices > li > span:first-child {
+  align-self: center;
+  min-width: 0;
+}
+
+#heavu-import-145z .signature-treatment-price-tag {
+  display: inline-flex;
+  align-items: end;
+  justify-content: end;
+  box-sizing: border-box;
+  padding: 14px 24px;
+  margin-right: -24px;
+  min-width: 68px;
+  background: rgba(255, 255, 255, .1);
+  white-space: nowrap;
+  text-align: right;
+}

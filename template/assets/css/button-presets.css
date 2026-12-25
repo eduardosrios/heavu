@@ -1,0 +1,3719 @@
+/* Context-free presets preserve each existing action design when copied. */
+@layer portable-buttons {
+
+button.template-action { appearance: none; cursor: pointer; box-sizing: border-box; vertical-align: middle; transition: background-color 300ms ease, color 300ms ease, border-color 300ms ease; }
+
+button.template-action:focus-visible { outline: 2px solid #eeee00; outline-offset: 3px; }
+
+button.template-action.template-action--1 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 16px !important;
+  height: 16px !important;
+  width: 32px !important;
+  min-width: 32px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--1 > i.fa-solid.fa-chevron-down {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--2 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 16px !important;
+  height: 16px !important;
+  width: 32px !important;
+  min-width: 32px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--2 > i.fa-solid.fa-chevron-down {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--3 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  padding-top: 8px !important;
+  padding-right: 8px !important;
+  padding-bottom: 8px !important;
+  padding-left: 8px !important;
+  border-top: 1px solid rgb(209, 209, 209) !important;
+  border-right: 0px none rgb(0, 0, 0) !important;
+  border-bottom: 0px none rgb(0, 0, 0) !important;
+  border-left: 0px none rgb(0, 0, 0) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(0, 0, 0) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--3 > i.fa-solid.fa-circle-plus {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 32.5px !important;
+  height: 26px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(0, 0, 0) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(0, 0, 0) !important;
+  font-size: 26px !important;
+  line-height: 26px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--4 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 1px !important;
+  padding-right: 6px !important;
+  padding-bottom: 1px !important;
+  padding-left: 6px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  width: 45.375px !important;
+  min-width: 45.375px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--4 > i.fa-solid.fa-arrow-left {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--5 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 1px !important;
+  padding-right: 6px !important;
+  padding-bottom: 1px !important;
+  padding-left: 6px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  width: 45.375px !important;
+  min-width: 45.375px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--5 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--6 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-block !important;
+  min-height: 28.7969px !important;
+  height: 28.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--6 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 6.875px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--7 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-block !important;
+  min-height: 28.7969px !important;
+  height: 28.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--7 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 6.875px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--8 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-block !important;
+  min-height: 28.7969px !important;
+  height: 28.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--8 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 6.875px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--9 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 12.8333px !important;
+  padding-right: 12.8333px !important;
+  padding-bottom: 12.8333px !important;
+  padding-left: 12.8333px !important;
+  border-top: 1px solid rgb(237, 237, 237) !important;
+  border-right: 0px none rgb(24, 24, 24) !important;
+  border-bottom: 0px none rgb(24, 24, 24) !important;
+  border-left: 0px none rgb(24, 24, 24) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(24, 24, 24) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 55.4531px !important;
+  height: 55.4531px !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--9 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 7.33333px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 42, 49) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 42, 49) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--10 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 12.8333px !important;
+  padding-right: 12.8333px !important;
+  padding-bottom: 12.8333px !important;
+  padding-left: 12.8333px !important;
+  border-top: 1px solid rgb(237, 237, 237) !important;
+  border-right: 0px none rgb(24, 24, 24) !important;
+  border-bottom: 0px none rgb(24, 24, 24) !important;
+  border-left: 0px none rgb(24, 24, 24) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(24, 24, 24) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 55.4531px !important;
+  height: 55.4531px !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--10 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 7.33333px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 42, 49) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 42, 49) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--11 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 12.8333px !important;
+  padding-right: 12.8333px !important;
+  padding-bottom: 12.8333px !important;
+  padding-left: 12.8333px !important;
+  border-top: 1px solid rgb(237, 237, 237) !important;
+  border-right: 0px none rgb(24, 24, 24) !important;
+  border-bottom: 0px none rgb(24, 24, 24) !important;
+  border-left: 0px none rgb(24, 24, 24) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(24, 24, 24) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 55.4531px !important;
+  height: 55.4531px !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--11 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 7.33333px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 42, 49) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 42, 49) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--12 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 28.7969px !important;
+  height: 28.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--13 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 16.531px !important;
+  padding-right: 28.9292px !important;
+  padding-bottom: 16.531px !important;
+  padding-left: 28.9292px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(255, 91, 19) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: capitalize !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-block !important;
+  min-height: 61.8281px !important;
+  height: 61.8281px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--14 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 91, 19) !important;
+  border-right: 0px none rgb(255, 91, 19) !important;
+  border-bottom: 0px none rgb(255, 91, 19) !important;
+  border-left: 0px none rgb(255, 91, 19) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 91, 19) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  min-height: 22px !important;
+  height: 22px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--14 > i.fa-solid.fa-circle-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 91, 19) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 91, 19) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--15 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(53, 53, 53) !important;
+  border-right: 1px solid rgb(53, 53, 53) !important;
+  border-bottom: 1px solid rgb(53, 53, 53) !important;
+  border-left: 1px solid rgb(53, 53, 53) !important;
+  border-radius: 0px !important;
+  background-color: rgb(0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  width: 44px !important;
+  min-width: 44px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--15 > i.fa-solid.fa-chevron-left {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--16 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(53, 53, 53) !important;
+  border-right: 1px solid rgb(53, 53, 53) !important;
+  border-bottom: 1px solid rgb(53, 53, 53) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  width: 44px !important;
+  min-width: 44px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--16 > i.fa-solid.fa-chevron-right {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--17 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 16.5229px !important;
+  padding-right: 26.9263px !important;
+  padding-bottom: 16.5229px !important;
+  padding-left: 26.9263px !important;
+  border-top: 1px solid rgb(255, 255, 255) !important;
+  border-right: 1px solid rgb(255, 255, 255) !important;
+  border-bottom: 1px solid rgb(255, 255, 255) !important;
+  border-left: 1px solid rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-block !important;
+  min-height: 63.8281px !important;
+  height: 63.8281px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--17 > i.fa-solid.fa-chevron-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 14.6871px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--18 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(255, 255, 255) !important;
+  border-right: 1px solid rgb(255, 255, 255) !important;
+  border-bottom: 1px solid rgb(255, 255, 255) !important;
+  border-left: 1px solid rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(21, 22, 23) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  width: 48px !important;
+  min-width: 48px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--18 > i.fa-solid.fa-chevron-up {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--19 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(255, 255, 255) !important;
+  border-right: 1px solid rgb(255, 255, 255) !important;
+  border-bottom: 1px solid rgb(255, 255, 255) !important;
+  border-left: 1px solid rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(21, 22, 23) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  width: 48px !important;
+  min-width: 48px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--19 > i.fa-solid.fa-chevron-down {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--20 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(255, 255, 255) !important;
+  border-right: 1px solid rgb(255, 255, 255) !important;
+  border-bottom: 1px solid rgb(255, 255, 255) !important;
+  border-left: 1px solid rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(21, 22, 23) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  width: 48px !important;
+  min-width: 48px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--20 > i.fa-solid.fa-chevron-up {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--21 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(255, 255, 255) !important;
+  border-right: 1px solid rgb(255, 255, 255) !important;
+  border-bottom: 1px solid rgb(255, 255, 255) !important;
+  border-left: 1px solid rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(21, 22, 23) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  width: 48px !important;
+  min-width: 48px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--21 > i.fa-solid.fa-chevron-down {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--22 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(17, 17, 17) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 62.0625px !important;
+  height: 62.0625px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--23 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(17, 17, 17) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--24 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(255, 83, 20) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--25 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: normal !important;
+  padding-top: 8px !important;
+  padding-right: 20px !important;
+  padding-bottom: 8px !important;
+  padding-left: 20px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(255, 83, 20) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  min-height: 44.7969px !important;
+  height: 44.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--26 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 12px !important;
+  padding-bottom: 0px !important;
+  padding-left: 12px !important;
+  border-top: 2px solid rgb(255, 106, 49) !important;
+  border-right: 2px solid rgb(255, 106, 49) !important;
+  border-bottom: 2px solid rgb(255, 106, 49) !important;
+  border-left: 2px solid rgb(255, 106, 49) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(17, 17, 17) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--27 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 12px !important;
+  padding-bottom: 0px !important;
+  padding-left: 12px !important;
+  border-top: 2px solid rgb(255, 106, 49) !important;
+  border-right: 2px solid rgb(255, 106, 49) !important;
+  border-bottom: 2px solid rgb(255, 106, 49) !important;
+  border-left: 2px solid rgb(255, 106, 49) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(17, 17, 17) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--28 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(0, 172, 69) !important;
+  border-right: 0px none rgb(0, 172, 69) !important;
+  border-bottom: 0px none rgb(0, 172, 69) !important;
+  border-left: 0px none rgb(0, 172, 69) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(0, 172, 69) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  min-height: 22px !important;
+  height: 22px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--29 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(20, 20, 20) !important;
+  border-right: 0px none rgb(20, 20, 20) !important;
+  border-bottom: 0px none rgb(20, 20, 20) !important;
+  border-left: 0px none rgb(20, 20, 20) !important;
+  border-radius: 0px !important;
+  background-color: rgb(238, 238, 0) !important;
+  background-image: none !important;
+  color: rgb(20, 20, 20) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  min-height: 47.6875px !important;
+  height: 47.6875px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--30 {
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 24px !important;
+  padding-top: 0px !important;
+  padding-right: 24px !important;
+  padding-bottom: 0px !important;
+  padding-left: 24px !important;
+  border-top: 1px solid rgb(238, 238, 0) !important;
+  border-right: 1px solid rgb(238, 238, 0) !important;
+  border-bottom: 1px solid rgb(238, 238, 0) !important;
+  border-left: 1px solid rgb(238, 238, 0) !important;
+  border-radius: 0px !important;
+  background-color: rgb(238, 238, 0) !important;
+  background-image: none !important;
+  color: rgb(17, 17, 17) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 18.88px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 18.88px !important;
+  letter-spacing: 0.3776px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: rgba(0, 0, 0, 0.15) 5px 5px 30px 0px !important;
+  display: flex !important;
+  min-height: 70px !important;
+  height: 70px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--30 > i.fa-solid.fa-chevron-right {
+  display: grid !important;
+  align-items: center !important;
+  justify-content: normal !important;
+  place-items: center !important;
+  width: 46px !important;
+  height: 46px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(38, 49, 54) !important;
+  border-radius: 0px !important;
+  background-color: rgb(255, 255, 255) !important;
+  color: rgb(38, 49, 54) !important;
+  font-size: 18px !important;
+  line-height: 18px !important;
+  flex-basis: 46px !important;
+  flex-grow: 0 !important;
+  flex-shrink: 0 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--31 {
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 24px !important;
+  padding-top: 0px !important;
+  padding-right: 24px !important;
+  padding-bottom: 0px !important;
+  padding-left: 24px !important;
+  border-top: 1px solid rgb(255, 255, 255) !important;
+  border-right: 1px solid rgb(255, 255, 255) !important;
+  border-bottom: 1px solid rgb(255, 255, 255) !important;
+  border-left: 1px solid rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(255, 255, 255) !important;
+  background-image: none !important;
+  color: rgb(17, 17, 17) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 18.88px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 18.88px !important;
+  letter-spacing: 0.3776px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: rgba(0, 0, 0, 0.15) 5px 5px 30px 0px !important;
+  display: flex !important;
+  min-height: 70px !important;
+  height: 70px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--31 > i.fa-solid.fa-chevron-right {
+  display: grid !important;
+  align-items: center !important;
+  justify-content: normal !important;
+  place-items: center !important;
+  width: 46px !important;
+  height: 46px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(17, 17, 17) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 18px !important;
+  line-height: 18px !important;
+  flex-basis: 46px !important;
+  flex-grow: 0 !important;
+  flex-shrink: 0 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--32 {
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 24px !important;
+  padding-top: 0px !important;
+  padding-right: 24px !important;
+  padding-bottom: 0px !important;
+  padding-left: 24px !important;
+  border-top: 1px solid rgb(255, 255, 255) !important;
+  border-right: 1px solid rgb(255, 255, 255) !important;
+  border-bottom: 1px solid rgb(255, 255, 255) !important;
+  border-left: 1px solid rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(255, 255, 255) !important;
+  background-image: none !important;
+  color: rgb(17, 17, 17) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 18.88px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 18.88px !important;
+  letter-spacing: 0.3776px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: rgba(0, 0, 0, 0.15) 5px 5px 30px 0px !important;
+  display: flex !important;
+  min-height: 70px !important;
+  height: 70px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--32 > i.fa-solid.fa-chevron-right {
+  display: grid !important;
+  align-items: center !important;
+  justify-content: normal !important;
+  place-items: center !important;
+  width: 46px !important;
+  height: 46px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(17, 17, 17) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 18px !important;
+  line-height: 18px !important;
+  flex-basis: 46px !important;
+  flex-grow: 0 !important;
+  flex-shrink: 0 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--33 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 13.8462px !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(22, 22, 22) !important;
+  border-right: 0px none rgb(22, 22, 22) !important;
+  border-bottom: 0px none rgb(22, 22, 22) !important;
+  border-left: 0px none rgb(22, 22, 22) !important;
+  border-radius: 0px !important;
+  background-color: rgb(244, 196, 62) !important;
+  background-image: none !important;
+  color: rgb(22, 22, 22) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--33 > i.fa-solid.fa-arrow-right {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(22, 22, 22) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(22, 22, 22) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--34 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(41, 41, 41) !important;
+  border-right: 0px none rgb(41, 41, 41) !important;
+  border-bottom: 0px none rgb(41, 41, 41) !important;
+  border-left: 0px none rgb(41, 41, 41) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(41, 41, 41) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  min-height: 22px !important;
+  height: 22px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--34 > i.fa-solid.fa-angles-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20.7969px !important;
+  height: 16.6406px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 14.7899px !important;
+  padding: 0px !important;
+  border: 0px none rgb(41, 41, 41) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(41, 41, 41) !important;
+  font-size: 16.6387px !important;
+  line-height: 16.6387px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--35 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(36, 36, 36) !important;
+  border-right: 0px none rgb(36, 36, 36) !important;
+  border-bottom: 0px none rgb(36, 36, 36) !important;
+  border-left: 0px none rgb(36, 36, 36) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(36, 36, 36) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  min-height: 22px !important;
+  height: 22px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--35 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 8.29319px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 120, 29) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 120, 29) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--36 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  width: 44.2188px !important;
+  min-width: 44.2188px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--36 > i.fa-solid.fa-arrow-left {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--37 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  width: 44.2188px !important;
+  min-width: 44.2188px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--37 > i.fa-solid.fa-arrow-right {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--38 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 28.7969px !important;
+  height: 28.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--38 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 8.29319px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--39 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 28.7969px !important;
+  height: 28.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--39 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 8.29319px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--40 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 28.7969px !important;
+  height: 28.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--40 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 8.29319px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--41 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: 9.62227px !important;
+  padding-top: 7.87276px !important;
+  padding-right: 13.996px !important;
+  padding-bottom: 7.87276px !important;
+  padding-left: 13.996px !important;
+  border-top: 1px solid rgb(169, 48, 55) !important;
+  border-right: 1px solid rgb(169, 48, 55) !important;
+  border-bottom: 1px solid rgb(169, 48, 55) !important;
+  border-left: 1px solid rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(169, 48, 55) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--41 > i.fa-solid.fa-arrow-up-right-from-square {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(169, 48, 55) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--42 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: 9.62227px !important;
+  padding-top: 7.87276px !important;
+  padding-right: 13.996px !important;
+  padding-bottom: 7.87276px !important;
+  padding-left: 13.996px !important;
+  border-top: 1px solid rgb(169, 48, 55) !important;
+  border-right: 1px solid rgb(169, 48, 55) !important;
+  border-bottom: 1px solid rgb(169, 48, 55) !important;
+  border-left: 1px solid rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(169, 48, 55) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--42 > i.fa-solid.fa-arrow-up-right-from-square {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(169, 48, 55) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--43 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: 9.62227px !important;
+  padding-top: 7.87276px !important;
+  padding-right: 13.996px !important;
+  padding-bottom: 7.87276px !important;
+  padding-left: 13.996px !important;
+  border-top: 1px solid rgb(169, 48, 55) !important;
+  border-right: 1px solid rgb(169, 48, 55) !important;
+  border-bottom: 1px solid rgb(169, 48, 55) !important;
+  border-left: 1px solid rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(169, 48, 55) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--43 > i.fa-solid.fa-arrow-up-right-from-square {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(169, 48, 55) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--44 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: 9.62227px !important;
+  padding-top: 7.87276px !important;
+  padding-right: 13.996px !important;
+  padding-bottom: 7.87276px !important;
+  padding-left: 13.996px !important;
+  border-top: 1px solid rgb(169, 48, 55) !important;
+  border-right: 1px solid rgb(169, 48, 55) !important;
+  border-bottom: 1px solid rgb(169, 48, 55) !important;
+  border-left: 1px solid rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(169, 48, 55) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--44 > i.fa-solid.fa-arrow-up-right-from-square {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(169, 48, 55) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--45 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: 9.62227px !important;
+  padding-top: 7.87276px !important;
+  padding-right: 13.996px !important;
+  padding-bottom: 7.87276px !important;
+  padding-left: 13.996px !important;
+  border-top: 1px solid rgb(169, 48, 55) !important;
+  border-right: 1px solid rgb(169, 48, 55) !important;
+  border-bottom: 1px solid rgb(169, 48, 55) !important;
+  border-left: 1px solid rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(169, 48, 55) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--45 > i.fa-solid.fa-arrow-up-right-from-square {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(169, 48, 55) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--46 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: 9.62227px !important;
+  padding-top: 7.87276px !important;
+  padding-right: 13.996px !important;
+  padding-bottom: 7.87276px !important;
+  padding-left: 13.996px !important;
+  border-top: 1px solid rgb(169, 48, 55) !important;
+  border-right: 1px solid rgb(169, 48, 55) !important;
+  border-bottom: 1px solid rgb(169, 48, 55) !important;
+  border-left: 1px solid rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(169, 48, 55) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--46 > i.fa-solid.fa-arrow-up-right-from-square {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(169, 48, 55) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(169, 48, 55) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--47 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: normal !important;
+  padding-top: 12px !important;
+  padding-right: 16px !important;
+  padding-bottom: 12px !important;
+  padding-left: 16px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(22, 136, 221) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 52.7969px !important;
+  height: 52.7969px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--47 > i.fa-solid.fa-arrow-up-right-from-square {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 7.9614px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--48 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(23, 104, 229) !important;
+  border-right: 1px solid rgb(23, 104, 229) !important;
+  border-bottom: 1px solid rgb(23, 104, 229) !important;
+  border-left: 1px solid rgb(23, 104, 229) !important;
+  border-radius: 50% !important;
+  background-color: rgb(255, 255, 255) !important;
+  background-image: none !important;
+  color: rgb(23, 104, 229) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 21.0469px !important;
+  height: 21.0469px !important;
+  width: 21.0469px !important;
+  min-width: 21.0469px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--48 > i.fa-solid.fa-chevron-down {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(23, 104, 229) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(23, 104, 229) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--49 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(23, 104, 229) !important;
+  border-right: 1px solid rgb(23, 104, 229) !important;
+  border-bottom: 1px solid rgb(23, 104, 229) !important;
+  border-left: 1px solid rgb(23, 104, 229) !important;
+  border-radius: 50% !important;
+  background-color: rgb(255, 255, 255) !important;
+  background-image: none !important;
+  color: rgb(23, 104, 229) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 21.0469px !important;
+  height: 21.0469px !important;
+  width: 21.0469px !important;
+  min-width: 21.0469px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--49 > i.fa-solid.fa-chevron-down {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(23, 104, 229) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(23, 104, 229) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--50 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(23, 104, 229) !important;
+  border-right: 1px solid rgb(23, 104, 229) !important;
+  border-bottom: 1px solid rgb(23, 104, 229) !important;
+  border-left: 1px solid rgb(23, 104, 229) !important;
+  border-radius: 50% !important;
+  background-color: rgb(255, 255, 255) !important;
+  background-image: none !important;
+  color: rgb(23, 104, 229) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 21.0469px !important;
+  height: 21.0469px !important;
+  width: 21.0469px !important;
+  min-width: 21.0469px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--50 > i.fa-solid.fa-chevron-down {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(23, 104, 229) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(23, 104, 229) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--51 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(23, 104, 229) !important;
+  border-right: 1px solid rgb(23, 104, 229) !important;
+  border-bottom: 1px solid rgb(23, 104, 229) !important;
+  border-left: 1px solid rgb(23, 104, 229) !important;
+  border-radius: 50% !important;
+  background-color: rgb(255, 255, 255) !important;
+  background-image: none !important;
+  color: rgb(23, 104, 229) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 21.0469px !important;
+  height: 21.0469px !important;
+  width: 21.0469px !important;
+  min-width: 21.0469px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--51 > i.fa-solid.fa-chevron-down {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(23, 104, 229) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(23, 104, 229) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--52 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: normal !important;
+  padding-top: 8px !important;
+  padding-right: 8px !important;
+  padding-bottom: 8px !important;
+  padding-left: 8px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(23, 104, 229) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 49.3125px !important;
+  height: 49.3125px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--53 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(23, 104, 229) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-block !important;
+  min-height: 104.203px !important;
+  height: 104.203px !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--54 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 9.27711px !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(23, 104, 229) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 60.9531px !important;
+  height: 60.9531px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--54 > i.fa-solid.fa-arrow-right {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--55 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 10.3714px !important;
+  padding-bottom: 0px !important;
+  padding-left: 10.3714px !important;
+  border-top: 1px solid rgb(17, 17, 17) !important;
+  border-right: 1px solid rgb(17, 17, 17) !important;
+  border-bottom: 1px solid rgb(17, 17, 17) !important;
+  border-left: 1px solid rgb(17, 17, 17) !important;
+  border-radius: 0px !important;
+  background-color: rgb(29, 30, 26) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--56 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12.4177px !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(23, 104, 229) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--56 > i.fa-solid.fa-arrow-right {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--57 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: 8.69238px !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--57 > i.fa-solid.fa-arrow-right {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--58 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: 8.69238px !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--58 > i.fa-solid.fa-arrow-right {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--59 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(39, 41, 39) !important;
+  border-right: 0px none rgb(39, 41, 39) !important;
+  border-bottom: 0px none rgb(39, 41, 39) !important;
+  border-left: 0px none rgb(39, 41, 39) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(39, 41, 39) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 16px !important;
+  height: 16px !important;
+  width: 100% !important;
+  min-width: 16px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--59 > i.fa-solid.fa-chevron-up {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(39, 41, 39) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(39, 41, 39) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--60 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(39, 41, 39) !important;
+  border-right: 0px none rgb(39, 41, 39) !important;
+  border-bottom: 0px none rgb(39, 41, 39) !important;
+  border-left: 0px none rgb(39, 41, 39) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(39, 41, 39) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 16px !important;
+  height: 16px !important;
+  width: 100% !important;
+  min-width: 16px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--60 > i.fa-solid.fa-chevron-down {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(39, 41, 39) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(39, 41, 39) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--61 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 12px !important;
+  padding-right: 24px !important;
+  padding-bottom: 12px !important;
+  padding-left: 24px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(40, 40, 41) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 8.26809px 10.3351px 0px !important;
+  display: grid !important;
+  min-height: 58px !important;
+  height: 58px !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--62 {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8.82262px !important;
+  padding-top: 12px !important;
+  padding-right: 20px !important;
+  padding-bottom: 12px !important;
+  padding-left: 20px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(23, 104, 229) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  display: flex !important;
+  min-height: 52.7969px !important;
+  height: 52.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--62 > i.fa-solid.fa-arrow-right {
+  display: block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--63 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(23, 104, 229) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 53.9844px !important;
+  height: 53.9844px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--64 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(255, 255, 255) !important;
+  border-right: 1px solid rgb(255, 255, 255) !important;
+  border-bottom: 1px solid rgb(255, 255, 255) !important;
+  border-left: 1px solid rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 62.6094px !important;
+  height: 62.6094px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--65 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgba(0, 0, 0, 0) !important;
+  border-right: 1px solid rgba(0, 0, 0, 0) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0) !important;
+  border-left: 1px solid rgba(0, 0, 0, 0) !important;
+  border-radius: 0px !important;
+  background-color: rgb(41, 41, 41) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 62.6094px !important;
+  height: 62.6094px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--66 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 1px solid rgb(255, 94, 20) !important;
+  border-right: 1px solid rgb(255, 94, 20) !important;
+  border-bottom: 1px solid rgb(255, 94, 20) !important;
+  border-left: 1px solid rgb(255, 94, 20) !important;
+  border-radius: 0px !important;
+  background-color: rgb(255, 94, 20) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 12.5179px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 22.5322px !important;
+  letter-spacing: 0.250358px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 48.1406px !important;
+  height: 48.1406px !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--67 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(41, 41, 41) !important;
+  border-right: 0px none rgb(41, 41, 41) !important;
+  border-bottom: 0px none rgb(41, 41, 41) !important;
+  border-left: 0px none rgb(41, 41, 41) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(41, 41, 41) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  min-height: 22px !important;
+  height: 22px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--67 > i.fa-solid.fa-angles-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20.7969px !important;
+  height: 16.6406px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 14.7899px !important;
+  padding: 0px !important;
+  border: 0px none rgb(41, 41, 41) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(41, 41, 41) !important;
+  font-size: 16.6387px !important;
+  line-height: 16.6387px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--68 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 2px solid rgb(23, 104, 229) !important;
+  border-right: 2px solid rgb(23, 104, 229) !important;
+  border-bottom: 2px solid rgb(23, 104, 229) !important;
+  border-left: 2px solid rgb(23, 104, 229) !important;
+  border-radius: 0px !important;
+  background-color: rgb(23, 104, 229) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 35.0625px !important;
+  height: 35.0625px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--69 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 2px solid rgb(23, 104, 229) !important;
+  border-right: 2px solid rgb(23, 104, 229) !important;
+  border-bottom: 2px solid rgb(23, 104, 229) !important;
+  border-left: 2px solid rgb(23, 104, 229) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 35.0625px !important;
+  height: 35.0625px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--70 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 2px solid rgb(23, 104, 229) !important;
+  border-right: 2px solid rgb(23, 104, 229) !important;
+  border-bottom: 2px solid rgb(23, 104, 229) !important;
+  border-left: 2px solid rgb(23, 104, 229) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 35.0625px !important;
+  height: 35.0625px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--71 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(17, 19, 19) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 35.0625px !important;
+  height: 35.0625px !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--72 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 2px solid rgb(23, 104, 229) !important;
+  border-right: 2px solid rgb(23, 104, 229) !important;
+  border-bottom: 2px solid rgb(23, 104, 229) !important;
+  border-left: 2px solid rgb(23, 104, 229) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 35.0625px !important;
+  height: 35.0625px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--73 {
+  align-items: center !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 2px solid rgb(23, 104, 229) !important;
+  border-right: 2px solid rgb(23, 104, 229) !important;
+  border-bottom: 2px solid rgb(23, 104, 229) !important;
+  border-left: 2px solid rgb(23, 104, 229) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: grid !important;
+  min-height: 35.0625px !important;
+  height: 35.0625px !important;
+  width: 100% !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--74 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 18px !important;
+  padding-right: 31px !important;
+  padding-bottom: 18px !important;
+  padding-left: 31px !important;
+  border-top: 0px none rgb(255, 255, 255) !important;
+  border-right: 0px none rgb(255, 255, 255) !important;
+  border-bottom: 0px none rgb(255, 255, 255) !important;
+  border-left: 0px none rgb(255, 255, 255) !important;
+  border-radius: 0px !important;
+  background-color: rgb(37, 85, 244) !important;
+  background-image: none !important;
+  color: rgb(255, 255, 255) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 64.7969px !important;
+  height: 64.7969px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--75 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 1px !important;
+  padding-right: 6px !important;
+  padding-bottom: 1px !important;
+  padding-left: 6px !important;
+  border-top: 0px none rgb(240, 91, 38) !important;
+  border-right: 0px none rgb(240, 91, 38) !important;
+  border-bottom: 0px none rgb(240, 91, 38) !important;
+  border-left: 0px none rgb(240, 91, 38) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(240, 91, 38) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: block !important;
+  min-height: 54.7969px !important;
+  height: 54.7969px !important;
+  text-align: center !important;
+}
+
+button.template-action.template-action--75 > i.fa-solid.fa-arrow-right {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(240, 91, 38) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(240, 91, 38) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+
+button.template-action.template-action--76 {
+  align-items: normal !important;
+  justify-content: normal !important;
+  gap: normal !important;
+  padding-top: 0px !important;
+  padding-right: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  border-top: 0px none rgb(240, 91, 38) !important;
+  border-right: 0px none rgb(240, 91, 38) !important;
+  border-bottom: 0px none rgb(240, 91, 38) !important;
+  border-left: 0px none rgb(240, 91, 38) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  background-image: none !important;
+  color: rgb(240, 91, 38) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 28.8px !important;
+  letter-spacing: 0.32px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  min-height: 22px !important;
+  height: 22px !important;
+  text-align: start !important;
+}
+
+button.template-action.template-action--76 > i.fa-solid.fa-arrow-up-right-from-square {
+  display: inline-block !important;
+  align-items: normal !important;
+  justify-content: normal !important;
+  place-items: normal !important;
+  width: 20px !important;
+  height: 16px !important;
+  margin-top: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+  margin-left: 0px !important;
+  padding: 0px !important;
+  border: 0px none rgb(240, 91, 38) !important;
+  border-radius: 0px !important;
+  background-color: rgba(0, 0, 0, 0) !important;
+  color: rgb(240, 91, 38) !important;
+  font-size: 16px !important;
+  line-height: 16px !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  flex-shrink: 1 !important;
+  align-self: auto !important;
+}
+}

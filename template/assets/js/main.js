@@ -185,6 +185,9 @@
   let referenceSelections = [];
 
   function referenceUrl(path) {
+    if (/^http:\/\/localhost\/templates\//.test(path)) {
+      return new URL(path).href;
+    }
     return referenceBaseUrl + path.replace(/\\/g, "/").split("/").map(encodeURIComponent).join("/");
   }
 
@@ -302,7 +305,7 @@
       return;
     }
 
-    const $topbar = $header.clone(false, false).removeClass("hero-reference__header").addClass("fixed-sitebar").attr("aria-label", "Fixed primary navigation");
+    const $topbar = $header.clone(false, false).addClass("fixed-sitebar").attr("aria-label", "Fixed primary navigation");
     $topbar.find(".hero-reference__submenu").attr("role", "menu");
     $("body").append($topbar);
 
@@ -472,43 +475,6 @@
     });
   }
 
-  function initPanelPathText() {
-    document.querySelectorAll(".body-section-126b").forEach(function (section) {
-      const content = section.querySelector(".section-content");
-      const panel = content.querySelector("article");
-      const svg = content.querySelector(".body-section-126b__path-text");
-      if (!svg) { return; }
-      const path = svg.querySelector("path");
-      const text = svg.querySelector("textPath");
-
-      function positionPath() {
-        const card = panel.getBoundingClientRect();
-        const origin = content.getBoundingClientRect();
-        const fontSize = parseFloat(getComputedStyle(svg).fontSize);
-        const padding = fontSize;
-        const inset = fontSize * .3;
-        const width = card.width + padding * 2;
-        const height = card.height + padding * 2;
-        svg.style.left = (card.left - origin.left - padding) + "px";
-        svg.style.top = (card.top - origin.top - padding) + "px";
-        svg.setAttribute("width", width);
-        svg.setAttribute("height", height);
-        svg.setAttribute("viewBox", "0 0 " + width + " " + height);
-        path.setAttribute("d", "M " + (padding + 16) + " " + (padding + inset) +
-          " H " + (padding + card.width - inset) +
-          " V " + (padding + card.height - inset) +
-          " H " + (padding + 16));
-        text.setAttribute("textLength", path.getTotalLength());
-        svg.classList.add("is-positioned");
-      }
-
-      const observer = new ResizeObserver(positionPath);
-      observer.observe(content);
-      observer.observe(panel);
-      document.fonts.ready.then(positionPath);
-      positionPath();
-    });
-  }
 
   function initCapabilityHoverIcons() {
     const cards = Array.from(document.querySelectorAll(".body-section-114b article"));
@@ -570,8 +536,9 @@
     }
 
     function position(state, index) {
-      const image = state.track.querySelectorAll("img")[index];
-      const imageBounds = (mosaic.closest(".body-section-82b") ? image.closest(".body-section-82__image-card") : image).getBoundingClientRect();
+      const card = state.track.querySelectorAll(".body-section-82__image-card")[index];
+      const image = card.querySelector("img");
+      const imageBounds = (!image || mosaic.closest(".body-section-82b") ? card : image).getBoundingClientRect();
       const trackBounds = state.track.getBoundingClientRect();
       return state.slider.getBoundingClientRect().height / 2 - (imageBounds.top - trackBounds.top) - imageBounds.height / 2;
     }
@@ -663,7 +630,7 @@
       states.forEach(function (state) {
         const from = offset(state);
         const direction = -state.direction * step;
-        const candidates = Array.from(state.track.querySelectorAll("img")).map(function (image, index) {
+        const candidates = Array.from(state.track.querySelectorAll(".body-section-82__image-card")).map(function (card, index) {
           return { index: index, value: position(state, index) };
         }).filter(function (candidate) {
           return (candidate.value - from) * direction > 0.5;
@@ -707,6 +674,14 @@
       manual = false;
       states.forEach(function (state, index) {
         const period = state.track.children[1].getBoundingClientRect().height;
+        // Short natural images may need extra repeats to fill the viewport.
+        const groupCount = Math.max(3, Math.ceil(state.slider.clientHeight / period) + 2);
+        while (state.track.children.length < groupCount) {
+          state.track.appendChild(state.track.firstElementChild.cloneNode(true));
+        }
+        while (state.track.children.length > groupCount) {
+          state.track.lastElementChild.remove();
+        }
         startContinuous(state, -period - state.direction * period * phases[index]);
       });
       mosaic.setAttribute("aria-busy", "false");
@@ -726,7 +701,9 @@
     mosaic.addEventListener("focusin", updatePlayback);
     mosaic.addEventListener("focusout", function () { queueMicrotask(updatePlayback); });
     document.addEventListener("visibilitychange", updatePlayback);
-    new ResizeObserver(layout).observe(mosaic);
+    const resizeObserver = new ResizeObserver(layout);
+    resizeObserver.observe(mosaic);
+    states.forEach(function (state) { resizeObserver.observe(state.track.children[1]); });
     new IntersectionObserver(function (entries) {
       visible = entries[0].isIntersecting;
       updatePlayback();
@@ -743,8 +720,7 @@
     track.appendChild(duplicate);
   });
 
-  const hero = document.querySelector(".hero-reference");
-  if (hero) {
+  document.querySelectorAll(".hero-reference").forEach(function (hero) {
     const slides = Array.from(hero.querySelectorAll(".hero-reference__slide"));
     Promise.all(slides.map(function (slide) {
       const image = new Image();
@@ -784,9 +760,8 @@
     const heroLayoutObserver = new ResizeObserver(positionHeroTitle);
     [content, headerContent, footer].forEach(function (element) { heroLayoutObserver.observe(element); });
     positionHeroTitle();
-  }
+  });
 
-  initPanelPathText();
   initCapabilityHoverIcons();
   initCareerSlideshows();
   initPartnerCarousel();

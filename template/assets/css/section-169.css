@@ -34,11 +34,16 @@ body .body-section-169 .body-section-169__photos img {
     inset: 0;
 }
 
+body .body-section-169 .body-section-169__photos figcaption {
+    font-size: 18px;
+}
+
 body .body-section-169 .body-section-169__partner {
+    --partner-overlap: 64px;
     position: relative;
     isolation: isolate;
-    margin-top: -36px;
-    padding: 84px 0 48px;
+    margin-top: calc(-1 * var(--partner-overlap));
+    padding: calc(var(--partner-overlap) + 48px) 0 48px;
     background: #eeee00;
     --bs-gutter-y: 0;
 }
@@ -82,7 +87,7 @@ body .body-section-169 .body-section-169__partner .h4 {
     body .body-section-169 .body-section-169__partner {
         display: flex;
         margin-bottom: 0;
-        padding-top: 68px;
+        padding-top: calc(var(--partner-overlap) + 32px);
         padding-bottom: 32px;
         --bs-gutter-y: 24px;
     }

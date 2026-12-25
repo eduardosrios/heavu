@@ -101,6 +101,10 @@ window.heavuReferenceMap = Object.freeze({
     "cropped": "referencias/references-used/body-content/section 25/cutted-section/section.png",
     "original": "referencias/references-used/body-content/section 25/original/source.png"
   },
+  "26a": {
+    "cropped": "referencias/references-used/hero/cutted-section/cutted-01.jpg",
+    "original": null
+  },
   "26": {
     "cropped": "referencias/references-used/body-content/section 26/cutted-section/section.webp",
     "original": "referencias/references-used/body-content/section 26/original/source.webp"
@@ -277,6 +281,14 @@ window.heavuReferenceMap = Object.freeze({
     "cropped": "referencias/references-used/body-content/section 63/cutted-section/section.jpg",
     "original": "referencias/references-used/body-content/section 63/original/source.jpg"
   },
+  "63h": {
+    "cropped": "referencias/references-used/body-content/section 63/cutted-section/section.jpg",
+    "original": "referencias/references-used/body-content/section 63/original/source.jpg"
+  },
+  "63hb": {
+    "cropped": "referencias/references-used/body-content/section 63/cutted-section/section.jpg",
+    "original": "referencias/references-used/body-content/section 63/original/source.jpg"
+  },
   "64": {
     "cropped": "referencias/references-used/body-content/section 64/cutted-section/section.png",
     "original": "referencias/references-used/body-content/section 64/original/source.png"
@@ -325,6 +337,14 @@ window.heavuReferenceMap = Object.freeze({
     "cropped": "referencias/references-used/body-content/section 74/cutted-section/cutted-02.jpg",
     "original": null
   },
+  "74c": {
+    "cropped": "referencias/references-used/body-content/section 74/cutted-section/cutted-02.jpg",
+    "original": "referencias/final-references/top 01 - behance-104-body-01-253679763-industrial-manufacturing-website-design.jpg"
+  },
+  "74d": {
+    "cropped": "referencias/references-used/body-content/section 74/cutted-section/cutted-02.jpg",
+    "original": "referencias/final-references/top 01 - behance-104-body-01-253679763-industrial-manufacturing-website-design.jpg"
+  },
   "75": {
     "cropped": "referencias/references-used/body-content/section 75/cutted-section/cutted-03.jpg",
     "original": null
@@ -364,6 +384,14 @@ window.heavuReferenceMap = Object.freeze({
   "82b": {
     "cropped": "referencias/references-used/body-content/section 82/cutted-section/cutted-10.jpg",
     "original": null
+  },
+  "82c": {
+    "cropped": "referencias/references-used/body-content/section 82/cutted-section/cutted-10.jpg",
+    "original": "referencias/references-used/body-content/section 82/cutted-section/cutted-10.jpg"
+  },
+  "82d": {
+    "cropped": "referencias/references-used/body-content/section 82/cutted-section/cutted-10.jpg",
+    "original": "referencias/references-used/body-content/section 82/cutted-section/cutted-10.jpg"
   },
   "83": {
     "cropped": "referencias/references-used/body-content/section 83/cutted-section/cutted-11.jpg",
@@ -549,7 +577,7 @@ window.heavuReferenceMap = Object.freeze({
     "cropped": "referencias/references-used/body-content/section 126/cutted-section/cutted-55.jpg",
     "original": null
   },
-  "126b": {
+  "126c": {
     "cropped": "referencias/references-used/body-content/section 126/cutted-section/cutted-55.jpg",
     "original": null
   },
@@ -567,10 +595,6 @@ window.heavuReferenceMap = Object.freeze({
   },
   "130": {
     "cropped": "referencias/references-used/body-content/section 130/cutted-section/cutted-59.jpg",
-    "original": null
-  },
-  "131": {
-    "cropped": "referencias/references-used/body-content/section 131/cutted-section/cutted-60.jpg",
     "original": null
   },
   "132": {
@@ -608,6 +632,10 @@ window.heavuReferenceMap = Object.freeze({
   "140": {
     "cropped": "referencias/references-used/body-content/section 140/cutted-section/ccutted-13.jpg",
     "original": null
+  },
+  "140d": {
+    "cropped": "referencias/references-used/body-content/section 140/cutted-section/ccutted-13.jpg",
+    "original": "referencias/references-used/body-content/section 140/cutted-section/ccutted-13.jpg"
   },
   "140b": {
     "cropped": "referencias/references-used/body-content/section 140/cutted-section/ccutted-13.jpg",
@@ -651,10 +679,6 @@ window.heavuReferenceMap = Object.freeze({
   },
   "149": {
     "cropped": "referencias/references-used/body-content/section 149/cutted-section/cutted-06.jpg",
-    "original": null
-  },
-  "150": {
-    "cropped": "referencias/references-used/body-content/section 150/cutted-section/cutted-10.jpg",
     "original": null
   },
   "151": {

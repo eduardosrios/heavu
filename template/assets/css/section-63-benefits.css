@@ -1,0 +1,112 @@
+/* Shared Bootstrap spacing and tag details for every benefit-card variant. */
+body .body-section-63 .body-section-63__grid {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 1.5rem;
+}
+
+body .body-section-63 .body-section-63__grid article {
+    --benefit-icon-size: 1.35rem;
+    padding: 24px;
+}
+
+body .body-section-63 .body-section-63__grid article.body-section-63__card--image {
+    padding-right: calc(30% + 24px);
+}
+
+body .body-section-63:not(.body-section-63h) article > .body-section-63__icon {
+    position: static;
+    flex: none;
+    width: var(--benefit-icon-size);
+    height: var(--benefit-icon-size);
+    margin: 0;
+}
+
+body .body-section-63:not(.body-section-63h) article > h2 {
+    margin: 24px 0 16px;
+    padding: 0;
+    line-height: 1.4;
+}
+
+/* Clear the horizontal image strip while retaining at least one g-4 space. */
+body .body-section-63 article.body-section-63__card--image-l > h2 {
+    margin-top: max(24px, calc(60 * var(--reference-unit, 1px) - var(--benefit-icon-size)));
+}
+
+body .body-section-63h .body-section-63h__copy h2 {
+    margin: 0 0 16px;
+}
+
+.body-section-63__details {
+    align-self: stretch;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.body-section-63h .body-section-63__details {
+    grid-column: 1 / -1;
+    margin-top: 0;
+}
+
+body .body-section-63h article {
+    row-gap: 20px;
+}
+
+body .body-section-63h:not(.body-section-63hb) article {
+    row-gap: 24px;
+}
+
+body .body-section-63h:not(.body-section-63hb) .layout-column .body-section-63h__copy p {
+    color: #111;
+}
+
+.body-section-63__divider {
+    height: 1px;
+    margin: 0 0 24px;
+    border: 0;
+    border-top: 1px solid currentColor;
+    opacity: .25;
+}
+
+.body-section-63__tags {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    overflow: hidden;
+}
+
+.body-section-63__tag-row {
+    display: flex;
+    gap: 6px;
+}
+
+.body-section-63__tag {
+    display: block;
+    flex: none;
+    padding: 7px 15px;
+    background: #fff;
+    color: #111;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.body-section-63__tag[hidden] {
+    display: none;
+}
+
+.body-section-63h:not(.body-section-63hb) .body-section-63__tags {
+    background: #fff;
+    padding: 24px;
+    box-shadow: 12px 12px 24px rgba(0, 0, 0, .04);
+}
+
+.body-section-63h:not(.body-section-63hb) .body-section-63__tag {
+    background: #f4f4f4;
+}
+
+@media (min-width: 1200px) {
+    body .body-section-63 .body-section-63__grid article {
+        --benefit-icon-size: calc(25 * var(--reference-unit));
+    }
+}

@@ -3,14 +3,48 @@
   z-index: 20;
 }
 
+.hero-reference__brand-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.hero-reference__brand-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-left: auto;
+  padding-block: 24px;
+}
+
+.hero-reference__brand-row > .hero-reference__brand {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex: 0 0 auto;
+  width: fit-content;
+  padding: 0;
+}
+
 .hero-reference__brand-wordmark {
   --hero-brand-rule-width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: stretch;
   flex: 0 0 auto;
 }
 
 .hero-reference__brand-rule {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: var(--hero-brand-rule-width);
-  border-top: 5.5px solid #eeee00;
+  border-top: 9px solid #eeee00;
 }
 
 .hero-reference__brand .hero-reference__brand-text {
@@ -19,13 +53,13 @@
   border-bottom: 4px solid transparent;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: .56em;
+  letter-spacing: .03em;
   line-height: 2.08;
 }
 
 .hero-reference__brand .hero-reference__brand-text::after {
   content: "";
-  margin-left: -.56em;
+  margin-left: 0;
 }
 
 .hero-reference__title-wrap {
@@ -48,6 +82,24 @@
   flex-wrap: wrap;
 }
 
+.hero-reference__header .hero-reference__links {
+  gap: 24px;
+  background: #111;
+  color: #fff;
+}
+
+.hero-reference__header .hero-reference__links > a,
+.hero-reference__header .hero-reference__menu-item > a {
+  color: #fff;
+}
+
+@layer portable-buttons {
+  .hero-reference__header .hero-reference__submenu-toggle,
+  .hero-reference__header .hero-reference__submenu-toggle > i {
+    color: #fff !important;
+  }
+}
+
 .hero-reference__header .hero-reference__nav,
 .hero-reference__secondary {
   background: #111;
@@ -62,19 +114,34 @@
   justify-content: space-between;
   gap: 24px;
   min-height: 64px;
-  padding: 12px 24px;
+  padding: 24px;
   border-bottom: 1px solid rgba(255, 255, 255, .14);
 }
 
 .hero-reference__utility p {
   margin: 0;
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 
 .hero-reference__utility label {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex: 0 0 140px;
+  flex: 1 1 140px;
+  min-width: 24px;
+  max-width: 140px;
+  gap: 12px;
+}
+
+.hero-reference__utility label > span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.hero-reference__utility label > i {
+  flex: 0 0 auto;
 }
 
 .hero-reference__secondary-bottom {
@@ -85,13 +152,21 @@
   gap: 8px 16px;
   min-height: 72px;
   padding: 8px 24px 12px;
+  background: #fff;
+  color: #111;
 }
 
 .hero-reference__secondary nav {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px 20px;
+  gap: 24px;
+}
+
+.hero-reference__secondary-bottom nav > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
 }
 
 .hero-reference__secondary a {
@@ -99,6 +174,10 @@
   font-weight: 500;
   text-transform: capitalize;
   white-space: nowrap;
+}
+
+.hero-reference__secondary-bottom nav > a {
+  color: #111;
 }
 
 .hero-reference__secondary-actions {
@@ -110,7 +189,8 @@
   margin-left: auto;
 }
 
-.hero-reference__secondary-actions a:last-child {
+.hero-reference__secondary-actions a:last-child,
+.hero-reference__utility-button {
   display: inline-flex;
   align-items: center;
   gap: 21px;
@@ -120,7 +200,8 @@
   border: 1px solid #fff;
 }
 
-.hero-reference__secondary-actions .hero-reference__quote-icon {
+.hero-reference__secondary-actions .hero-reference__quote-icon,
+.hero-reference__utility-button .hero-reference__quote-icon {
   display: grid;
   align-self: stretch;
   place-items: center;
@@ -128,6 +209,31 @@
   flex: 0 0 52px;
   background: #fff;
   color: #151617;
+}
+
+.hero-reference__secondary .hero-reference__utility-button {
+  flex: 0 0 auto;
+  border-color: #111;
+  background: transparent;
+  color: #111;
+  text-decoration: none;
+}
+
+.hero-reference__utility-button .hero-reference__quote-icon {
+  background: #111;
+  color: #fff;
+}
+
+.hero-reference__utility-button .hero-reference__quote-icon > img {
+  filter: invert(1);
+}
+
+@media (max-width: 991.98px) {
+  .hero-reference__utility { flex-wrap: wrap; }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .hero-reference__utility p { font-size: 14px; }
 }
 
 .hero-reference__quote-icon > img {
@@ -145,8 +251,24 @@
   }
 }
 
-.fixed-sitebar {
-  padding: 11px 17px;
+.hero-reference__header.fixed-sitebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 9999998;
+  padding: 0;
+}
+
+/* Content controls each strip's height, including when navigation wraps. */
+.hero-reference__header :is(
+  .hero-reference__brand-row,
+  .hero-reference__links,
+  .hero-reference__utility,
+  .hero-reference__secondary-bottom
+) {
+  min-height: 80px;
+  height: auto;
 }
 
 @media (min-width: 992px) {
@@ -159,7 +281,7 @@
   .hero-reference__header > .container-fluid > .row {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: minmax(76px, auto) auto;
+    grid-template-rows: repeat(2, minmax(80px, auto));
   }
 
   .hero-reference__header > .container-fluid > .row > .layout-column {
@@ -180,6 +302,8 @@
 
   .hero-reference__header :is(.hero-reference__nav, .hero-reference__secondary) {
     display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
     grid-row: 1 / span 2;
     grid-template-rows: subgrid;
     align-items: stretch;
@@ -188,12 +312,18 @@
     padding: 0 !important;
   }
 
-  .hero-reference__header .hero-reference__brand {
+  .hero-reference__header .hero-reference__brand-row {
     display: flex;
     align-items: center;
     align-self: stretch;
     padding: 0 24px;
     border-bottom: 1px solid rgba(255, 255, 255, .14);
+  }
+
+  .hero-reference__header .hero-reference__utility {
+    padding-block: 24px;
+    border-bottom: 0;
+    box-shadow: inset 0 -1px rgba(255, 255, 255, .14);
   }
 
   .hero-reference__header .hero-reference__brand .h4 {
@@ -209,17 +339,16 @@
     align-content: center;
     gap: 1.5rem;
     padding: 24px;
-    border-left: 1px solid rgba(255, 255, 255, .14);
+    border-left: 1px solid rgba(17, 17, 17, .14);
   }
 
   .hero-reference__header :is(
     .hero-reference__links > a,
-    .hero-reference__menu-item > a,
-    .hero-reference__secondary-bottom nav > a
+    .hero-reference__menu-item > a
   ) {
     display: inline-flex;
     align-items: center;
-    min-height: 48px;
+    min-height: 0;
     gap: .25em;
   }
 }

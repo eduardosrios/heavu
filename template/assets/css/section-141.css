@@ -16,7 +16,7 @@ body main > section.body-section-141.layout-section .body-section-141__letter {
 
 body main > section.body-section-141.layout-section .body-section-141__letter-text {
   box-sizing: border-box;
-  padding: 24px;
+  padding: clamp(48px, 9.5cqw, 60px) 24px 24px;
   border: 24px solid #eeee00;
   font-size: 122cqw;
   font-weight: 600;
@@ -88,12 +88,12 @@ body main > section.body-section-141.layout-section .body-section-141__metrics p
     padding: 144px 0 64px !important;
   }
   body main > section.body-section-141.layout-section .body-section-141__letter { aspect-ratio: 1 / 1; }
-  body main > section.body-section-141.layout-section .body-section-141__letter-text { font-size: 112cqw; }
+  body main > section.body-section-141.layout-section .body-section-141__letter-text { font-size: 104cqw; }
   body main > section.body-section-141.layout-section .body-section-141__content { max-width: none; padding-top: 16px; }
 }
 
 @media (max-width: 575.98px) {
-  body main > section.body-section-141.layout-section .body-section-141__letter-text { border-width: 16px; padding: 16px; }
+  body main > section.body-section-141.layout-section .body-section-141__letter-text { border-width: 16px; padding: 32px 16px 16px; }
   body main > section.body-section-141.layout-section .body-section-141__description { font-size: 16px !important; }
   body main > section.body-section-141.layout-section .body-section-141__metrics p { font-size: 14px !important; }
   body main > section.body-section-141.layout-section .body-section-141__metrics { margin-bottom: 32px; }

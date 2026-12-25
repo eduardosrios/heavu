@@ -1,6 +1,8 @@
 #new-moving-services .body-section-138__cards article {
     height: auto;
     padding-bottom: 112px;
+    border-top: 12px solid #eeee00;
+    border-radius: 0;
 }
 
 @layer portable-buttons {
