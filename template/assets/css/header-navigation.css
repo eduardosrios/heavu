@@ -272,6 +272,15 @@
 }
 
 @media (min-width: 992px) {
+  .hero-reference__header .hero-reference__submenu::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 100%;
+    left: 0;
+    height: 8px;
+  }
+
   .hero-reference__header {
     top: 0;
     right: 0;
