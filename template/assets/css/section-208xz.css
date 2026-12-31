@@ -1,0 +1,25 @@
+/* Desktop email invitation layout. */
+@media (min-width: 992px) {
+  body #heavu-import-208xz {
+    background: #0c0c0c !important;
+    padding-block: 80px !important;
+    margin-bottom: 24px;
+  }
+
+  body #heavu-import-208xz .barbwoo-quiz-grid > .col-lg-6 > h2 {
+    margin-bottom: 24px;
+  }
+
+  body #heavu-import-208xz .barbwoo-quiz-grid > .col-lg-6 > p {
+    max-width: 90%;
+  }
+
+  body #heavu-import-208xz .barbwoo-quiz-grid > form {
+    padding-inline-start: 12px !important;
+  }
+
+  body #heavu-import-208xz .barbwoo-quiz-email-icon {
+    display: block !important;
+    filter: invert(1) !important;
+  }
+}
