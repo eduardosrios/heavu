@@ -272,6 +272,11 @@ body #site-footer > [data-reference-id="F1c"] small {
     padding-block: 24px;
   }
 
+  body #site-footer > [data-reference-id="F1c"] [aria-label="Social links"] {
+    font-size: 24px;
+    line-height: 1;
+  }
+
   body #site-footer > :is([data-reference-id="F1b"], [data-reference-id="F1c"]) :is(.section-row, .section-column, .section-content, .section-content > .layout-column) {
     margin-top: 0;
   }
