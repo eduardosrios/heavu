@@ -354,6 +354,17 @@
 }
 
 @media (min-width: 992px) {
+  .hero-reference__header.fixed-sitebar:not(.is-expanded) > .container-fluid > .row {
+    grid-template-rows: minmax(80px, auto) 0;
+  }
+
+  .hero-reference__header.fixed-sitebar:not(.is-expanded) :is(
+    .hero-reference__links,
+    .hero-reference__secondary-bottom
+  ) {
+    display: none;
+  }
+
   .hero-reference > .section-container > .section-row > .section-column > .section-content {
     height: 820px;
     min-height: 820px;

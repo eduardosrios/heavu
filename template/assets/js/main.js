@@ -309,6 +309,15 @@
     $topbar.find(".hero-reference__submenu").attr("role", "menu");
     $("body").append($topbar);
 
+    $topbar.find(".hero-reference__brand-row, .hero-reference__utility").on("mouseenter", function () {
+      if ($topbar.hasClass("is-visible")) {
+        $topbar.addClass("is-expanded");
+      }
+    });
+    $topbar.on("mouseleave", function () {
+      $topbar.removeClass("is-expanded");
+    });
+
     const footerLinks = document.querySelector('[data-reference-id="F1b"]');
     let lastScrollY = window.scrollY;
     let ticking = false;
@@ -318,6 +327,9 @@
       const footerVisible = footerLinks && footerLinks.getBoundingClientRect().top < window.innerHeight;
       const visible = !footerVisible && currentScrollY > 160 && currentScrollY < lastScrollY;
       $topbar.toggleClass("is-visible", visible).css("visibility", footerVisible ? "hidden" : "");
+      if (!visible) {
+        $topbar.removeClass("is-expanded");
+      }
       lastScrollY = currentScrollY;
       ticking = false;
     }
