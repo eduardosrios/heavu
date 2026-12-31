@@ -1,0 +1,40 @@
+/* Desktop section title and subtitle typography. */
+@media (min-width: 992px) {
+  body :is(
+    #composite-benefits-63h .body-section-63h__copy h2,
+    #section-114b-title,
+    #section-153-title,
+    #section-95-title,
+    #section-100-title,
+    #section-126-title,
+    #industries-served .body-section-135__cta h2,
+    #section-138-title,
+    #section-143-title,
+    #product-section-title-244-z-barber
+  ) {
+    font-family: Manrope, sans-serif !important;
+    font-size: 50px !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.01em !important;
+    text-transform: none !important;
+  }
+
+  body :is(
+    #composite-benefits-63h .body-section-63h__copy p,
+    #clients .body-section-95__intro p,
+    #heavu-standards .body-section-126__subtitle,
+    #industries-served .body-section-135__cta p,
+    #new-moving-services .body-section-138__subtitle,
+    #heavu-import-244z .barbwoo-product-section-heading p
+  ) {
+    font-family: Manrope, sans-serif !important;
+    font-size: 18px !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    line-height: 1.8 !important;
+    letter-spacing: 0.02em !important;
+    text-transform: none !important;
+  }
+}
