@@ -258,3 +258,13 @@ body #site-footer > [data-reference-id="F1c"] > .section-container > .section-ro
 body #site-footer > [data-reference-id="F1c"] small {
   color: #000;
 }
+
+@media (min-width: 992px) {
+  body #site-footer > [data-reference-id="F1b"] > .section-container > .section-row > .section-column > .section-content {
+    padding-block: 90px;
+  }
+
+  body #site-footer > [data-reference-id="F1b"] :is(.section-row, .section-column, .section-content, .section-content > .layout-column) {
+    margin-top: 0;
+  }
+}
