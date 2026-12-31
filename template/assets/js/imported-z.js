@@ -211,6 +211,7 @@
   if (!section) return;
 
   var filters = section.querySelector('.barbwoo-featured-catalog__filters');
+  if (!filters) return;
   var buttons = filters.querySelectorAll('button');
   var products = section.querySelectorAll('[data-catalog-groups]');
   var status = section.querySelector('[role="status"]');
