@@ -234,3 +234,23 @@ body [data-reference-id="F1b"] .footer-section__brand-copy {
   max-width: 340px;
   margin: 24px 0;
 }
+
+body #site-footer > .footer-section__contact-band {
+  padding-block: 28px;
+  border-block: 1px solid #000;
+  background: #fff;
+  color: #000;
+}
+
+body #site-footer > .footer-section__contact-band address {
+  margin: 0;
+  font-style: normal;
+}
+
+body #site-footer > .footer-section__contact-band a {
+  flex-shrink: 0;
+}
+
+body #site-footer > [data-reference-id="F1c"] > .section-container > .section-row > .section-column > .section-content {
+  padding-top: 32px;
+}
