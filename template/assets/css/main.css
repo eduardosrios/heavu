@@ -6540,6 +6540,11 @@ body .body-section-76__partner-grid > .body-section-76__carousel { display: grid
 @media (max-width: 800px) { .body-section-113 { height: auto; padding: 70px 7% 22px; }.body-section-113__intro { grid-template-columns: 1fr; min-height: 480px; gap: 35px; }.body-section-113__intro p {  }.body-section-113__video { height: 390px; }.body-section-113__video span { width: 82px; height: 82px;  } }
 
 .body-section-114 { box-sizing: border-box; overflow: hidden; background: #fff; color: #151515; font-family: var(--heavu-body); }
+@media (min-width: 992px) {
+  body .body-section-114b article {
+    border-right: 0;
+  }
+}
 body .body-section-114b article > img {
   width: 100%;
   box-sizing: border-box;
