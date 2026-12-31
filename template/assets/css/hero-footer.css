@@ -229,3 +229,8 @@ body [data-reference-id="F1b"] .footer-section__brand-text {
   text-transform: uppercase;
   white-space: nowrap;
 }
+
+body [data-reference-id="F1b"] .footer-section__brand-copy {
+  max-width: 340px;
+  margin: 24px 0;
+}
