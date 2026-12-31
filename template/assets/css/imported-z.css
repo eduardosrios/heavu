@@ -6030,6 +6030,13 @@ body.heavu-z-modal-open {overflow:hidden;}
 :is(#heavu-import-scope#heavu-import-controls#heavu-control-layer, body main > .import-z):where(#heavu-import-247bz,#heavu-import-248bz,#heavu-import-158z) > .reference-controls {inset:auto 10px 0 auto!important;}
 :is(#heavu-import-scope#heavu-import-controls#heavu-control-layer, body main > .import-z):where(#heavu-import-74xz) > .reference-controls {grid-template-columns:repeat(4,52px)!important;inset:auto 10px 0 auto!important;}
 :is(#heavu-import-scope#heavu-import-controls#heavu-control-layer, body main > .import-z):where(#heavu-import-80z) > .reference-controls {inset:40% 10px auto auto!important;}
+/* Cover the footer seam while the product add button is hovered. */
+@media (min-width: 992px) {
+  body :is(#heavu-import-247bz, #heavu-import-248bz, #heavu-import-244z) .barbwoo-square-product__add:hover {
+    border-color: #111 !important;
+    box-shadow: 0 0 0 1px #111 !important;
+  }
+}
 @media (max-width: 991.98px) {
   :is(#heavu-import-scope#heavu-import-controls#heavu-control-layer, body main > .import-z) > .reference-controls {
     position: relative !important;
