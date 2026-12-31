@@ -309,21 +309,27 @@
     $topbar.find(".hero-reference__submenu").attr("role", "menu");
     $("body").append($topbar);
 
+    const footerLinks = document.querySelector('[data-reference-id="F1b"]');
     let lastScrollY = window.scrollY;
     let ticking = false;
-    $(window).on("scroll", function () {
+
+    function updateTopbar() {
+      const currentScrollY = window.scrollY;
+      const footerVisible = footerLinks && footerLinks.getBoundingClientRect().top < window.innerHeight;
+      const visible = !footerVisible && currentScrollY > 160 && currentScrollY < lastScrollY;
+      $topbar.toggleClass("is-visible", visible).css("visibility", footerVisible ? "hidden" : "");
+      lastScrollY = currentScrollY;
+      ticking = false;
+    }
+
+    $(window).on("scroll resize", function () {
       if (ticking) {
         return;
       }
       ticking = true;
-      window.requestAnimationFrame(function () {
-        const currentScrollY = window.scrollY;
-        const visible = currentScrollY > 160 && currentScrollY < lastScrollY;
-        $topbar.toggleClass("is-visible", visible);
-        lastScrollY = currentScrollY;
-        ticking = false;
-      });
+      window.requestAnimationFrame(updateTopbar);
     });
+    updateTopbar();
   }
 
   function initStageFiveMotion() {
