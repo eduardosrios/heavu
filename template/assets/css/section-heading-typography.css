@@ -1,7 +1,6 @@
 /* Desktop section title and subtitle typography. */
 @media (min-width: 992px) {
   body :is(
-    #composite-benefits-63h .body-section-63h__copy h2,
     #section-114b-title,
     #section-153-title,
     #section-95-title,
@@ -22,7 +21,6 @@
   }
 
   body :is(
-    #composite-benefits-63h .body-section-63h__copy p,
     #clients .body-section-95__intro p,
     #heavu-standards .body-section-126__subtitle,
     #industries-served .body-section-135__cta p,
