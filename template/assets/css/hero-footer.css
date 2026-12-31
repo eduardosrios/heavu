@@ -204,3 +204,28 @@ body .product-departments > .reference-controls > * { width: 40px; height: 40px;
   .hero-reference__subtitle { padding-left: 0; }
 }
 body [data-reference-id="F1c"] > .reference-controls { right: 50%; transform: translate(50%, -50%); }
+
+body [data-reference-id="F1b"] .footer-section__brand--header {
+  align-self: flex-start;
+  width: max-content;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  gap: 21px !important;
+  background: transparent;
+  color: #000;
+}
+
+body [data-reference-id="F1b"] .footer-section__brand--header > img {
+  filter: brightness(0);
+}
+
+body [data-reference-id="F1b"] .footer-section__brand-text {
+  margin: 0;
+  font-size: var(--type-h4);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
