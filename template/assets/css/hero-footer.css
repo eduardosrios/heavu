@@ -275,4 +275,8 @@ body #site-footer > [data-reference-id="F1c"] small {
   body #site-footer > :is([data-reference-id="F1b"], [data-reference-id="F1c"]) :is(.section-row, .section-column, .section-content, .section-content > .layout-column) {
     margin-top: 0;
   }
+
+  body #site-footer [aria-label="Social links"] i {
+    font-size: 18px;
+  }
 }
