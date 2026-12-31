@@ -89,6 +89,14 @@ body .body-section-76__brand.is-current > .body-section-76__brand-compact {
     opacity: 0;
     pointer-events: none;
 }
+@media (min-width: 992px) {
+    body .body-section-76 .body-section-76__testimonial-link {
+        background: #fff;
+    }
+    body .body-section-76 .body-section-76__partner-grid blockquote {
+        border-left-color: #eeee00;
+    }
+}
 @media (max-width: 991.98px) {
     body .body-section-76__partner-motion > .body-section-76__partner-track {
         transform: translateX(-100%);
