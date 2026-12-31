@@ -264,7 +264,15 @@ body #site-footer > [data-reference-id="F1c"] small {
     padding-block: 90px;
   }
 
-  body #site-footer > [data-reference-id="F1b"] :is(.section-row, .section-column, .section-content, .section-content > .layout-column) {
+  body #site-footer > .footer-section__contact-band {
+    padding-block: 24px;
+  }
+
+  body #site-footer > [data-reference-id="F1c"] > .section-container > .section-row > .section-column > .section-content {
+    padding-block: 24px;
+  }
+
+  body #site-footer > :is([data-reference-id="F1b"], [data-reference-id="F1c"]) :is(.section-row, .section-column, .section-content, .section-content > .layout-column) {
     margin-top: 0;
   }
 }
