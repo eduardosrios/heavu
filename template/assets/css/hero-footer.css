@@ -254,3 +254,7 @@ body #site-footer > .footer-section__contact-band a {
 body #site-footer > [data-reference-id="F1c"] > .section-container > .section-row > .section-column > .section-content {
   padding-top: 32px;
 }
+
+body #site-footer > [data-reference-id="F1c"] small {
+  color: #000;
+}
