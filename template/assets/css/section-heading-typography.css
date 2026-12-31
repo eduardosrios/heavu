@@ -1,14 +1,15 @@
 /* Desktop section title and subtitle typography. */
 @media (min-width: 992px) {
   body :is(
+    #section-63h-title,
     #section-114b-title,
     #section-153-title,
     #section-95-title,
     #section-100-title,
-    #section-126-title,
-    #industries-served .body-section-135__cta h2,
+    #section-126-heading,
+    #section-135-title,
     #section-138-title,
-    #section-143-title,
+    #section-143-heading,
     #product-section-title-244-z-barber
   ) {
     font-family: Manrope, sans-serif !important;
@@ -21,9 +22,14 @@
   }
 
   body :is(
+    #section-63h-subtitle,
+    #section-114b-subtitle,
+    #section-153-subtitle,
+    #section-100-subtitle,
     #clients .body-section-95__intro p,
-    #heavu-standards .body-section-126__subtitle,
-    #industries-served .body-section-135__cta p,
+    #section-126-subtitle,
+    #section-135-subtitle,
+    #section-143-subtitle,
     #new-moving-services .body-section-138__subtitle,
     #heavu-import-244z .barbwoo-product-section-heading p
   ) {
@@ -34,5 +40,37 @@
     line-height: 1.8 !important;
     letter-spacing: 0.02em !important;
     text-transform: none !important;
+  }
+
+  body .heavu-section-heading {
+    display: grid;
+    grid-template-columns: 1.13fr 0.87fr;
+    align-items: center;
+    gap: 5.5rem;
+    margin: 0 0 48px;
+    color: #111;
+  }
+
+  body .heavu-section-heading h2 {
+    position: static;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #111;
+    text-align: left;
+  }
+
+  body .heavu-section-heading p {
+    max-width: 520px;
+    margin: 0;
+    padding: 0;
+    color: #111;
+  }
+
+  body .heavu-section-heading-container {
+    padding-top: 64px;
+  }
+
+  body :is(#composite-benefits-63h, #industrial-capabilities-114b, #new-support-team, #technology-partners, #industries-served, #new-storage-units) > .section-container > .section-row > .section-column > .section-content {
+    height: auto;
   }
 }

@@ -2815,6 +2815,10 @@
 :is(.barbwoo-featured-catalog__filters):is(#heavu-import-scope, .import-z--barber, .import-z--barber *) { grid-column: 1 / -1; }
 }
 :is(#heavu-import-245z):is(#heavu-import-scope, .import-z--barber, .import-z--barber *) { padding-block: clamp(54px, 3.67vw, 72px); background: rgba(221, 221, 221, 0.53); color: rgb(17, 17, 17); font-family: Manrope, sans-serif; }
+@media (min-width: 992px) {
+  :is(#heavu-import-245z):is(#heavu-import-scope, .import-z--barber, .import-z--barber *) { padding-block: 48px; margin-bottom: 24px; }
+  #heavu-import-245z .barbwoo-store-benefits__inner > .row { --bs-gutter-y: 0; }
+}
 :is(.barbwoo-store-benefits__inner):is(#heavu-import-scope, .import-z--barber, .import-z--barber *) { position: relative; }
 :is(.barbwoo-store-benefits__item):is(#heavu-import-scope, .import-z--barber, .import-z--barber *) { display: flex; align-items: center; gap: 14px; }
 :is(.barbwoo-store-benefits__item img):is(#heavu-import-scope, .import-z--barber, .import-z--barber *) { display: block; flex: 0 0 60px; width: 60px; height: 60px; }
